@@ -931,6 +931,109 @@ html{overflow-x:hidden}
 .cdx{display:block;color:#a89d92}.cdx em{font-style:normal;color:#f3eee8;font-weight:700}
 .arch .shape img{object-position:50% 0}
 @media(max-width:900px){.cdb{justify-content:flex-start}}
+
+/* v17 compress: details */
+.more{margin-top:14px;border-radius:18px;border:1px solid #e6dcd1;background:rgba(255,255,255,.55)}
+.more.dk{border-color:#2c2926;background:#131211}
+.more>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 18px;font-size:15px;font-weight:700;letter-spacing:-.01em;min-height:52px}
+.more>summary::-webkit-details-marker{display:none}
+.more>summary i{flex:0 0 28px;height:28px;border-radius:50%;background:var(--red);position:relative;transition:transform .45s var(--ease)}
+.more.dk>summary i{background:var(--sig)}
+.more>summary i::before,.more>summary i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;margin:-1px 0 0 -6px;background:#fff;border-radius:2px}
+.more>summary i::after{transform:rotate(90deg);transition:transform .45s var(--ease)}
+.more[open]>summary i{transform:rotate(180deg)}.more[open]>summary i::after{transform:rotate(0)}
+.more>summary span::after{content:" · 펼치기";font-weight:600;opacity:.5;font-size:13px}
+.more[open]>summary span::after{content:" · 접기"}
+.mbody{padding:4px 14px 16px}
+.more[open] .mbody{animation:mopen .6s var(--ease)}
+@keyframes mopen{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.mbody .rv{opacity:1!important;transform:none!important;filter:none!important;clip-path:none!important}
+.mbody>.cmp,.mbody>div:first-child{margin-top:0}
+/* pairs carousel */
+.pairs.car{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px;-webkit-overflow-scrolling:touch}
+.pairs.car::-webkit-scrollbar{display:none}
+.pairs.car>.pr{flex:0 0 100%;scroll-snap-align:start;min-width:0}
+.ptabs{display:flex;gap:8px;margin-top:22px;flex-wrap:wrap}
+.ptabs button{font:inherit;font-size:14px;font-weight:700;border:1px solid #d9cfc4;background:#fff;color:#4a3f36;border-radius:999px;padding:9px 16px;cursor:pointer;transition:background .3s,color .3s,border-color .3s}
+.ptabs button.on{background:var(--red);border-color:var(--red);color:#fff}
+.ptabs small{align-self:center;font-size:12.5px;opacity:.55;margin-left:4px}
+
+@media(max-width:600px){
+ .loop,.road{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .loop li{padding:42px 12px 12px}.loop li::before{left:12px;top:12px;width:22px;height:22px;font-size:12px}
+ .loop b{font-size:14.5px}.loop span{font-size:12.5px}
+ .road li{padding:12px}.road b{font-size:14.5px;margin:8px 0 4px}.road p{font-size:12.5px}.road span{font-size:11.5px}
+ .road li:last-child{grid-column:1/-1}
+}
+
+/* v17 readability */
+.h2{line-height:1.18;word-break:keep-all}
+h3{word-break:keep-all}
+.lede{font-size:clamp(16px,1.35vw,19px)!important;line-height:1.65;max-width:38em;word-break:keep-all}
+.ldn{display:block;margin-top:6px;font-size:13.5px;opacity:.65}
+.kick{font-size:15px;letter-spacing:0}
+p,li,dd{word-break:keep-all}
+.orot .small,.orot small{color:#bdb6af}
+.hk p,.nd li,.pc dd,.scope p,.selr p,.road p,.loop span,.mkt span,.probs p,.diff p,.insights p{font-size:max(14.5px,1em)}
+@media(max-width:600px){.road p,.loop span{font-size:13px}}
+/* where am I */
+#where{position:fixed;left:50%;bottom:16px;z-index:60;transform:translate(-50%,140%);opacity:0;display:flex;align-items:center;gap:8px;max-width:calc(100vw - 32px);
+ padding:9px 16px;border-radius:999px;background:rgba(20,18,17,.88);color:#f3eee8;font-size:13.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+ box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .5s var(--ease),opacity .4s;pointer-events:none;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+#where.on{transform:translate(-50%,0);opacity:1}
+#where b{color:var(--sig);font-variant-numeric:tabular-nums}
+#where i{font-style:normal;opacity:.6;font-weight:600}
+
+/* v17b mobile intro tidy */
+@media(max-width:760px){
+ .meta{grid-template-columns:minmax(0,1fr)!important;gap:0;border-radius:18px;overflow:hidden}
+ .meta div{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:10px;align-items:baseline;border-radius:0!important;padding:11px 14px;box-shadow:none}
+ .meta div+div{border-top:1px solid rgba(127,120,110,.18)}
+ .hana .meta div{border-top-color:#eee5db}
+ .meta span{font-size:12.5px}.meta b{font-size:14.5px}
+ .ptoc div{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:0 18px 2px;scroll-snap-type:x proximity}
+ .ptoc div::-webkit-scrollbar{display:none}
+ .ptoc a{flex:0 0 auto;scroll-snap-align:start}
+ .ptoc>b::after{content:"  ← 옆으로 넘기기";font-weight:600;opacity:.6}
+}
+.evd{margin-top:10px}.evd .evleg{margin-top:0}
+#where{font-size:12.5px;padding:7px 14px;bottom:12px}
+#where.on.idle{opacity:0;transform:translate(-50%,40%)}
+
+/* v17c phone compress */
+.stswipe{display:none}
+@media(max-width:760px){
+ #osteps{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 calc(var(--g)*-1);padding:4px var(--g) 8px}
+ #osteps::-webkit-scrollbar{display:none}
+ #osteps .step{flex:0 0 84%;scroll-snap-align:start;border:1px solid var(--nline);border-top:1px solid var(--nline);border-radius:18px;padding:16px;background:#121110;justify-content:flex-start}
+ #osteps .step h4{font-size:19px}#osteps .step p{font-size:14.5px}
+ #osteps .step figure.ph img{width:min(70%,220px)}
+ .stswipe{display:block;font-size:13px;color:var(--nsub);margin:-4px 0 10px}
+ .sk{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:18px 14px}
+ .sk h3{font-size:16px}.sk ul{font-size:13.5px}.sk li{padding:3px 0}
+ .did small{display:none}
+}
+
+/* v17d swipe controls */
+.swc{display:none;align-items:center;justify-content:space-between;gap:10px;margin:2px 0 6px}
+.swc .cnt{font-size:13.5px;font-weight:800;font-variant-numeric:tabular-nums;opacity:.8}
+.swc .dots{display:flex;gap:6px;flex:1;justify-content:center}
+.swc .dots i{width:7px;height:7px;border-radius:9px;background:currentColor;opacity:.25;transition:width .3s,opacity .3s}
+.swc .dots i.on{width:20px;opacity:.9}
+.swc button{width:40px;height:40px;border-radius:50%;border:1px solid currentColor;background:transparent;color:inherit;font-size:18px;line-height:1;cursor:pointer;opacity:.85}
+.swc button:disabled{opacity:.2;cursor:default}
+.swc.dk{color:#f3eee8}.swc.lt{color:var(--hink)}
+@media(max-width:760px){.swc.osw{display:flex}}
+.swc.psw{display:flex}
+.drag{cursor:grab;user-select:none;-webkit-user-select:none}
+.drag.dragging{cursor:grabbing;scroll-snap-type:none!important}
+.drag img{-webkit-user-drag:none;pointer-events:none}
+
+@media(max-width:760px){#osteps{align-items:flex-start}#osteps .step figure{display:block}#osteps .step figure img{max-height:360px;object-fit:contain;object-position:top}}
+
+/* v17e hero: no overlapping crossfade */
+.arch .shape img{transition:opacity .45s ease,transform 6s linear}
+.arch .shape img.on{transition:opacity .45s ease .45s,transform 6s linear}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -991,7 +1094,7 @@ html{overflow-x:hidden}
       <span class="tag">프로젝트 2 · 개인 · 개발 중</span>
       <h2>OROT MUSIC</h2>
       <p class="one">기존 음악시장과 AI 음악시장을 나누고, <b>반응 좋은 AI 곡을 실제 음악가와 다시 만드는</b> 모델까지 혼자 설계하고 있습니다.</p>
-      <div class="kpis"><div><b>400차+</b><span>전략회의 기록</span></div><div><b>3안 → 1</b><span>사업 대안 압축</span></div><div><b>5곡</b><span>사전 공개판 운영 중</span></div></div>
+      <div class="kpis"><div><b>6개</b><span>구현한 화면</span></div><div><b>3안 → 1</b><span>사업 대안 압축</span></div><div><b>5곡</b><span>사전 공개판 운영 중</span></div></div>
       <h3>내가 한 일</h3>
       <ol class="did">
         <li><b>시장 분리 · 범위 결정</b> — AI 음악만의 감상·발굴 시장, 초기 4장르로 시작<small>Deezer 통계 · AIM Chart 검토 · 장르 확대 3안 비교</small></li>
@@ -1027,15 +1130,15 @@ html{overflow-x:hidden}
       <div class="meta">
         <div class="rv"><span>의뢰 목표</span><b>가맹점 25 → 50곳</b></div>
         <div class="rv" style="--d:.04s"><span>기간 · 형태</span><b>2주 · 팀 프로젝트</b></div>
-        <div class="rv" style="--d:.08s"><span>내 역할</span><b>전략 파트 단독 · 랜딩 기획·디자인·제작 · 발표 PPT 디자인·컨셉 · 내일창업 LAB 랜딩 설계</b></div>
-        <div class="rv" style="--d:.12s"><span>결과</span><b>VISIONARY AWARD · 파이널 프로젝트 5팀 중 1위, 대표 검토 중</b></div>
+        <div class="rv" style="--d:.08s"><span>내 역할</span><b>전략 단독 · 랜딩 기획·디자인·제작 · PPT 디자인 · LAB 랜딩</b></div>
+        <div class="rv" style="--d:.12s"><span>결과</span><b>VISIONARY AWARD (5팀 중 1위) · 대표 검토 중</b></div>
         <div class="rv" style="--d:.16s"><span>사용 도구</span><b>공정위 API · 네이버 검색광고 · GA4 · GTM · Amplitude</b></div>
       </div>
       <div class="ptoc lt rv" role="navigation" aria-label="이 프로젝트 목차"><b>이 프로젝트에서 볼 것</b><div><a href="#hs1"><i>01</i>진단</a><a href="#hs2"><i>02</i>시장 조사</a><a href="#hs3"><i>03</i>페르소나</a><a href="#hs4"><i>04</i>수요자와 공급자의 니즈</a><a href="#hs5"><i>05</i>고객 인사이트</a><a href="#hs6"><i>06</i>전략과 목표</a><a href="#hs7"><i>07</i>포지셔닝과 차별점</a><a href="#hs8"><i>08</i>내가 설계한 후킹</a><a href="#hs9"><i>09</i>휴대폰 화면 전후 비교</a><a href="#hs10"><i>10</i>측정</a><a href="#hs11"><i>11</i>가설과 실험</a></div></div>
 
       <div style="margin-top:clamp(56px,7vw,96px)">
         <span class="kick rv">그로스 과정</span>
-        <h2 class="h2 rv">진단부터 개선까지, 마케터로서 밟은 여섯 단계</h2>
+        <h2 class="h2 rv">진단부터 개선까지 <em>6단계</em></h2>
         <ol class="process">
           <li class="rv"><b>진단</b><em class="own">팀 공동</em><span>공시·인허가·검색량으로 정체 원인 확인</span></li>
           <li class="rv" style="--d:.05s"><b>고객</b><em class="own">팀 공동</em><span>영상 76개 댓글 2,647개, 설문 534명 분석</span></li>
@@ -1052,13 +1155,13 @@ html{overflow-x:hidden}
       <div class="diag one">
         <div>
           <span class="kick rv" id="hs1">01 · 진단</span>
-          <h2 class="h2 rv">망하지 않는 브랜드인데, 매장은 <em>25곳에서 멈췄다</em></h2>
+          <h2 class="h2 rv">안 망하는데, <em>25곳에서 멈췄다</em></h2>
           <p class="lede sub rv">강점이 분명한데도 아무도 찾지 않았습니다. 문제는 브랜드가 아니라 <b>강점을 보여 주지 못하는 사이트</b>라고 판단했습니다.</p>
 <div class="chart lt rv"><b class="ct">8년 평균 폐점률 · 낮을수록 좋음</b><div class="br me" style="--v:30.5%;--i:0"><span>하나돈까스</span><div class="vtr"><i></i></div><em><span data-n="6.1" data-f="1">6.1</span>%</em></div><div class="br " style="--v:76.0%;--i:1"><span>업계 평균</span><div class="vtr"><i></i></div><em><span data-n="15.2" data-f="1">15.2</span>%</em></div><small>공정거래위원회 가맹사업 공시 · 같은 8년 평균 기준</small></div>
           <div class="probs">
-            <div class="rv"><b>26화면</b><p><strong>상담이 너무 멀다</strong>(휴대폰 화면 높이 기준, 첫 화면에서 상담 폼까지) 휴대폰에서 상담 폼까지 26번 내려야 했고, 연락 방법은 폼 하나뿐이었습니다.</p></div>
-            <div class="rv" style="--d:.06s"><b>5~6배</b><p><strong>숫자가 믿기 어렵다</strong>(첫 화면의 최고 매장 매출 ÷ 평균 매출) 평균 월매출 약 3,700만 원인데, 첫 화면은 최고 매장 매출을 앞세웠습니다.</p></div>
-            <div class="rv" style="--d:.12s"><b>30%</b><p><strong>화면이 가려진다</strong>위아래 고정 메뉴가 휴대폰 화면의 30%를 덮었고, 설명은 전부 이미지였습니다.</p></div>
+            <div class="rv"><b>26화면</b><p><strong>상담이 너무 멀다</strong>휴대폰에서 상담 폼까지 화면 26개를 넘겨야 했고, 연락 방법은 폼 하나뿐.</p></div>
+            <div class="rv" style="--d:.06s"><b>5~6배</b><p><strong>숫자가 믿기 어렵다</strong>첫 화면의 최고 매장 매출이 평균(월 약 3,700만 원)의 5~6배.</p></div>
+            <div class="rv" style="--d:.12s"><b>30%</b><p><strong>화면이 가려진다</strong>고정 메뉴가 휴대폰 화면의 30%를 덮고, 설명은 전부 이미지.</p></div>
           </div>
         </div>
         </div>
@@ -1070,7 +1173,7 @@ html{overflow-x:hidden}
     <div class="w"><p class="say lt" aria-label="안 망하는 브랜드인데, 아무도 찾지 않았다.">안 망하는 브랜드인데, <em>아무도 찾지 않았다.</em></p></div>
     <div class="w">
       <span class="kick rv" id="hs2">02 · 시장 조사</span>
-      <h2 class="h2 rv">창업이 줄고 폐점이 늘어난 시장, 사람들은 <em>"안 망하는 곳"</em>을 찾고 있었다</h2>
+      <h2 class="h2 rv">창업은 줄고, 사람들은 <em>"안 망하는 곳"</em>을 찾는다</h2>
       <div class="mkt">
         <div class="rv"><b>117개</b><span>영업 중인 돈까스 가맹 브랜드 · 가맹점 2,909곳</span></div>
         <div class="rv" style="--d:.05s"><b>21.4%</b><span>돈까스 가맹 시장 폐점률(2024년 한 해) · 5곳 중 1곳 이상 문 닫음</span></div>
@@ -1080,24 +1183,24 @@ html{overflow-x:hidden}
 
       <div style="margin-top:clamp(64px,8vw,110px)">
         <span class="kick rv" id="hs3">03 · 페르소나</span>
-        <h2 class="h2 rv">가맹점을 낼 사람은 <em>네 유형</em>, 핵심은 퇴직을 앞둔 50대 부부</h2>
-        <p class="lede sub rv">검색어·채널·지역 인허가 데이터로 예비 점주를 나누고, 유형마다 무엇을 먼저 보여 줄지 정했습니다.</p>
-        <div class="pers">
+        <h2 class="h2 rv">핵심 고객은 <em>퇴직 앞둔 50대 부부</em></h2>
+        <p class="lede sub rv">검색어·채널·지역 데이터로 예비 점주를 4유형으로 나눴습니다.</p>
+        <details class="more"><summary><span>다른 예비 점주 유형 3개와 보여 줄 것 보기</span><i aria-hidden="true"></i></summary><div class="mbody"><div class="pers">
           <div class="pc main rv"><span class="pt">A · 핵심 타깃</span><h3>퇴직 앞둔 50대 부부</h3><p class="q">"퇴직금 2억, 망하면 끝이에요."</p><dl><dt>찾는 말</dt><dd>창업박람회 4,160 · 소자본창업 3,450</dd><dt>머무는 곳</dt><dd>유튜브 · 밴드 · 박람회</dd><dt>보여 줄 것</dt><dd>낮은 폐점률, 부부 점주 인터뷰, 견학</dd></dl></div>
           <div class="pc rv" style="--d:.05s"><span class="pt">B</span><h3>매출 줄어든 식당 사장</h3><p class="q">"지금 가게 설비로 바꿀 수 있나요?"</p><dl><dt>찾는 말</dt><dd>업종변경 470 (클릭당 6.4만 원)</dd><dt>머무는 곳</dt><dd>지역 자영업 커뮤니티 · 박람회</dd><dt>보여 줄 것</dt><dd>전환 비용, 공급가·원가</dd></dl></div>
           <div class="pc rv" style="--d:.1s"><span class="pt">C</span><h3>두 번째 매장을 원하는 점주·지인</h3><p class="q">"아는 사장님 가게, 나도 해 볼까?"</p><dl><dt>찾는 말</dt><dd>거의 검색하지 않음 (월 10회 미만)</dd><dt>머무는 곳</dt><dd>점주 밴드 · 간담회</dd><dt>보여 줄 것</dt><dd>상권 보호 기준, 추천 혜택</dd></dl></div>
           <div class="pc dim rv" style="--d:.15s"><span class="pt">D · 랜딩 제외</span><h3>유통 매장 운영 법인</h3><p class="q">"공장 공급이 안정적인가?"</p><dl><dt>찾는 말</dt><dd>정보공개서 1,040 (PC 61%)</dd><dt>판단</dt><dd>사이트가 아니라 본사 직접 영업으로 분리</dd></dl></div>
-        </div>
+        </div></div></details>
       </div>
 
       <div style="margin-top:clamp(64px,8vw,110px)">
         <span class="kick rv" id="hs4">04 · 수요자와 공급자의 니즈</span>
-        <h2 class="h2 rv">점주도 본사도 원하는 건 같았다: <em>오래 가는 가게</em></h2>
-        <div class="needs">
+        <h2 class="h2 rv">점주도 본사도 원한 건 <em>오래 가는 가게</em></h2>
+        <details class="more"><summary><span>수요자 · 공급자 니즈 자세히</span><i aria-hidden="true"></i></summary><div class="mbody"><div class="needs">
           <div class="nd rv"><small>수요자 · 예비 점주</small><h3>"믿어도 되는 곳인가?"</h3><ul><li>부풀린 최고 매출 말고 <b>확인 가능한 숫자</b></li><li>숨긴 비용 없이 <b>창업비 전체 구성</b></li><li>계약 전에 <b>직접 가서 보는 기회</b></li><li>바로 계약이 아닌 <b>부담 없는 첫 단계</b></li></ul></div>
           <div class="meet rv" style="--d:.08s"><small>만나는 지점</small><b>오래 가는<br>20평 가족형 창업</b><span>메시지 · 사이트 · 캠페인을 이 한 줄에 맞춤</span></div>
           <div class="nd sup rv" style="--d:.16s"><small>공급자 · 하나돈까스 본사</small><h3>"오래 함께 갈 점주인가?"</h3><ul><li>가맹점 <b>25곳 → 50곳</b></li><li>기존 점주의 <b>상권 보호</b></li><li>맞지 않는 입지·과투자는 <b>미리 거르기</b></li><li>과장 광고 규제를 지키는 <b>공시 기준 표현</b></li></ul></div>
-        </div>
+        </div></div></details>
       </div>
     </div>
   </div>
@@ -1106,8 +1209,8 @@ html{overflow-x:hidden}
   <div class="ask band" data-nav="dk">
     <div class="w">
       <span class="kick rv" id="hs5" style="color:#ffd9d4">05 · 고객 인사이트</span>
-      <h2 class="rv">예비 점주가 가장 불안한 건 매출이 아니라 "본사를 믿어도 될까"였다</h2>
-      <p class="lede rv">창업 영상 댓글을 분류하고 설문을 돌려, 사이트가 먼저 답해야 할 질문을 정했습니다.</p>
+      <h2 class="rv">가장 큰 불안은 매출이 아니라 <em>"본사를 믿어도 될까"</em></h2>
+      <p class="lede rv">댓글 2,647개와 설문 534명으로, 사이트가 먼저 답할 질문을 정했습니다.</p>
       <div class="insights">
         <div class="rv"><b>2,647개</b><p>창업 영상 76개의 댓글을 분류. 공감을 가장 많이 받은 고민은 본사 신뢰였습니다.</p></div>
         <div class="rv" style="--d:.06s"><b>10명 중 2명</b><p>설비비가 예상보다 높으면 같은 브랜드를 고르겠다는 예비 창업자(설문 534명).</p></div>
@@ -1120,13 +1223,13 @@ html{overflow-x:hidden}
     <div class="w">
       <span class="kick rv" id="hs6">06 · 전략과 목표 (내 담당 · 단독)</span>
       <h2 class="h2 rv">가진 강점으로, <em>가장 싼 길목</em>부터</h2>
-      <p class="lede sub rv">강점·약점(SWOT)을 기회·위협과 짝지어(TOWS) 전략 네 개를 뽑고, 사업 목표를 사이트에서 잴 수 있는 숫자까지 내렸습니다.</p>
-      <div class="strat">
+      <p class="lede sub rv">SWOT·TOWS로 전략 4개를 뽑고, 목표를 사이트에서 잴 숫자까지 내렸습니다.</p>
+      <details class="more"><summary><span>TOWS 전략 4가지 보기</span><i aria-hidden="true"></i></summary><div class="mbody"><div class="strat">
         <div class="rv"><small>SO · 공격 (1순위)</small><b>폐점률을 비교 리포트로</b><p>브랜드 11곳 공시 비교 리포트로 "정보공개서" 비교 검색 수요를 잡는다</p></div>
         <div class="rv" style="--d:.05s"><small>WO · 보완</small><b>가장 싼 길목부터</b><p>노출이 거의 없으니 부산 창업박람회 검색(클릭당 4,440원)부터 공략</p></div>
         <div class="rv" style="--d:.1s"><small>ST · 방어</small><b>"오래 가는 창업"</b><p>창업 위축기에는 빨리 버는 창업보다 오래 가는 창업을 말한다</p></div>
         <div class="rv" style="--d:.15s"><small>WT · 회피</small><b>비용은 먼저 공개</b><p>소형 브랜드와 효율 경쟁을 피하고 창업비 구성을 숨기지 않는다</p></div>
-      </div>
+      </div></div></details>
       <div class="goal rv">
         <div><small>사업 목표</small><b>가맹점 25 → 50곳</b></div>
         <i aria-hidden="true">→</i>
@@ -1138,7 +1241,7 @@ html{overflow-x:hidden}
 
       <div style="margin-top:clamp(80px,10vw,140px)">
       <span class="kick rv" id="hs7">07 · 포지셔닝과 차별점</span>
-      <h2 class="h2 rv">"가장 많이 버는 집"이 아니라 <em>"오래 살아남는 집"</em>으로</h2>
+      <h2 class="h2 rv">최고 매출 대신 <em>오래 살아남는 집</em>으로</h2>
       <div class="shift">
         <div class="from rv"><small>기존 메시지</small><h3>지점별 최고 매출 공개</h3><p>"성공법칙! 부산 A점 2억 2,313만 원" — 극소수 매장의 숫자라 오히려 의심을 샀습니다.</p></div>
         <div class="arrow rv" aria-hidden="true">→</div>
@@ -1150,14 +1253,13 @@ html{overflow-x:hidden}
         <div class="rv" style="--d:.12s"><b>9,400만</b><h4>창업 비용을 먼저 공개</h4><p>항목별 금액과 계산기로 "내 예산으로 가능할까"에 답했습니다.</p></div>
       </div>
 
-      <h3 class="cmp-h rv">다른 가맹 브랜드와 <em>무엇을 다르게 뒀나</em></h3>
-<div class="cmp lt rv"><table><thead><tr><th>비교 항목</th><th>일반 돈까스 가맹 페이지</th><th>하나돈까스 개편안</th></tr></thead><tbody><tr><th scope="row">매출 숫자</th><td>공시 평균의 2~3배인 <b>최고 매장</b> 숫자</td><td class="me">공정위 공시 <b>평균</b> 4.40억 + "매출은 수익이 아님" 문구</td></tr><tr><th scope="row">폐점 정보</th><td>거의 공개하지 않음</td><td class="me">폐점률을 업계 분포와 <b>나란히 공개</b> (경쟁사 이름은 빼고)</td></tr><tr><th scope="row">창업 비용</th><td>"상담 시 안내"</td><td class="me">9개 항목 <b>전부 공개</b>, 공시 금액과 기준 차이까지 표기</td></tr><tr><th scope="row">첫 행동</th><td>긴 상담 신청서 하나</td><td class="me">리포트 → 견학 → 상담, <b>문턱 낮은 순서</b>의 5가지 연락 방법</td></tr><tr><th scope="row">검색 노출</th><td>문구가 이미지라 검색·AI가 못 읽음</td><td class="me">모든 문구를 텍스트로, <b>FAQ 구조화 데이터</b>로 AI 검색 대응</td></tr><tr><th scope="row">매장 형태</th><td>10~15평 혼밥형 또는 50평·2억 원</td><td class="me">그 사이 빈자리인 <b>20평 가족형</b> 일식 돈카츠</td></tr></tbody></table></div><p class="small src rv">비교 대상: 영업 중인 돈까스 가맹 브랜드 모집 페이지(2026.11.24 확인). 참고한 성장 브랜드: 점주 영상을 쓰는 곳, 하위 매출까지 공개하는 곳</p>      </div>
+      <details class="more"><summary><span>다른 가맹 브랜드와 항목별 비교표</span><i aria-hidden="true"></i></summary><div class="mbody"><div class="cmp lt rv"><table><thead><tr><th>비교 항목</th><th>일반 돈까스 가맹 페이지</th><th>하나돈까스 개편안</th></tr></thead><tbody><tr><th scope="row">매출 숫자</th><td>공시 평균의 2~3배인 <b>최고 매장</b> 숫자</td><td class="me">공정위 공시 <b>평균</b> 4.40억 + "매출은 수익이 아님" 문구</td></tr><tr><th scope="row">폐점 정보</th><td>거의 공개하지 않음</td><td class="me">폐점률을 업계 분포와 <b>나란히 공개</b> (경쟁사 이름은 빼고)</td></tr><tr><th scope="row">창업 비용</th><td>"상담 시 안내"</td><td class="me">9개 항목 <b>전부 공개</b>, 공시 금액과 기준 차이까지 표기</td></tr><tr><th scope="row">첫 행동</th><td>긴 상담 신청서 하나</td><td class="me">리포트 → 견학 → 상담, <b>문턱 낮은 순서</b>의 5가지 연락 방법</td></tr><tr><th scope="row">검색 노출</th><td>문구가 이미지라 검색·AI가 못 읽음</td><td class="me">모든 문구를 텍스트로, <b>FAQ 구조화 데이터</b>로 AI 검색 대응</td></tr><tr><th scope="row">매장 형태</th><td>10~15평 혼밥형 또는 50평·2억 원</td><td class="me">그 사이 빈자리인 <b>20평 가족형</b> 일식 돈카츠</td></tr></tbody></table></div></div></details><p class="small src rv">비교 대상: 영업 중인 돈까스 가맹 브랜드 모집 페이지(2026.11.24 확인). 참고한 성장 브랜드: 점주 영상을 쓰는 곳, 하위 매출까지 공개하는 곳</p>      </div>
 
       <div style="margin-top:clamp(80px,10vw,140px)">
         <span class="kick rv" id="hs8">08 · 내가 설계한 후킹 (내 담당)</span>
-        <h2 class="h2 rv">"이거 진짜야?" 싶을 만큼 끌리게, <em>근거를 보면 믿게</em></h2>
-        <p class="lede sub rv">창업 광고는 과장되면 바로 의심받습니다. 그래서 모든 후킹 장치 옆에 의심을 푸는 근거를 한 쌍으로 붙였습니다. 직접 겪은 경험에서 "사람이 언제 멈추고, 언제 믿는가"를 출발점으로 기획·디자인했습니다.</p>
-        <div class="hooks">
+        <h2 class="h2 rv">끌리게 만들고, <em>근거로 믿게</em></h2>
+        <p class="lede sub rv">과장은 바로 의심받습니다. 그래서 모든 후킹 옆에 근거를 붙였습니다.</p>
+        <details class="more"><summary><span>후킹 장치 6가지와 근거 보기</span><i aria-hidden="true"></i></summary><div class="mbody"><div class="hooks">
           <div class="hk rv"><small>희소성</small><b>"2026년, 딱 10곳만"</b><p class="pf"><i>근거</i>모집 수를 숫자로 못 박아 "아무나 받는 곳"이 아님을 보여 줌</p></div>
           <div class="hk rv" style="--d:.05s"><small>긴급성</small><b>"선착순 · 마감 전에 지금 전화"</b><p class="pf"><i>근거</i>마감 기준은 실제 특전 한도 "선착순 10곳" 하나뿐. 카운트다운 같은 가짜 마감은 쓰지 않고, 조건은 계약 전 서면으로 안내</p></div>
           <div class="hk rv" style="--d:.1s"><small>비교 기준점</small><b>"보통 브랜드의 1.5배"</b><p class="pf"><i>근거</i>최고 매장이 아니라 공정위 공시 평균 4.40억, 출처 표기</p></div>
@@ -1165,15 +1267,16 @@ html{overflow-x:hidden}
           <div class="hk rv" style="--d:.2s"><small>작은 약속부터</small><b>"3칸이면 리포트 무료"</b><p class="pf"><i>근거</i>계약이 아니라 자료 받기 → 견학 → 상담으로 한 계단씩</p></div>
           <div class="hk rv" style="--d:.25s"><small>눈으로 확인</small><b>"직접 보고 결정하세요"</b><p class="pf"><i>근거</i>본점 식사 · 공장 견학 · 질의응답으로 "본사를 믿어도 될까"에 답함</p></div>
         </div>
-        <p class="small src rv">지킨 선: 최고 매장 매출·"월매출 4천만 원 이상" 같은 표현은 쓰지 않고, 모든 숫자에 출처와 기준 시점을 표기. "매출은 수익이 아닙니다" 문구 유지.</p>
+        <p class="small src rv">지킨 선: 최고 매장 매출·"월매출 4천만 원 이상" 같은 표현은 쓰지 않고, 모든 숫자에 출처와 기준 시점을 표기. "매출은 수익이 아닙니다" 문구 유지.</p></div></details>
       </div>
 
       <!-- 전후 비교 -->
       <div style="margin-top:clamp(80px,10vw,140px)">
         <span class="kick rv" id="hs9">09 · 휴대폰 화면 전후 비교</span>
         <h2 class="h2 rv">같은 브랜드, <em>다른 사이트</em></h2>
-        <p class="lede sub rv">휴대폰 화면 기준으로 기존 사이트와 개편한 랜딩을 나란히 놓았습니다. 바꾼 이유는 모두 앞의 진단과 고객 인사이트에서 나왔습니다.</p>
-        <div class="pairs"><div class="pr">
+        <p class="lede sub rv">왼쪽이 기존 사이트, 오른쪽이 개편 랜딩입니다.</p>
+        <div class="ptabs" role="tablist" aria-label="화면 전후 비교"><button class="on" type="button">① 첫 화면</button><button type="button">② 매출 숫자</button><button type="button">③ 상담 방법</button><small>옆으로 넘겨 보기</small></div>
+        <div class="pairs car"><div class="pr">
             <div class="ptxt"><span class="no rv">① 첫 화면</span><h3 class="rv">자랑 대신 <em>혜택과 상담 버튼</em></h3><p class="sub rv">기존 첫 화면은 지점별 최고 매출만 나열했습니다. 개편 후엔 창업 혜택과 상담 버튼을 바로 보이게 했습니다.</p><div class="why rv"><b>왜 바꿨나</b> · 방문자는 3초 안에 "나한테 뭐가 좋은지"와 "어떻게 연락하는지"를 알아야 떠나지 않습니다.</div></div>
             <div class="ba"><figure class="bf"><figcaption><i>전</i>기존 사이트</figcaption><div class="phone"><img src="img/ph-old-1.webp" alt="기존 첫 화면: 지점별 최고 매출" width="780" height="1688" loading="lazy"></div></figure><figure class="af"><figcaption><i>후</i>개편 사이트</figcaption><div class="phone"><img src="img/ph-new-1.webp" alt="개편 첫 화면: 2026년 딱 10곳, 오픈 지원 1,100만 원, 상담 버튼" width="780" height="1688" loading="lazy"></div></figure></div>
           </div><div class="pr">
@@ -1207,18 +1310,18 @@ html{overflow-x:hidden}
       <!-- 측정 -->
       <div style="margin-top:clamp(80px,10vw,140px)">
         <span class="kick rv" id="hs10">10 · 측정 (GTM · GA4 · Amplitude로 만든 대시보드)</span>
-        <h2 class="h2 rv">가장 중요한 목표 숫자: <em>정보공개서를 받은 사람 수</em></h2>
-        <p class="lede sub rv">가맹 계약 직전 단계인 '정보공개서 수령'을 북극성 지표(가장 중요한 단 하나의 숫자)로 정하고, 방문부터 다섯 단계 퍼널(방문→계약까지 거치는 단계)을 이벤트(클릭·신청 같은 행동 기록)로 쟀습니다. 실제 데이터를 받기 전이라 Amplitude 60일 가정 데이터로 대시보드와 분석 방법을 먼저 검증했습니다.</p>
+        <h2 class="h2 rv">가장 중요한 숫자: <em>정보공개서 받은 사람</em></h2>
+        <p class="lede sub rv">계약 직전 단계인 '정보공개서 수령'을 가장 중요한 숫자로 정하고, 방문부터 5단계를 행동 기록으로 쟀습니다. <small class="ldn">실데이터 전이라 Amplitude 60일 가정 데이터로 방법을 먼저 검증</small></p>
         <div class="fgrid">
           <div class="funnel grow rv" aria-label="5단계 퍼널, 단계별 전환율">
             <div class="fr"><span>방문<small>page_viewed</small></span><div class="t"><i style="width:100%"></i><u>9,317명</u></div><em>기준</em></div>
             <div class="fr"><span>연락 시작<small>contact_started</small></span><div class="t"><i style="width:13.1%;min-width:70px"></i><u>1,222명</u></div><em>13.1%</em></div>
-            <div class="fl leak"><span>상담 신청<small>lead_submitted</small></span><div class="t"><i style="width:12.6%;min-width:56px"></i><u>154명</u></div><em>12.6%</em></div>
+            <div class="fr leak"><span>상담 신청<small>lead_submitted</small></span><div class="t"><i style="width:12.6%;min-width:56px"></i><u>154명</u></div><em>12.6%</em></div>
             <div class="fr"><span>상담 연결<small>consult_connected</small></span><div class="t"><i style="width:55.8%"></i><u>86명</u></div><em>55.8%</em></div>
             <div class="fr"><span>정보공개서<small>disclosure_delivered</small></span><div class="t"><i style="width:19.8%;min-width:44px"></i><u>17명</u></div><em>19.8%</em></div>
             <p class="small src" style="margin:12px 0 0">% = 앞 단계 대비 전환율 · Amplitude 60일 가정 데이터, 실제 성과 아님</p>
           </div>
-          <div class="reads">
+          <details class="more"><summary><span>데이터에서 읽은 것 3가지</span><i aria-hidden="true"></i></summary><div class="mbody"><div class="reads">
             <div class="rv"><b>가정 데이터에서 본 누수 후보: 연락 시작 → 신청 (87% 이탈)</b><p>연락하려다 폼 앞에서 멈춘다. → 신청서 칸 줄이기가 1순위 가설.</p></div>
             <div class="rv" style="--d:.06s"><b>많이 오는 길 ≠ 계약까지 가는 길</b>
               <div class="grow" style="margin-top:6px">
@@ -1227,7 +1330,7 @@ html{overflow-x:hidden}
               </div>
               <p style="margin-top:8px">방문 대비 상담 신청률. 광고비를 늘리기보다 점주 추천 동선을 키우는 쪽이 효율적일 것이라는 가설 (실데이터로 확인 필요).</p></div>
             <div class="rv" style="--d:.12s"><b>다음 날 재방문 12.5%, 7일 뒤 6.9%</b><p>창업은 여러 번 보고 결정한다. → 신청 안 한 방문자를 다시 부르는 리타기팅·교육 초대가 필요.</p></div>
-          </div>
+          </div></div></details>
         </div>
       </div>
 
@@ -1249,8 +1352,8 @@ html{overflow-x:hidden}
       <!-- 사이트 밖 -->
       <div style="margin-top:clamp(80px,10vw,140px)">
         <span class="kick rv">사이트 밖 캠페인 (AARRR 퍼널)</span>
-        <h2 class="h2 rv">고객이 들어와서 계약하기까지, <em>단계마다 장치</em>를 붙였다</h2>
-        <div class="aarrr">
+        <h2 class="h2 rv">계약까지 <em>단계마다 장치</em>를 붙였다</h2>
+        <details class="more"><summary><span>단계별 캠페인 5가지와 내일창업 LAB</span><i aria-hidden="true"></i></summary><div class="mbody"><div class="aarrr">
           <div class="rv" data-l="A"><small>① 들어오게</small><b>박람회 사전 예약</b><p>부산·대구 창업박람회 30분 1:1 상담을 팝업으로 미리 예약.</p></div>
           <div class="rv" style="--d:.05s" data-l="A"><small>② 연락하게</small><b>한 손 상담</b><p>첫 화면 상담 막대, 3칸 신청서, 견학 신청.</p></div>
           <div class="rv" style="--d:.1s" data-l="R"><small>③ 다시 오게</small><b>내일창업 LAB 초대</b><p>신청 1시간 안에 전화, 사흘 뒤 무료 창업교육에 초대.</p></div>
@@ -1260,16 +1363,16 @@ html{overflow-x:hidden}
         <div class="ext">
           <div class="rv"><h3>내일창업 LAB <em class="own me">내 담당 · 랜딩 기획·설계</em></h3><p>계약 의무 없는 무료 창업교육 랜딩 콘셉트입니다. 본사를 믿어도 될지 망설이는 예비 점주를 교육에서 먼저 만납니다. 강사·일정·재원이 확정되지 않은 시안입니다.</p><a href="https://naeil-changup-lab-preview.hoyoon0.chatgpt.site/">시안 보기 ↗</a></div>
           <div class="rv" style="--d:.08s"><h3>현장을 보여 주는 콘텐츠</h3><p>숫자 옆에 실제 매장·공장 사진을 붙여 "본사를 믿어도 될까"에 눈으로 답했습니다.</p></div>
-        </div>
+        </div></div></details>
       </div>
 
       <div style="margin-top:clamp(64px,8vw,110px)">
         <span class="kick rv">배운 점</span>
-        <div class="learn">
+        <details class="more"><summary><span>배운 점 3가지</span><i aria-hidden="true"></i></summary><div class="mbody"><div class="learn">
           <div class="rv"><b>숫자는 크기보다 신뢰</b><p>최고 매출보다 평균과 폐점률이 고관여 고객을 더 오래 붙잡을 것이라고 봤습니다.</p></div>
           <div class="rv" style="--d:.06s"><b>측정은 개편과 함께</b><p>이벤트를 먼저 설계하니 개편 효과를 단계별로 말할 수 있게 됐습니다.</p></div>
           <div class="rv" style="--d:.12s"><b>사이트 밖까지가 퍼널</b><p>신청 뒤 전화 속도와 교육 초대까지 이어야 계약 단계가 움직입니다.</p></div>
-        </div>
+        </div></div></details>
         <p class="small src rv" style="margin-top:24px">자료: 공정거래위원회 가맹사업 공시, 행정안전부 인허가 데이터, 네이버 검색광고 API, 유튜브 창업 영상 76개 댓글 2,647개, 예비 창업자 설문 534명. 퍼널·채널·재방문 수치는 Amplitude 60일 가정 데이터로, 실제 성과가 아닙니다. 사진은 하나돈까스 공식 사진입니다.</p>
       </div>
     </div>
@@ -1283,16 +1386,16 @@ html{overflow-x:hidden}
   <span class="chap rv"><i>2</i>OROT MUSIC · 개인 프로젝트 · 사전 공개</span>
   <p class="disp" id="disp" aria-label="OROT MUSIC"><span class="line"><span>OROT</span></span><span class="line"><span style="--d:.1s">MUSIC.</span></span></p>
   <h2 class="h2 rv" style="margin-top:22px;max-width:18em">AI 음악이 쏟아질수록, <em>믿고 찾을 수 있는 곳</em>이 필요하다</h2>
-  <p class="lede rv">기존 음악시장과 AI 음악시장을 분리해 무분별한 음원 공급을 억제하고, AI 음악 전문 감상·발굴 플랫폼의 <b>유효 청취 데이터</b>로 가능성 있는 곡을 실제 음악가와 연결하는 <b>선별 재제작·발매 모델</b>을 설계했습니다. 초기에는 전자음악 4장르로 시작했고, 400차가 넘는 전략회의로 시장·제품·수익 구조를 혼자 설계하고 있습니다.</p>
+  <p class="lede rv">AI 음악을 기존 시장과 나눠 <b>감상·발굴 플랫폼</b>을 만들고, 반응 좋은 곡을 <b>실제 음악가와 다시 만드는 모델</b>까지 혼자 설계하고 있습니다.</p>
   <div class="meta" style="margin-top:30px">
-    <div class="rv"><span>상태</span><b>사전 공개판 운영 중 (승인 곡 5곡) · 정식 오픈 전</b></div>
-    <div class="rv" style="--d:.04s"><span>장르 전략</span><b>초기 4장르 → 전체 장르 확대 재검토 중</b></div>
-    <div class="rv" style="--d:.08s"><span>다음 전략</span><b>OROT SELECT · 설계 단계, 미출시</b></div>
-    <div class="rv" style="--d:.12s"><span>내 역할</span><b>1인 기획·전략·운영 설계, 개발은 AI 에이전트 활용</b></div>
+    <div class="rv"><span>상태</span><b>사전 공개 중 · 정식 오픈 전</b></div>
+    <div class="rv" style="--d:.04s"><span>장르 전략</span><b>4장르 시작 → 확대 재검토</b></div>
+    <div class="rv" style="--d:.08s"><span>다음 전략</span><b>OROT SELECT (설계 단계)</b></div>
+    <div class="rv" style="--d:.12s"><span>내 역할</span><b>1인 기획·전략·운영, 개발은 AI 에이전트</b></div>
     <div class="rv" style="--d:.16s"><span>주소</span><b>orotmusic.com</b></div>
   </div>
   <div class="ptoc dk rv" role="navigation" aria-label="이 프로젝트 목차"><b>이 프로젝트에서 볼 것</b><div><a href="#os1"><i>01</i>시장 문제와 시장 분리</a><a href="#os2"><i>02</i>초기 세분화: 장르 범위</a><a href="#os3"><i>03</i>두 고객과 여정</a><a href="#os4"><i>04</i>대안 비교와 범위 축소</a><a href="#os5"><i>05</i>구현 화면</a><a href="#os6"><i>06</i>OROT SELECT</a><a href="#os7"><i>07</i>퍼널 KPI와 가드레일</a><a href="#os8"><i>08</i>수익 모델과 단위경제</a><a href="#os9"><i>09</i>차후 업데이트 로드맵</a><a href="#os10"><i>10</i>운영 자동화</a></div></div>
-  <div class="evleg rv"><b>이 프로젝트의 상태 표시</b><span><em class="ev ev-s">전략</em> 기획·의사결정</span><span><em class="ev ev-i">구현</em> 코드·화면 확인 (개발 서버)</span><span><em class="ev ev-t">테스트</em> 격리 환경·날짜 명시</span><span><em class="ev ev-d">배포</em> orotmusic.com 사전 공개판 (2026.12.12 확인)</span><span><em class="ev ev-m">측정</em> 실사용 데이터 — 해당 없음</span><span><em class="ev ev-p">계획</em> 후속·미출시</span></div>
+  <details class="more dk evd"><summary><span>전략 · 구현 · 배포 표시 보는 법</span><i aria-hidden="true"></i></summary><div class="mbody"><div class="evleg"><span><em class="ev ev-s">전략</em> 기획·의사결정</span><span><em class="ev ev-i">구현</em> 코드·화면 확인 (개발 서버)</span><span><em class="ev ev-t">테스트</em> 격리 환경·날짜 명시</span><span><em class="ev ev-d">배포</em> orotmusic.com 사전 공개판 (2026.12.12 확인)</span><span><em class="ev ev-m">측정</em> 실사용 데이터 — 해당 없음</span><span><em class="ev ev-p">계획</em> 후속·미출시</span></div></div></details>
 
   <div class="persp"><div class="devices" data-scrub="tilt">
     <div class="browser"><div class="bar"><i></i><i></i><i></i><span>orotmusic.com · 개발 중 화면</span></div><img src="img/od-home.webp" alt="개발 중인 OROT 홈: 장르 채널 다이얼과 Afro House 채널 카드" width="1400" height="861" loading="lazy"></div>
@@ -1305,7 +1408,7 @@ html{overflow-x:hidden}
   <div class="ocols">
     <div>
       <span class="kick rv" id="os1">01 · 시장 문제와 시장 분리 (가설)</span>
-      <h3 class="rv">AI 곡은 쏟아지는데 듣는 사람은 그대로, <em>시장을 나눠야 한다</em> <em class="ev ev-s">전략</em></h3>
+      <h3 class="rv">AI 곡은 넘치는데 <em>듣는 사람은 그대로</em> <em class="ev ev-s">전략</em></h3>
       <div class="bars grow rv">
         <div class="bar"><span>AI 곡 업로드 비중</span><i style="width:50%"></i><em>50%+</em></div>
         <div class="bar dim"><span>AI 곡 재생 비중</span><i style="width:3%"></i><em>1~3%</em></div>
@@ -1313,11 +1416,11 @@ html{overflow-x:hidden}
         <div class="bar dim"><span>AI 곡 건너뛸 의향</span><i style="width:40%"></i><em>40%</em></div>
       </div>
       <p class="small rv" style="color:var(--nsub);margin-top:14px">자료: Deezer 2026년 7월 발표, Deezer·Ipsos 2025 조사(9,000명)</p>
-      <p class="rv" style="color:#d9d4ce;margin-top:18px">AI 음악이 기존 음악시장에 그대로 쏟아지면 서로 신뢰를 잃는다고 봤습니다. 그래서 무분별한 발매 대신 <b>AI 음악만의 독립된 감상·발굴 시장</b>을 먼저 만들고, 검증된 곡만 바깥으로 내보내는 구조를 출발점으로 삼았습니다. AI 사용 이력을 숨기거나 규제를 우회하는 사업이 아닙니다. <b>OROT 사용자 조사로 입증한 문제가 아니라, 외부 사례와 시장 조사에서 세운 가설</b>입니다.</p>
+      <p class="rv" style="color:#d9d4ce;margin-top:18px">그래서 무분별한 발매 대신 <b>AI 음악만의 감상·발굴 시장</b>을 먼저 만들고, 검증된 곡만 바깥으로 내보내기로 했습니다. 외부 통계로 세운 가설이며, AI 사용을 숨기는 사업이 아닙니다.</p>
     </div>
     <div>
       <span class="kick rv" id="os2">02 · 초기 세분화: 장르 범위</span>
-      <h3 class="rv">처음엔 <em>4장르로 좁혔다</em>, 지금은 넓힐지 다시 따진다</h3>
+      <h3 class="rv">4장르로 시작, <em>확대는 재검토 중</em></h3>
       <div class="evo">
         <div class="rv"><small>초기 결정 · MVP</small><b>전자음악 4장르만</b><p>곡이 적을 때 모든 장르를 열면 빈 검색 결과와 품질 편차, 운영 비용이 커진다고 판단</p></div>
         <div class="rv" style="--d:.06s"><small>2026.12 재검토 · 미확정</small><b>전체 장르로 넓힐까</b><p>세 가지 안을 비용·브랜딩·검색 경험·공급·권리 심사·유료 전환으로 비교 중</p>
@@ -1330,7 +1433,7 @@ html{overflow-x:hidden}
   <div style="margin-top:clamp(48px,6vw,80px)">
     <h3 class="cmp-h rv" style="color:#f3eee8">다른 음악 서비스와 비교: <em>솔직하게</em></h3>
     <p class="rv" style="color:#d9d4ce;max-width:46em">경쟁 AI 음악 플랫폼(AIM Chart)에는 이미 심사, AI 크레딧, 큐레이션이 있습니다. 그래서 "심사"나 "AI 표시"를 OROT만의 무기라고 쓰지 않았습니다. 혼자 운영하는 작은 플랫폼이 현실적으로 할 수 있는 것만 차별점 후보로 남겼습니다.</p>
-<div class="cmp dk rv" style="margin-top:20px"><table><thead><tr><th>비교 항목</th><th>대형 스트리밍</th><th>AI 음악 플랫폼<br>(AIM Chart · Souna 등)</th><th>OROT · 1인 운영의 현실</th></tr></thead><tbody>
+<details class="more dk"><summary><span>항목별 비교표 보기</span><i aria-hidden="true"></i></summary><div class="mbody"><div class="cmp dk rv" style="margin-top:20px"><table><thead><tr><th>비교 항목</th><th>대형 스트리밍</th><th>AI 음악 플랫폼<br>(AIM Chart · Souna 등)</th><th>OROT · 1인 운영의 현실</th></tr></thead><tbody>
 <tr><th scope="row">곡 수 · 인지도</th><td>압도적</td><td>이미 확보</td><td class="me"><b>열세</b> — 정면 경쟁 불가. 그래서 범위를 좁혀 시작</td></tr>
 <tr><th scope="row">심사 · AI 표시</th><td>일부 표시</td><td>심사·AI 크레딧 <b style="color:#f3eee8">이미 있음</b></td><td class="me">차별점 아님. <b>자동 기술 분석이 1차</b>, 사람은 최종 확인만 해야 혼자 감당 가능</td></tr>
 <tr><th scope="row">차트</th><td>재생 수 기반</td><td>자체 차트 운영</td><td class="me"><b>실제 유효 청취만 집계</b>, 집계 전엔 순위 비노출. 가짜 재생·합성 순위는 표시 안 함</td></tr>
@@ -1338,13 +1441,13 @@ html{overflow-x:hidden}
 <tr><th scope="row">창작자에게</th><td>유통사 경유</td><td>업로드·노출</td><td class="me">비공개 초안 → 분석 → 승인 흐름과 <b>품질 피드백</b> (설계 단계)</td></tr>
 <tr><th scope="row">창작자 기회</th><td>유통 수익 중심</td><td>노출·차트</td><td class="me"><b>OROT SELECT</b> — 반응 좋은 곡을 실제 음악가와 재제작 (설계·미검증)</td></tr>
 <tr><th scope="row">운영 비용</th><td>대규모 조직</td><td>팀 운영</td><td class="me"><b>작게 시작해서 가능한 것만</b> — 기능 수보다 오픈 필수 과제 우선</td></tr>
-</tbody></table></div><p class="small src rv" style="color:var(--nsub)">경쟁사 내용: 2026.12.06 AIM Chart 기능·정책 검토(OROT 전략회의 기록, 공식 원문 재확인 필요). "유일한 서비스"·"경쟁사 없음"으로 쓰지 않음. OROT 항목은 모두 차별화 "가설"이며 실사용 데이터로 아직 검증하지 않음</p>
+</tbody></table></div></div></details><p class="small src rv" style="color:var(--nsub)">경쟁사 내용: 2026.12.06 AIM Chart 기능·정책 검토(OROT 전략회의 기록, 공식 원문 재확인 필요). "유일한 서비스"·"경쟁사 없음"으로 쓰지 않음. OROT 항목은 모두 차별화 "가설"이며 실사용 데이터로 아직 검증하지 않음</p>
   </div>
 
   <!-- 페르소나 · 니즈 -->
   <div style="margin-top:clamp(80px,10vw,140px)">
     <span class="kick rv" id="os3">03 · 두 고객과 여정</span>
-    <h2 class="h2 rv">듣는 사람과 만드는 사람, <em>두 개의 퍼널</em>을 따로 설계했다</h2>
+    <h2 class="h2 rv">듣는 사람과 만드는 사람, <em>퍼널 두 개</em></h2>
     <div class="needs dk">
       <div class="nd rv"><small>수요자 · 무료 청취자</small><h3>"내 취향 곡을 빨리 찾고 싶다"</h3><ul><li>유입 → 장르 탐색 → 곡 상세</li><li><b>첫 정상 재생</b> → 유효 청취</li><li>저장·플레이리스트 → <b>재방문</b></li></ul><p class="leak"><i>먼저 막을 이탈</i>무결과 검색 · 첫 재생 오류</p></div>
       <div class="meet rv" style="--d:.08s"><small>둘을 잇는 것</small><b>믿을 수 있는<br>공개 과정</b><span>권리·품질을 확인한 곡만, 실제 청취만 세는 차트</span></div>
@@ -1352,26 +1455,25 @@ html{overflow-x:hidden}
     </div>
     <p class="small rv" style="color:var(--nsub);margin-top:12px">SELECT 단계에서는 고객이 둘 더 생깁니다: 일감이 필요한 <b>가수·래퍼·프로듀서·세션·엔지니어</b>, 제작비를 부담할 <b>아티스트·레이블</b>. 모든 고객군의 니즈와 지불 의사는 조사 전 가설입니다. 지불 의사와 재방문은 출시 후 검증 대상으로 남겨 뒀습니다.</p>
 
-    <h3 class="cmp-h rv" style="color:#f3eee8">전략회의에서 내린 <em>핵심 결정</em></h3>
-    <div class="strat dk">
+    <details class="more dk"><summary><span>전략회의 핵심 결정 4가지</span><i aria-hidden="true"></i></summary><div class="mbody"><div class="strat dk">
       <div class="rv"><small>결정 1 · 범위</small><b>4장르로 시작</b><p>정면 경쟁 대신 장르 정체성과 콘텐츠 밀도부터 (과거 MVP 결정). 현재 확대 재검토 중</p></div>
       <div class="rv" style="--d:.05s"><small>결정 2 · 신뢰</small><b>공급량보다 권리·품질</b><p>권리 11항목 + 사람이 듣는 품질 5축을 분리해 판단 (설계 단계, 실운영 미승인)</p></div>
       <div class="rv" style="--d:.1s"><small>결정 3 · 차트</small><b>가짜 순위는 안 보인다</b><p>합성 카탈로그, 가짜 재생 수, 검증 안 된 TOP 순위를 운영 화면에서 제외</p></div>
       <div class="rv" style="--d:.15s"><small>결정 4 · 수익</small><b>설계와 출시를 분리</b><p>유료 순위·심사 통과 판매·수익 보장·발매 보장은 금지. 결제·정산·환불·원가 근거 없이는 결제를 열지 않음</p></div>
-    </div>
+    </div></div></details>
   </div>
 
   <!-- 그로스 모델 -->
   <div style="margin-top:clamp(80px,10vw,140px)">
     <span class="kick rv" id="os4">04 · 대안 비교와 범위 축소</span>
-    <h2 class="h2 rv">기능을 늘리는 대신 <em>검증에 필요한 범위</em>를 골랐다 <em class="ev ev-s">전략</em></h2>
-    <p class="lede rv" style="color:#d9d4ce">창작자 수익화를 풀려고 AI 음악 거래, 가수·프로듀서 매칭, 제작 중개, 유통, 구독, 정산까지 검토했습니다. 한 번에 다 만들면 권리·분쟁·정산·개발 비용이 감당되지 않아, 기존 사이트로 돌아와 <b>차트 기반 선별 재제작</b>을 핵심 가설로 남겼습니다.</p>
+    <h2 class="h2 rv">다 만들지 않고 <em>검증할 것만</em> <em class="ev ev-s">전략</em></h2>
+    <p class="lede rv" style="color:#d9d4ce">거래·매칭·유통·정산까지 검토했지만 혼자 감당할 수 없어, <b>기존 사이트 위에 선별 재제작만</b> 얹기로 했습니다.</p>
 <div class="pick rv" aria-label="대안 3개 중 기존 사이트 위에 SELECT를 얹는 안을 우선 검증"><div class="p1"><b>기존 AI 음원사이트</b><span>기반으로 유지</span></div><div class="p2"><b>종합 제작·거래·유통</b><span>초기 보류</span></div><div class="p3"><b>기존 사이트 + SELECT</b><span>우선 검증</span></div></div>
-<div class="cmp dk rv" style="margin-top:22px"><table><thead><tr><th>대안</th><th>장점</th><th>핵심 한계</th><th>판정</th></tr></thead><tbody>
+<details class="more dk"><summary><span>대안별 장점·한계 표</span><i aria-hidden="true"></i></summary><div class="mbody"><div class="cmp dk rv" style="margin-top:22px"><table><thead><tr><th>대안</th><th>장점</th><th>핵심 한계</th><th>판정</th></tr></thead><tbody>
 <tr><th scope="row">기존 AI 음원사이트만</th><td>기존 자산 활용, 운영 범위 작음</td><td>청취·차트만으로는 창작자 수익화와 차별성 부족 가능</td><td class="me"><b>핵심 제품 유지</b></td></tr>
 <tr><th scope="row">종합 제작·거래·유통 플랫폼</th><td>수익원 다양, 음악가 경제활동</td><td>권리·분쟁·정산·제작 관리·개발 비용 급증</td><td class="me"><b>초기 보류</b></td></tr>
 <tr><th scope="row">기존 사이트 + SELECT</th><td>감상·차트 활용, 선별된 곡에만 사람의 재제작 기회</td><td>부정 재생, 제작비, 유통 적격성, 구매 수요 미검증</td><td class="me"><b>우선 검증 전략</b></td></tr>
-</tbody></table></div>
+</tbody></table></div></div></details>
     <div class="scope rv">
       <div><small>유지</small><p>Home · Discover · Chart · 장르 · 플레이리스트 · 플레이어, 아티스트 프로필 · 비공개 초안 · 기술 분석 · 권리·품질 심사 · 관리자</p></div>
       <div><small>보류</small><p>전면 구인구직·제작 거래 마켓, 직접 글로벌 유통·로열티 정산, 영상·게임·매장 음악 라이선스, DJ 특화 유료 기능</p></div>
@@ -1379,21 +1481,22 @@ html{overflow-x:hidden}
       <div class="no"><small>금지</small><p>유료 순위, 심사 통과 판매, 수익·발매 보장, AI 사용 은폐</p></div>
     </div>
     <p class="small rv" style="color:var(--nsub);margin-top:10px">제외·보류는 포트폴리오와 로드맵 기준입니다. 코드에서 실제 삭제가 끝났다는 뜻은 아닙니다.</p>
-    <h3 class="cmp-h rv" style="color:#f3eee8">쌓인 아이디어를 <em>덜어낸 기록</em></h3>
+    <details class="more dk"><summary><span>쌓인 아이디어를 덜어낸 기록 (29건 · 17건 · P0~P5)</span><i aria-hidden="true"></i></summary><div class="mbody"><h3 class="cmp-h rv" style="color:#f3eee8">쌓인 아이디어를 <em>덜어낸 기록</em></h3>
     <div class="dedup">
         <div class="rv"><b>29건</b><span>중복 실행 후보를 통합</span></div>
         <div class="rv" style="--d:.06s"><b>17건</b><span>보류·폐기·수정 검토로 분류</span></div>
         <div class="rv" style="--d:.12s"><b>P0~P5</b><span>배포·재생·권리·가입·복구·실측 순으로 재배치</span></div>
       </div>
       <div class="ladder rv"><small>상태를 섞어 말하지 않는 기준</small><ol><li>코드 구현</li><li>로컬 테스트 통과</li><li>스테이징 배포</li><li>실서비스 사용</li><li>실제 매출</li></ol><p>예: 격리 환경 SQL 테스트 59/59 통과는 "운영 출시"가 아니라 2단계로 적습니다.</p></div>
-      <p class="small rv" style="color:var(--nsub);margin-top:10px">숫자는 정리 원장의 건수이며, 모두 실제 폐기·코드 제거가 끝났다는 뜻은 아닙니다.</p>
+      <p class="small rv" style="color:var(--nsub);margin-top:10px">숫자는 정리 원장의 건수이며, 모두 실제 폐기·코드 제거가 끝났다는 뜻은 아닙니다.</p></div></details>
   </div>
 
   <!-- 화면별 그로스 장치 -->
   <div style="margin-top:clamp(80px,10vw,140px)">
     <span class="kick rv" id="os5">05 · 구현 화면 (Claude 에이전트 · React · Spring · Supabase)</span>
-    <h2 class="h2 rv">개발 중인 사이트의 화면마다 <em>맡은 퍼널 단계</em>가 있다 <em class="ev ev-i">구현</em></h2>
-    <p class="small rv" style="color:var(--nsub);margin:-6px 0 18px">아래는 개발 서버 캡처(2026.12)이며 곡·숫자는 테스트용 데모 데이터입니다. 실제 공개 사이트(orotmusic.com 사전 공개판)에는 홈·음악·차트·장르·플레이리스트·곡 제출이 열려 있고, 차트는 <b>실제 청취 집계 전이라 순위를 보여 주지 않습니다</b>. "가짜 순위 비노출" 결정이 실제 배포 화면에 반영된 상태입니다. <em class="ev ev-d">배포</em></p>
+    <h2 class="h2 rv">화면마다 <em>맡은 퍼널 단계</em> <em class="ev ev-i">구현</em></h2>
+    <p class="small rv" style="color:var(--nsub);margin:-6px 0 18px">개발 서버 캡처 · 데모 데이터. 실제 공개 사이트(orotmusic.com)는 청취 집계 전이라 <b>차트 순위를 보여 주지 않습니다</b>. <em class="ev ev-d">배포</em></p>
+    <span class="stswipe">← 옆으로 넘겨 화면 6개 보기</span>
     <div class="story">
       <div id="osteps"></div>
       <div class="stage" aria-hidden="true"><div class="frame" id="oframe"></div><p class="cap" id="ocap"></p></div>
@@ -1403,8 +1506,8 @@ html{overflow-x:hidden}
   <!-- SELECT · KPI · 단위경제 · 로드맵 -->
   <div style="margin-top:clamp(80px,10vw,140px)">
     <span class="kick rv" id="os6">06 · OROT SELECT (신규 전략)</span>
-    <h2 class="h2 rv">차트를 넘어 <em>실제 음악 제작 기회</em>로 <em class="ev ev-p">설계 · 미출시 · 미검증</em></h2>
-    <p class="lede rv" style="color:#d9d4ce">일정 기간 좋은 반응을 얻은 AI 데모를 유효 청취와 독립 심사로 고르고, 실제 가수·프로듀서·엔지니어와 연결해 <b>사람이 다시 만드는</b> 모델입니다. AI 창작자에게는 작품을 살릴 기회를, 일감이 필요한 음악가에게는 작업 기회를 줍니다. 권리·제작비·유통 적격성을 충족한 곡만 발매 후보가 됩니다. "SELECT"는 가칭이며 이름·선정 기준·가격·계약은 미확정입니다.</p>
+    <h2 class="h2 rv">반응 좋은 AI 곡을 <em>사람이 다시 만든다</em> <em class="ev ev-p">설계 · 미출시 · 미검증</em></h2>
+    <p class="lede rv" style="color:#d9d4ce">반응이 오래 좋은 AI 데모를 골라, 일감이 필요한 <b>가수·프로듀서·엔지니어</b>와 다시 만듭니다. 권리·제작비·유통 조건을 넘은 곡만 발매 후보입니다. <small class="ldn">가칭 · 기준·가격·계약 미확정</small></p>
     <ol class="loop rv">
       <li><b>무료 감상</b><span>유입 → 실제 유효 청취·저장</span></li>
       <li><b>후보 발굴</b><span>일정 기간 상위권 유지 또는 전문가 추천</span></li>
@@ -1415,18 +1518,18 @@ html{overflow-x:hidden}
       <li><b>발매 심사</b><span>권리 · 품질 · AI 사용 이력 · 유통사별 적격성</span></li>
       <li><b>선별 외부 발매</b><span>승인된 곡만 파트너 유통 → 계약 정산 → 재참여</span></li>
     </ol>
-    <div class="selr">
+    <details class="more dk"><summary><span>SELECT 운영 원칙 4가지 (1위≠자동 발매 등)</span><i aria-hidden="true"></i></summary><div class="mbody"><div class="selr">
       <div class="rv"><small>1위 ≠ 자동 발매</small><p>순위는 심사 기회일 뿐입니다. 유지 기간·최소 고유 청취자·부정 재생 필터·선정 건수는 실측 후 확정하고, 트래픽이 적을 땐 1위를 보상 기준으로 쓰지 않습니다.</p></div>
       <div class="rv" style="--d:.05s"><small>OROT가 제작비를 대지 않음</small><p>초기 직접 보조금·무조건 제작비 지원은 제외. 음악가가 스스로 견적을 내고 적정 보수를 보호합니다.</p></div>
       <div class="rv" style="--d:.1s"><small>신규 기능은 최소로</small><p>후보 상태 · 참여 신청 · 제작비·권리·계약 체크 · 진행 현황·정산 관리만. 종합 스튜디오나 거래 시스템은 만들지 않습니다.</p></div>
       <div class="rv" style="--d:.15s"><small>권리와 거래 안전</small><p>사람이 다시 불러도 비AI 인정·발매 승인이 보장되지 않습니다. AI 이력은 투명하게 관리하고, 승인된 결제·지급 대행과 작업 범위·검수·환불·분쟁 절차를 둡니다. 법률 검토 전 미확정.</p></div>
-    </div>
+    </div></div></details>
   </div>
 
   <div style="margin-top:clamp(80px,10vw,140px)">
     <span class="kick rv" id="os7">07 · 퍼널 KPI와 가드레일</span>
-    <h2 class="h2 rv">청취에서 발매까지, <em>단계마다 잴 것</em> <em class="ev ev-s">측정 설계</em></h2>
-<div class="cmp dk rv" style="margin-top:22px"><table><thead><tr><th>단계</th><th>지표 · 정의</th><th>상태</th></tr></thead><tbody>
+    <h2 class="h2 rv">청취부터 발매까지 <em>잴 숫자</em> <em class="ev ev-s">측정 설계</em></h2>
+<details class="more dk"><summary><span>단계별 KPI 9개와 상태 표</span><i aria-hidden="true"></i></summary><div class="mbody"><div class="cmp dk rv" style="margin-top:22px"><table><thead><tr><th>단계</th><th>지표 · 정의</th><th>상태</th></tr></thead><tbody>
 <tr><th scope="row">유입 → 청취</th><td>첫 유효 청취 세션 ÷ 적격 방문 세션</td><td class="me">계측 여부 확인 필요</td></tr>
 <tr><th scope="row">탐색</th><td>검색 후 실제 재생 시작 세션 ÷ 검색 세션</td><td class="me">측정 설계</td></tr>
 <tr><th scope="row">유지</th><td>첫 유효 청취 후 7일 내 재청취 사용자 ÷ 최초 청취 코호트</td><td class="me">측정 설계</td></tr>
@@ -1436,11 +1539,11 @@ html{overflow-x:hidden}
 <tr><th scope="row">창작자 · 음악가 성과</th><td>판매곡 비율, 비용 회수율, 실제 지급액 · 첫 수익까지 기간, 실질 시간당 보수, 재참여</td><td class="me">미측정</td></tr>
 <tr><th scope="row">사업</th><td>상품별 공헌이익, 유료 CAC, 재구매, 환불·분쟁비, 월간 세후 잔액·현금</td><td class="me">가정 · 측정 설계</td></tr>
 <tr><th scope="row">보호 (가드레일)</th><td>부정 재생, 중복·권리 위반, 발매 거절, 발매 집중도, 지급 의무, 저장·전송·심사 원가</td><td class="me">가드레일 설계</td></tr>
-</tbody></table></div>
+</tbody></table></div></div></details>
     <div class="ladder rv" style="margin-top:14px"><small>용어 정의</small><p style="margin-top:8px;color:#d9d1c8"><b>유효 청취</b> = 정상적으로 일정 시간 이상 재생된 청취. 같은 사용자의 반복·비정상 재생과 운영자·테스트 재생은 제외합니다. 기준 시간(초)과 반복 한도는 실측 데이터를 본 뒤 확정합니다. <b>가장 먼저 볼 숫자</b>는 "첫 유효 청취 후 7일 재청취율"입니다. 다시 듣지 않는 곳에서는 차트도, SELECT 후보도 의미가 없기 때문입니다.</p></div>
     <p class="small rv" style="color:var(--nsub);margin-top:10px">이전 계획의 HOOK → 곡 탐색 지표는 HOOK 제외 결정에 따라 삭제했습니다. 이벤트 이름과 수집 여부는 실제 코드·Analytics 확인 전 확정하지 않습니다.</p>
   <div style="margin-top:clamp(60px,8vw,110px)">
-    <h3 class="cmp-h rv" id="cold" style="color:#f3eee8">첫 사용자를 어떻게 모을까: <em>공급부터 채운다</em> <em class="ev ev-p">실험 계획 · 미실행</em></h3>
+    <h3 class="cmp-h rv" id="cold" style="color:#f3eee8">첫 사용자: <em>곡부터 채운다</em> <em class="ev ev-p">실험 계획 · 미실행</em></h3>
     <p class="rv" style="color:#b5aca3;font-size:15.5px;max-width:52em">음악 플랫폼은 곡이 없으면 듣는 사람이 오지 않고, 듣는 사람이 없으면 창작자가 오지 않습니다. 광고비를 쓰기 전에 이 순서를 정했습니다.</p>
     <div class="scope">
       <div><small>1 · 공급 밀도</small><p>4장르로 좁혀 장르마다 들을 곡이 있게 함. 지금 사전 공개판은 승인 곡 5곡으로 시작</p></div>
@@ -1455,8 +1558,8 @@ html{overflow-x:hidden}
   <div style="margin-top:clamp(80px,10vw,140px)">
     <span class="kick rv" id="os8">08 · 수익 모델과 단위경제</span>
     <h2 class="h2 rv">거래가 늘수록 <em>손실이 커지지 않게</em> <em class="ev ev-s">시뮬레이션 · 실적 아님</em></h2>
-    <p class="lede rv" style="color:#d9d4ce">무료로 들어오게 하고, 정식 데모 등록의 소액 유료화와 실제 제작·거래 수수료로 최소 마진을 만드는 구조를 비교했습니다. 유료 등록은 심사·카탈로그 서비스의 대가이며, 구매자가 없는 상태에서는 등록비를 늘리지 않습니다.</p>
-<div class="cmp dk rv" style="margin-top:22px"><table><thead><tr><th>항목</th><th>검증 후보 가격</th><th>1건당 공헌이익 (예시 계산)</th></tr></thead><tbody>
+    <p class="lede rv" style="color:#d9d4ce">무료로 들어오고, <b>등록비와 거래 수수료</b>로 최소 마진을 내는 구조입니다.</p>
+<details class="more dk"><summary><span>상품별 가격 후보와 공헌이익 표</span><i aria-hidden="true"></i></summary><div class="mbody"><div class="cmp dk rv" style="margin-top:22px"><table><thead><tr><th>항목</th><th>검증 후보 가격</th><th>1건당 공헌이익 (예시 계산)</th></tr></thead><tbody>
 <tr><th scope="row">청취 · 가입 · 음악가 기본 프로필</th><td>0원</td><td class="me">무료 이용 비용을 별도 측정</td></tr>
 <tr><th scope="row">건별 정식 등록</th><td>4,900원 vs 5,900원 (가격 실험)</td><td class="me">5,900원 기준 약 1,598원</td></tr>
 <tr><th scope="row">선택형 창작자 구독</th><td>14,900원/월, 최대 3곡 심사</td><td class="me">한도를 전부 쓴다고 보고 약 2,375원</td></tr>
@@ -1464,7 +1567,7 @@ html{overflow-x:hidden}
 <tr><th scope="row">제작 중개</th><td>수수료 10%</td><td class="me">10만 원 제작 시 약 2,091원</td></tr>
 <tr><th scope="row">외부 발매 · 정산</th><td>계약별</td><td class="me">초기 매출 0원 가정, 유통 계약 전 보류</td></tr>
 </tbody></table></div>
-    <p class="small rv" style="color:var(--nsub);margin-top:10px">가정: 일반과세 중개사업자, 가격에 VAT 포함, 결제 수수료 총액의 4.5%, 직접 처리비 등록 3,500원 · 판매 600원 · 제작 2,500원. 예) 등록 5,900 ÷ 1.1 − 5,900 × 4.5% − 3,500 ≈ 1,598원. 실제 PG·세액·인건비 견적 아님.</p>
+    <p class="small rv" style="color:var(--nsub);margin-top:10px">가정: 일반과세 중개사업자, 가격에 VAT 포함, 결제 수수료 총액의 4.5%, 직접 처리비 등록 3,500원 · 판매 600원 · 제작 2,500원. 예) 등록 5,900 ÷ 1.1 − 5,900 × 4.5% − 3,500 ≈ 1,598원. 실제 PG·세액·인건비 견적 아님.</p></div></details>
     <div class="fall rv"><b class="ct">등록 1건 5,900원을 받으면 얼마가 남나 <em>예시 계산</em></b>
       <div class="fl base" style="--l:0%;--w:100%;--i:0"><span>받은 돈</span><div class="vtr"><i></i></div><em>5,900원</em></div>
       <div class="fl minus" style="--l:90.9%;--w:9.1%;--i:1"><span>부가세</span><div class="vtr"><i></i></div><em>−536원</em></div>
@@ -1477,12 +1580,12 @@ html{overflow-x:hidden}
       <div class="dr dp"><span>기준 시나리오</span><div class="vtr"><i style="--w:46%"></i></div><em>+13.89만</em></div>
       <div class="dr dn"><span>거래 20% 감소</span><div class="vtr"><i style="--w:40%"></i></div><em>−11.89만</em></div>
     </div>
-    <div class="stress">
+    <details class="more dk"><summary><span>시나리오 조건과 월간 세후 흑자 조건</span><i aria-hidden="true"></i></summary><div class="mbody"><div class="stress">
       <div class="rv"><small>스트레스 테스트 · 기준</small><b>+13.89만 원</b><p>월 등록 500곡 · 판매 600건 · 제작 120건, 고정비 100만 원, 대표자 보험료 등 30만 원, 이익의 15% 세금 충당 → 대표자 월 추정 잔액</p></div>
       <div class="rv neg" style="--d:.06s"><small>모든 거래량 20% 감소</small><b>−11.89만 원</b><p>같은 가격·비용에서 거래만 줄어도 적자. 그래서 가격 확정과 확장을 보류했습니다.</p></div>
     </div>
     <p class="small rv" style="color:var(--nsub);margin-top:10px"><b>가상 시뮬레이션이며 실제 매출·세후 이익·법정 세율이 아닙니다.</b> 이전 종합 거래형 모델을 평가한 숫자라 SELECT의 예상 매출로 쓰지 않으며, SELECT 수익은 별도 수요·원가 산정 전입니다.</p>
-    <div class="ladder rv" style="margin-top:16px"><small>월간 세후 흑자 조건</small><p style="margin-top:8px;color:#d9d1c8">서버 · 저장·전송 · 심사 인력 · 고객지원 · 마케팅 · 회계·법률 · 결제·지급 · 환불·분쟁 · 세금 · 보험료를 모두 넣고도 흑자, 판매자 지급금과 가용 현금은 별도 보호. 거래 감소와 원가 상승을 동시에 시험합니다. 매출 없이 고정비가 있으면 적자이며 흑자를 보장할 수 없습니다.</p></div>
+    <div class="ladder rv" style="margin-top:16px"><small>월간 세후 흑자 조건</small><p style="margin-top:8px;color:#d9d1c8">서버 · 저장·전송 · 심사 인력 · 고객지원 · 마케팅 · 회계·법률 · 결제·지급 · 환불·분쟁 · 세금 · 보험료를 모두 넣고도 흑자, 판매자 지급금과 가용 현금은 별도 보호. 거래 감소와 원가 상승을 동시에 시험합니다. 매출 없이 고정비가 있으면 적자이며 흑자를 보장할 수 없습니다.</p></div></div></details>
   </div>
 
   <div style="margin-top:clamp(80px,10vw,140px)">
@@ -1505,11 +1608,11 @@ html{overflow-x:hidden}
     <span class="kick rv" id="os10">10 · 운영 자동화 (n8n)</span>
     <h2 class="h2 rv">1인 운영의 병목을 <em>n8n</em>으로 푼다</h2>
     <p class="lede rv">실측 데이터가 쌓이기 전, 지표와 측정 계획에 맞춰 자동화를 먼저 설계했습니다.</p>
-    <div class="wf">
+    <details class="more dk"><summary><span>n8n 자동화 흐름 3개 보기</span><i aria-hidden="true"></i></summary><div class="mbody"><div class="wf">
       <div class="rv"><span class="tag">설계</span><h4>신규 청취자 재방문</h4><ol class="flow"><li>가입 웹훅</li><li>당일 환영 메일</li><li>3일차 비슷한 곡 추천</li><li>7일 미재생 시 복귀 메일</li></ol><p>지표: 7일 재방문 청취율</p></div>
       <div class="rv" style="--d:.08s"><span class="tag">설계</span><h4>주간 퍼널 리포트</h4><ol class="flow"><li>매주 월요일 실행</li><li>GA4·Amplitude API 조회</li><li>시트 누적, Claude 요약</li><li>메일·디스코드 발송</li></ol><p>지표: 첫 유효 청취 · 7일 재방문 · 가드레일</p></div>
       <div class="rv" style="--d:.16s"><span class="tag">설계</span><h4>신곡 출시 배포</h4><ol class="flow"><li>운영자 곡 승인</li><li>채널별 문구 초안</li><li>UTM 링크 생성</li><li>SNS 예약 게시</li></ol><p>지표: 채널별 첫 유효 청취</p></div>
-    </div>
+    </div></div></details>
   </div>
 
   <div class="limits">
@@ -1529,7 +1632,7 @@ html{overflow-x:hidden}
     <div class="rv"><h3>전략</h3><ul><li><b>3C · STP</b> · 포지셔닝 재정의</li><li><b>고객 여정 지도</b> · 6단계 설계</li><li><b>AARRR</b> · 단계별 캠페인</li><li><b>가치사다리</b> · 무료 교육 리드</li></ul></div>
     <div class="rv" style="--d:.06s"><h3>측정 · 분석</h3><ul><li><b>GA4 · GTM</b> · 이벤트 택소노미</li><li><b>Amplitude</b> · 퍼널 · 리텐션</li><li><b>코호트 · LTV</b> · 단위경제</li><li><b>대시보드</b> · 북극성 지표</li></ul></div>
     <div class="rv" style="--d:.12s"><h3>데이터 수집</h3><ul><li><b>공정위 · 행안부</b> 공공 API</li><li><b>네이버 검색광고</b> 키워드량</li><li><b>유튜브 댓글</b> 분류</li><li><b>설문</b> 설계 · 분석</li></ul></div>
-    <div class="rv" style="--d:.18s"><h3>만들기 · 자동화</h3><ul><li><b>랜딩페이지</b> 기획 · 개편</li><li><b>Claude 에이전트</b> 개발 운영</li><li><b>n8n</b> 워크플로 설계</li><li><b>AEO</b> · 구조화 데이터</li></ul></div>
+    <div class="rv" style="--d:.18s"><h3>만들기 · 자동화</h3><ul><li><b>랜딩페이지</b> 기획 · 개편</li><li><b>Claude 에이전트</b> 개발 운영</li><li><b>n8n</b> 워크플로 설계</li><li><b>AEO</b> · 구조화 데이터</li><li><b>Adobe Photoshop</b> · ACP 국제자격증</li></ul></div>
   </div>
   <div class="how">
     <div class="rv"><b>평균은 보장이 아니다</b><p>최고 기록 대신 공시 평균을 쓰고, 숫자 옆에 출처와 기준 시점을 적습니다.</p></div>
@@ -1539,7 +1642,7 @@ html{overflow-x:hidden}
 </div></section>
 
 <footer class="band" id="contact" data-nav="dk"><div class="w">
-  <p class="big rv">함께 일할<br>이야기를 기다립니다.</p>
+  <p class="big rv">함께 일할 <br>이야기를 기다립니다.</p>
   <div class="contact">
     <div class="rv"><span>이름</span><span>전호윤</span></div>
     <div class="rv" style="--d:.05s"><span>이메일</span><a href="mailto:orotcoffee@gmail.com">orotcoffee@gmail.com</a></div>
@@ -1662,6 +1765,37 @@ addEventListener('scroll',on,{passive:true});addEventListener('resize',on);upd()
 (()=>{const el=document.getElementById('cd26');if(!el)return;const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
  const run=()=>{if(reduce){el.textContent='1';el.classList.add('done');return}let v=26;const go=()=>{v--;el.textContent=v;if(v>1)setTimeout(go,Math.max(38,140-v*4));else el.classList.add('done')};setTimeout(go,900)};
  const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){run();io.disconnect()}});io.observe(el)})();
+
+(()=>{const c=document.querySelector('.pairs.car');if(!c)return;const bs=[...document.querySelectorAll('.ptabs button')];const ps=[...c.children];
+ bs.forEach((b,i)=>b.addEventListener('click',()=>c.scrollTo({left:ps[i].offsetLeft-c.offsetLeft,behavior:'smooth'})));
+ let tk=0;c.addEventListener('scroll',()=>{if(tk)return;tk=requestAnimationFrame(()=>{tk=0;const i=Math.round(c.scrollLeft/c.clientWidth);bs.forEach((b,k)=>b.classList.toggle('on',k===i))})},{passive:true});
+ document.querySelectorAll('.more').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)d.querySelectorAll('[data-n]').forEach(e=>{e.textContent=e.dataset.n})}));})();
+
+(()=>{const w=document.createElement('div');w.id='where';w.setAttribute('aria-hidden','true');document.body.appendChild(w);
+ const ks=[...document.querySelectorAll('.kick[id]')].map(k=>{const m=k.textContent.trim().match(/^(\d+)\s*·\s*(.+)$/);const proj=k.closest('#orot')?'OROT':'하나돈까스';return m?{k,html:`<i>${proj}</i><b>${m[1]}</b>${m[2].replace(/\s*\(.*\)$/,'')}`}:null}).filter(Boolean);
+ const ends=[document.getElementById('skills'),document.getElementById('work')];let cur=null,tk=0;
+ const upd=()=>{tk=0;const y=innerHeight*.35;let a=null;for(const o of ks){if(o.k.getBoundingClientRect().top<y)a=o;else break}
+  const s=document.getElementById('skills');if(s&&s.getBoundingClientRect().top<innerHeight*.6)a=null;
+  const o=document.getElementById('orot');if(a&&o&&o.getBoundingClientRect().top<y&&!a.k.closest('#orot'))a=null;
+  if(a!==cur){cur=a;if(a)w.innerHTML=a.html;w.classList.toggle('on',!!a)}
+  w.classList.remove('idle');clearTimeout(w._t);w._t=setTimeout(()=>w.classList.add('idle'),1400)};
+ addEventListener('scroll',()=>{if(!tk)tk=requestAnimationFrame(upd)},{passive:true});upd();})();
+
+(()=>{const mk=(sc,cls)=>{if(!sc)return;const items=[...sc.children].filter(e=>e.nodeType===1);const n=items.length;if(n<2)return;
+ const c=document.createElement('div');c.className='swc '+cls;c.innerHTML='<button type="button" aria-label="이전">‹</button><div class="dots">'+items.map(()=>'<i></i>').join('')+'</div><span class="cnt"></span><button type="button" aria-label="다음">›</button>';
+ sc.after(c);const [pb,nb]=c.querySelectorAll('button'),ds=[...c.querySelectorAll('.dots i')],cnt=c.querySelector('.cnt');
+ const idx=()=>{const l=sc.scrollLeft,x0=items[0].offsetLeft;let b=0,bd=1e9;items.forEach((e,i)=>{const d=Math.abs(e.offsetLeft-x0-l);if(d<bd){bd=d;b=i}});if(sc.scrollLeft+sc.clientWidth>=sc.scrollWidth-4)b=n-1;return b};
+ const go=i=>{i=Math.max(0,Math.min(n-1,i));sc.scrollTo({left:items[i].offsetLeft-items[0].offsetLeft,behavior:'smooth'})};
+ let last=-1;const upd=()=>{const i=idx();if(i===last)return;last=i;ds.forEach((d,k)=>d.classList.toggle('on',k===i));cnt.textContent=(i+1)+' / '+n;pb.disabled=i===0;nb.disabled=i===n-1};
+ let tk=0;sc.addEventListener('scroll',()=>{if(!tk)tk=requestAnimationFrame(()=>{tk=0;upd()})},{passive:true});
+ pb.onclick=()=>go(idx()-1);nb.onclick=()=>go(idx()+1);ds.forEach((d,k)=>{d.style.cursor='pointer';d.onclick=()=>go(k)});upd();addEventListener('resize',()=>{last=-1;upd()});
+ if(matchMedia('(pointer:fine)').matches){sc.classList.add('drag');sc.addEventListener('dragstart',e=>e.preventDefault());let down=0,sx=0,sl=0,mv=0,si=0;
+  sc.addEventListener('pointerdown',e=>{if(e.button!==0||sc.scrollWidth<=sc.clientWidth+2)return;down=1;mv=0;sx=e.clientX;sl=sc.scrollLeft;si=idx()});
+  addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-sx;if(Math.abs(dx)>4&&!mv){mv=1;sc.classList.add('dragging')}if(mv){sc.scrollLeft=sl-dx;e.preventDefault()}});
+  addEventListener('pointerup',e=>{if(!down)return;down=0;if(mv){sc.classList.remove('dragging');const dx=e.clientX-sx;go(Math.abs(dx)>40?si+(dx<0?1:-1):si);
+   const stop=ev=>{ev.preventDefault();ev.stopPropagation()};sc.addEventListener('click',stop,{capture:true,once:true});setTimeout(()=>sc.removeEventListener('click',stop,{capture:true}),50)}});}
+ };
+ mk(document.getElementById('osteps'),'dk osw');document.querySelectorAll('.pairs.car').forEach(p=>mk(p,'lt psw'));})();
 </script>
 </body>
 </html>
