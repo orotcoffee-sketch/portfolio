@@ -1,0 +1,1512 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>그로스 마케터 포트폴리오</title>
+<meta name="claude:search" content="그로스 마케터 지원용 포트폴리오. 프랜차이즈 가맹 모집 사이트를 진단하고 개편한 전후 비교, 차별점, 퍼널 측정과 가설 실험, 그리고 개발 중인 AI 전자음악 플랫폼 OROT MUSIC의 시장 분리 전략, 범위 축소, OROT SELECT 설계, 단위경제, n8n 자동화를 담은 원페이지 케이스 스터디입니다.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121010);--ink:light-dark(#17130f,#f3eee8);--sub:light-dark(#6b5e52,#b5aaa0);--line:light-dark(#e8e2da,#2c2622);--soft:light-dark(#f5f3f0,#1b1816);
+--cream:#f6f3ee;--red:#c81e1e;--hink:#17130f;--hsub:#6b5e52;--hline:#e3dcd2;--mus:#f0b13b;
+--night:#0b0b0b;--sig:#ff5a1f;--nsub:#a8a29c;--nline:#2a2a2a;--ease:cubic-bezier(.19,1,.22,1);--g:max(5vw,18px)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid #2d6cdf;outline-offset:3px;border-radius:4px}
+h1,h2,h3,h4{margin:0;letter-spacing:-.03em;line-height:1.15;font-weight:700}
+p{margin:0 0 14px}
+.w{max-width:1320px;margin:auto;padding-left:var(--g);padding-right:var(--g)}
+.band{padding-block:clamp(64px,9vw,140px)}
+.small{font-size:13.5px;line-height:1.55}
+.blank{display:inline-block;border:1.5px dashed currentColor;opacity:.75;border-radius:10px;padding:1px 10px;font-size:.88em;font-weight:500}
+.kick{display:inline-block;font-size:14px;font-weight:700;letter-spacing:.02em;margin-bottom:12px}
+.h2{font-size:clamp(28px,4.2vw,52px);letter-spacing:-.045em}
+.lede{font-size:clamp(16px,1.5vw,19px);max-width:40em;margin-top:16px}
+em{font-style:normal}
+
+/* 진행 막대 · 내비 */
+#prog{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--sig);z-index:40}
+nav{position:fixed;inset:0 0 auto 0;z-index:30;color:#fff;transition:color .4s}
+nav::before{content:"";position:absolute;inset:0;background:rgba(14,12,11,.6);backdrop-filter:saturate(1.6) blur(16px);-webkit-backdrop-filter:saturate(1.6) blur(16px);transition:background .4s}
+nav.lt{color:var(--hink)}nav.lt::before{background:rgba(246,243,238,.82)}
+nav .w{position:relative;display:flex;align-items:center;gap:2px;height:58px;overflow-x:auto;scrollbar-width:none}
+nav .w::-webkit-scrollbar{display:none}
+nav b{flex:none;margin-right:auto;font-size:16px;padding-right:12px}
+nav a{flex:none;text-decoration:none;font-size:14.5px;padding:10px 12px;border-radius:999px;opacity:.75}
+nav a:hover,nav a.on{opacity:1;background:rgba(127,127,127,.2)}
+
+/* 첫 화면 */
+.hero{position:relative;min-height:100svh;background:#0e0c0b;color:#f3eee8;display:flex;flex-direction:column;overflow:hidden;padding-top:58px}
+.glow{position:absolute;inset:auto -20% -30% auto;width:80vw;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,90,31,.26),transparent 62%);pointer-events:none}
+.glow.b{inset:-30% auto auto -25%;background:radial-gradient(circle,rgba(200,30,30,.3),transparent 62%)}
+.hgrid{position:relative;flex:1;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;padding-block:clamp(32px,6vw,80px)}
+.eyebrow{font-size:15px;font-weight:600;color:#cfc6bd;margin-bottom:18px}
+.hero h1{font-size:clamp(36px,6.6vw,88px);font-weight:800;letter-spacing:-.05em;line-height:1.06}
+.line{display:block;overflow:hidden;padding-bottom:.06em}
+.line>span{display:block}
+.hero h1 .r{color:var(--sig)}
+.hero .lead{font-size:clamp(16px,1.5vw,19px);color:#cfc6bd;max-width:32em;margin-top:22px}
+.strengths{display:grid;gap:8px;margin-top:22px;padding:0;list-style:none}
+.strengths li{display:flex;gap:10px;align-items:baseline;color:#e9e2da;font-size:16px}
+.strengths b{flex:none;color:var(--sig);font-variant-numeric:tabular-nums}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;font-size:15.5px;text-decoration:none;transition:transform .3s var(--ease)}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:#f3eee8;color:#0e0c0b}.btn.o{border:1.5px solid #5a524c;color:#f3eee8}
+.collage{position:relative;aspect-ratio:1/1;justify-self:center;width:min(100%,580px)}
+.card{position:absolute;border-radius:16px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.55);background:#111}
+.card img{width:100%;height:100%;object-fit:cover;object-position:top}
+.c1{left:0;top:4%;width:64%;aspect-ratio:16/10;--r:-5deg}
+.c2{right:0;top:36%;width:64%;aspect-ratio:16/10;--r:4deg;border:1px solid #2a2a2a}
+.c3{left:8%;bottom:0;width:24%;aspect-ratio:9/17;--r:-7deg;border:4px solid #222;border-radius:18px}
+.c4{right:4%;top:0;width:20%;aspect-ratio:1;--r:8deg;border-radius:12px}
+.card{transform:rotate(var(--r))}
+.lab{position:absolute;left:10px;bottom:10px;background:rgba(14,12,11,.8);color:#fff;font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:999px}
+.marq{position:relative;border-top:1px solid #2a2522;overflow:hidden;white-space:nowrap;padding-block:15px;font-size:clamp(14px,1.3vw,17px);font-weight:600;color:#cfc6bd}
+.marq .tr{display:inline-flex;gap:36px;padding-right:36px;animation:mq 40s linear infinite}
+.marq b{color:#fff}.marq i{font-style:normal;color:var(--sig)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* 작업 요약 */
+.work{background:#0e0c0b;color:#f3eee8;padding-bottom:clamp(64px,9vw,120px)}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.tile{position:relative;display:block;border-radius:26px;overflow:hidden;aspect-ratio:4/4.4;text-decoration:none;color:#fff;isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform 1.2s var(--ease);z-index:-2}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.86))}
+.tile:hover img{transform:scale(1.05)}
+.tile .tx{position:absolute;left:0;right:0;bottom:0;padding:clamp(20px,3vw,32px)}
+.tile .tag{display:inline-block;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;margin-bottom:12px}
+.tile h2{font-size:clamp(24px,3vw,38px);margin-bottom:8px}
+.tile p{margin:0;color:#e6e0da;font-size:15.5px}
+.t1 .tag{background:var(--red)}.t2 .tag{background:var(--sig);color:#111}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px}
+.facts div{border-top:1px solid #2f2a26;padding-top:14px}
+.facts b{display:block;font-size:clamp(26px,3.2vw,42px);letter-spacing:-.04em;line-height:1.05;font-variant-numeric:tabular-nums;white-space:nowrap}
+.facts span{font-size:14px;color:#a89d92}
+
+/* 하나돈까스 공통 */
+.hana{background:var(--cream);color:var(--hink);background-image:radial-gradient(rgba(107,94,82,.10) 1px,transparent 1.2px);background-size:28px 28px}
+.hana .kick{color:var(--red)}
+.hana em{color:var(--red)}
+.hana .lede,.hana .sub{color:var(--hsub)}
+.hcover{position:relative;min-height:88svh;display:flex;align-items:flex-end;overflow:hidden;color:#fff;isolation:isolate}
+.hcover>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;will-change:transform}
+.hcover::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(23,19,15,.1) 15%,rgba(23,19,15,.9))}
+.hcover .w{width:100%;padding-block:clamp(44px,7vw,90px)}
+.chap{display:inline-flex;align-items:center;gap:10px;font-size:15px;font-weight:700}
+.chap i{font-style:normal;display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;font-size:13px;background:var(--red);color:#fff}
+.hcover h2{font-size:clamp(32px,5.4vw,70px);margin-top:16px;max-width:14em;letter-spacing:-.045em}
+.hcover h2 em{color:var(--mus)}
+.hcover p{max-width:38em;color:#eee6dc;margin-top:18px;font-size:clamp(16px,1.5vw,19px)}
+.meta{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.meta div{background:#fff;border-radius:16px;padding:14px 16px;box-shadow:0 10px 30px rgba(60,35,15,.06)}
+.meta span{display:block;font-size:13px;color:var(--hsub)}
+.meta b{font-size:15.5px;display:block;line-height:1.4}
+
+/* 과정 */
+.process{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:36px;counter-reset:p;position:relative}
+.process li{list-style:none;background:#fff;border-radius:18px;padding:18px 16px;position:relative;box-shadow:0 10px 30px rgba(60,35,15,.06)}
+.process li::before{counter-increment:p;content:"0" counter(p);display:block;font-size:13px;font-weight:800;color:var(--red);margin-bottom:6px}
+.process b{display:block;font-size:17px;margin-bottom:6px}
+.process span{display:block;font-size:14px;color:var(--hsub);line-height:1.5}
+.process{padding:0}
+
+/* 진단 */
+.diag{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.probs{display:grid;gap:10px;margin-top:24px}
+.probs div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start;background:#fff;border-radius:16px;padding:16px 18px}
+.probs b{font-size:22px;color:var(--red);letter-spacing:-.03em;font-variant-numeric:tabular-nums;min-width:3.4em}
+.probs p{margin:0;font-size:15.5px}
+.probs p strong{display:block;font-size:16.5px}
+.dvis{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);gap:14px;align-items:end}
+.desk{border-radius:12px;overflow:hidden;box-shadow:0 20px 60px rgba(60,35,15,.16);background:#fff}
+.desk .bar{display:flex;gap:6px;padding:9px 12px;background:#efe9e1}
+.desk .bar i{width:9px;height:9px;border-radius:50%;background:#d6cdc2}
+
+/* 휴대폰 프레임 */
+.phone{border-radius:26px;border:6px solid #1d1a17;background:#1d1a17;overflow:hidden;box-shadow:0 24px 60px rgba(60,35,15,.22);aspect-ratio:9/17.5;position:relative}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:20px}
+.phone.scroll img{height:auto;animation:pscroll 14s ease-in-out infinite alternate}
+@keyframes pscroll{0%,8%{transform:translateY(0)}92%,100%{transform:translateY(var(--sy,-40%))}}
+
+/* 인사이트 */
+.ask{background:var(--red);color:#fff;position:relative;overflow:hidden}
+.ask .q{position:absolute;right:-2vw;top:50%;font-size:clamp(220px,32vw,500px);font-weight:800;line-height:1;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.28);transform:translateY(-50%);pointer-events:none}
+.ask h2{position:relative;font-size:clamp(30px,4.8vw,60px);max-width:13em;letter-spacing:-.045em}
+.ask .lede{position:relative;color:#ffe3df}
+.insights{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:36px}
+.insights div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px}
+.insights b{display:block;font-size:clamp(28px,3.2vw,40px);letter-spacing:-.04em;line-height:1.05;margin-bottom:8px}
+.insights p{margin:0;font-size:15px;color:#ffe9e6}
+
+/* 포지셔닝 */
+.shift{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px;align-items:stretch;margin-top:36px}
+.shift>div{border-radius:22px;padding:clamp(20px,2.6vw,30px)}
+.shift .from{background:#e9e3da;color:#5c5047}
+.shift .to{background:var(--hink);color:#fff}
+.shift .arrow{display:grid;place-items:center;font-size:30px;color:var(--red);font-weight:800}
+.shift small{display:block;font-size:13px;font-weight:700;margin-bottom:8px;opacity:.75}
+.shift h3{font-size:clamp(21px,2.3vw,28px);margin-bottom:10px}
+.shift .to h3 em{color:#ff7b72}
+.shift p{margin:0;font-size:15.5px}
+.shift .to p{color:#d6cdc4}
+.diff{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+.diff div{background:#fff;border-radius:18px;padding:20px;box-shadow:0 10px 30px rgba(60,35,15,.06)}
+.diff b{display:block;font-size:clamp(26px,2.8vw,36px);letter-spacing:-.04em;line-height:1.05;color:var(--red);font-variant-numeric:tabular-nums}
+.diff h4{font-size:17px;margin:10px 0 6px}
+.diff p{margin:0;font-size:14.5px;color:var(--hsub)}
+
+/* 전후 비교 */
+.pairs{display:grid;gap:clamp(56px,8vw,110px);margin-top:clamp(40px,6vw,72px)}
+.pr{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.pr:nth-child(even) .ptxt{order:2}
+.pr .no{font-size:14px;font-weight:800;color:var(--red)}
+.pr h3{font-size:clamp(23px,2.6vw,34px);margin:8px 0 14px}
+.pr .why{background:#fff;border-left:4px solid var(--red);border-radius:0 14px 14px 0;padding:14px 16px;font-size:15px;color:var(--hink);margin-top:14px}
+.pr .why b{color:var(--red)}
+.ba{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,24px);align-items:start}
+.ba figure{margin:0}
+.ba figcaption{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;margin-bottom:10px}
+.ba figcaption i{font-style:normal;font-size:12px;padding:3px 9px;border-radius:999px;background:#d9d1c6;color:#4a4038}
+.ba .af figcaption i{background:var(--red);color:#fff}
+.ba .bf .phone{filter:grayscale(.55) contrast(.95);box-shadow:none;border-color:#8c8279;background:#8c8279}
+
+/* 결과 숫자 */
+.ticker{background:var(--hink);color:#fff;overflow:hidden;white-space:nowrap;padding-block:clamp(14px,2vw,22px);font-size:clamp(20px,3.2vw,40px);font-weight:800;letter-spacing:-.03em}
+.ticker .tr{display:inline-flex;gap:44px;padding-right:44px;animation:mq 32s linear infinite}
+.ticker em{color:#ff6a62}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:32px}
+.nums div{background:#fff;border-radius:20px;padding:clamp(18px,2vw,24px);box-shadow:0 10px 30px rgba(60,35,15,.06)}
+.nums small{display:block;font-size:13.5px;color:var(--hsub);font-weight:600;margin-bottom:8px}
+.nums b{display:block;font-size:clamp(28px,3.4vw,46px);letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.nums b s{color:#b3a89c;text-decoration-thickness:2px;font-size:.62em;margin-right:4px}
+.nums b em{color:var(--red)}
+.nums span{display:block;margin-top:10px;font-size:14px;color:var(--hsub)}
+
+/* 퍼널 */
+.fgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:36px;align-items:start}
+.funnel{background:#fff;border-radius:22px;padding:clamp(18px,2.4vw,28px);box-shadow:0 10px 30px rgba(60,35,15,.06)}
+.fr{display:grid;grid-template-columns:7.2em minmax(0,1fr) 4.6em;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid #f0ebe4;font-size:15px}
+.fr:last-child{border:0}
+.fr span small{display:block;font-size:12px;color:#9a8f84;font-family:ui-monospace,Consolas,monospace}
+.fr .t{height:30px;border-radius:8px;background:#efe9e1;position:relative;overflow:hidden}
+.fr .t i{position:absolute;inset:0 auto 0 0;background:#b8aa9b;border-radius:8px;transform-origin:0 50%}
+.fr.leak .t i{background:var(--red)}
+.fr .t u{position:absolute;left:10px;top:50%;transform:translateY(-50%);text-decoration:none;font-size:13px;font-weight:700;color:#fff;mix-blend-mode:normal;text-shadow:0 1px 2px rgba(0,0,0,.25)}
+.fr em{text-align:right;font-weight:800;color:var(--hink);font-variant-numeric:tabular-nums}
+.fr.leak em{color:var(--red)}
+.reads{display:grid;gap:10px}
+.reads div{background:#fff;border-radius:16px;padding:16px 18px}
+.reads b{display:block;font-size:16.5px;margin-bottom:4px}
+.reads p{margin:0;font-size:15px;color:var(--hsub)}
+.chan{display:grid;grid-template-columns:5.2em minmax(0,1fr) 3.4em;gap:10px;align-items:center;font-size:14.5px;margin-top:8px}
+.chan i{display:block;height:10px;border-radius:5px;background:#cfc4b7;transform-origin:0 50%}
+.chan.hi i{background:var(--red)}
+.chan em{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+
+/* 가설 */
+.hyp{margin-top:32px;display:grid;gap:10px}
+.hr{display:grid;grid-template-columns:3.2em minmax(0,1.3fr) minmax(0,1fr) 7.5em;gap:16px;align-items:center;background:#fff;border-radius:16px;padding:16px 18px}
+.hr.hd{background:transparent;padding-block:0;font-size:13px;font-weight:700;color:var(--hsub)}
+.hr .id{font-weight:800;color:var(--red)}
+.hr b{display:block;font-size:16px}
+.hr span{font-size:14.5px;color:var(--hsub)}
+.st{justify-self:start;font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:999px;background:#efe9e1;color:#5c5047;white-space:nowrap}
+.st.done{background:var(--red);color:#fff}
+
+/* AARRR */
+.aarrr{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:32px}
+.aarrr div{background:var(--hink);color:#fff;border-radius:18px;padding:18px 16px;position:relative;overflow:hidden}
+.aarrr div::after{content:attr(data-l);position:absolute;right:-6px;bottom:-24px;font-size:96px;font-weight:800;color:rgba(255,255,255,.06);line-height:1}
+.aarrr small{display:block;font-size:12.5px;color:#ff8a80;font-weight:700;letter-spacing:.04em}
+.aarrr b{display:block;font-size:17px;margin:6px 0}
+.aarrr p{margin:0;font-size:14px;color:#cfc6bd;position:relative}
+
+.learn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
+.learn div{border-top:2px solid var(--hink);padding-top:14px}
+.learn b{display:block;font-size:17px;margin-bottom:6px}
+.learn p{margin:0;color:var(--hsub);font-size:15px}
+.gal{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(240px,30%);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin-top:20px}
+.gal figure{margin:0;scroll-snap-align:start}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px}
+.gal figcaption{font-size:13.5px;color:var(--hsub);margin-top:6px}
+.src{color:#9a8f84}
+.ext{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.ext div{background:var(--hink);color:#fff;border-radius:20px;padding:clamp(20px,2.4vw,28px)}
+.ext h3{font-size:20px;margin-bottom:8px}
+.ext p{color:#cfc6bd;font-size:15px}
+.ext a{color:#ff8a80;font-weight:700;font-size:15px}
+
+/* OROT */
+.orot{background:var(--night);color:#f3f0ec;overflow:hidden;overflow:clip}
+.orot .kick{color:var(--sig)}
+.orot em{color:var(--sig)}
+.orot .lede,.orot .sub{color:var(--nsub)}
+.ohead{position:relative;padding-top:clamp(80px,10vw,140px)}
+.rings{position:absolute;right:-12vw;top:30px;width:min(70vw,760px);aspect-ratio:1;pointer-events:none}
+.rings i{position:absolute;inset:0;margin:auto;border-radius:50%;border:1.5px solid rgba(255,90,31,.55);animation:pulse 4.8s ease-out infinite;opacity:0}
+.rings i:nth-child(2){animation-delay:1.2s}.rings i:nth-child(3){animation-delay:2.4s}.rings i:nth-child(4){animation-delay:3.6s}
+.rings b{position:absolute;inset:0;margin:auto;width:4%;height:4%;border-radius:50%;background:var(--sig);box-shadow:0 0 40px 10px rgba(255,90,31,.5)}
+@keyframes pulse{0%{transform:scale(.08);opacity:.9}100%{transform:scale(1);opacity:0}}
+.orot .chap i{background:var(--sig);color:#111}
+.disp{position:relative;font-family:"Barlow Condensed",Pretendard,sans-serif;text-transform:uppercase;font-weight:700;line-height:.86;color:var(--sig);font-size:clamp(60px,14vw,200px);margin:18px 0 0}
+.orot h2{position:relative}
+.orot .meta div{background:#151515;box-shadow:none;border:1px solid var(--nline)}
+.orot .meta span{color:var(--nsub)}
+.persp{perspective:1400px;margin-top:clamp(44px,6vw,90px)}
+.devices{position:relative;transform-origin:50% 0;padding-right:clamp(0px,9vw,120px)}
+.browser{border-radius:14px;overflow:hidden;border:1px solid var(--nline);background:#141414;box-shadow:0 40px 120px rgba(255,90,31,.12)}
+.browser .bar{display:flex;gap:7px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--nline)}
+.browser .bar i{width:10px;height:10px;border-radius:50%;background:#333}
+.browser .bar span{margin-left:10px;font-size:12.5px;color:var(--nsub)}
+.devices .phone{position:absolute;right:0;bottom:-30px;width:clamp(110px,19vw,230px);border-color:#222;background:#000;box-shadow:0 30px 60px rgba(0,0,0,.7)}
+.demo{display:inline-block;font-size:12.5px;color:var(--nsub);border:1px dashed #444;border-radius:999px;padding:3px 10px;margin-top:44px}
+
+.ocols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px);margin-top:clamp(64px,8vw,110px)}
+.orot h3{font-size:clamp(22px,2.3vw,30px);margin-bottom:16px}
+.bars{display:grid;gap:12px}
+.bar{display:grid;grid-template-columns:9.5em minmax(0,1fr) 3.6em;gap:12px;align-items:center;font-size:15px;color:#d9d4ce}
+.bar i{display:block;height:12px;border-radius:6px;background:var(--sig);transform-origin:0 50%}
+.bar.dim i{background:#4a4a4a}
+.bar em{font-weight:700;text-align:right;font-variant-numeric:tabular-nums;color:#fff}
+.gap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gap div{border:1px solid var(--nline);border-radius:16px;padding:16px;background:#111}
+.gap small{display:block;font-size:12.5px;color:var(--nsub)}
+.gap b{display:block;font-size:16px;margin:4px 0}
+.gap p{margin:0;font-size:14px;color:#cfc9c2}
+.pos{margin-top:12px;border-radius:18px;padding:20px;background:linear-gradient(120deg,#ff5a1f,#c8361a);color:#111}
+.pos small{font-weight:700;font-size:13px}
+.pos b{display:block;font-size:clamp(20px,2.2vw,26px);letter-spacing:-.03em;margin-top:4px}
+
+.hyps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:28px}
+.hyps div{border:1px solid var(--nline);border-radius:18px;padding:18px;background:#111}
+.hyps small{font-size:12.5px;color:var(--sig);font-weight:800}
+.hyps b{display:block;font-size:16.5px;margin:6px 0 10px;line-height:1.4}
+.hyps p{margin:0;font-size:14px;color:var(--nsub)}
+.hyps p strong{color:#fff;font-weight:600}
+.nsm{margin-top:12px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;border:1px solid var(--sig);border-radius:18px;padding:18px 20px}
+.nsm small{color:var(--sig);font-weight:800;font-size:13px}
+.nsm b{font-size:clamp(18px,2vw,24px)}
+.nsm span{color:var(--nsub);font-size:14.5px}
+
+.story{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.3fr);gap:clamp(28px,5vw,72px);margin-top:20px}
+.step{min-height:74vh;display:flex;flex-direction:column;justify-content:center;padding-block:28px;opacity:.25;transition:opacity .5s}
+.step.on{opacity:1}
+.step .no{font-size:13.5px;font-weight:800;color:var(--sig);margin-bottom:8px;letter-spacing:.02em}
+.step h4{font-size:clamp(22px,2.3vw,30px);margin-bottom:12px;letter-spacing:-.03em}
+.step p{color:#cfc9c2;font-size:16px}
+.step .m{font-size:14px;color:#fff;border:1px solid var(--nline);border-radius:12px;padding:10px 12px;background:#121212}
+.step .m b{color:var(--sig)}
+.step figure{display:none}
+.stage{align-self:start;position:sticky;top:calc(50vh - min(19vw,250px));height:fit-content}
+.frame{position:relative;aspect-ratio:16/10;border-radius:16px;overflow:hidden;background:#111;border:1px solid var(--nline);box-shadow:0 30px 90px rgba(255,90,31,.12)}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;clip-path:inset(0 0 0 100%);transition:clip-path .9s var(--ease)}
+.frame img.on{clip-path:inset(0);z-index:1}
+.frame img.was{clip-path:inset(0)}
+.stage .cap{margin-top:12px;font-size:13.5px;color:var(--nsub);min-height:2.6em}
+
+.prio{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:22px}
+.prio div{border:1px solid var(--nline);border-radius:14px;padding:12px;background:#111;font-size:14px;color:#d9d4ce}
+.prio b{display:block;color:var(--sig);font-size:13px}
+.verdict{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.verdict div{border-radius:14px;padding:16px;background:#1a1a1a;border:1px solid var(--nline)}
+.verdict div.ok{border-color:var(--sig)}
+.verdict small{font-size:12.5px;font-weight:800;color:var(--sig)}
+.verdict b{display:block;margin:4px 0}
+.verdict p{margin:0;font-size:14px;color:var(--nsub)}
+
+.ue{display:grid;gap:8px;margin-top:10px}
+.ur{display:grid;grid-template-columns:5.6em minmax(0,1fr) 6.4em;gap:12px;align-items:center;font-size:14.5px}
+.ur .t{height:22px;position:relative;background:#161616;border-radius:6px;overflow:hidden}
+.ur .t i{position:absolute;top:0;bottom:0;border-radius:4px;transform-origin:var(--o,0) 50%}
+.ur .t::before{content:"";position:absolute;left:20%;top:0;bottom:0;width:1px;background:#555;z-index:1}
+.ur em{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.ur.neg em{color:#ff8a6a}.ur.pos2 em{color:#fff}
+
+.wf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:24px}
+.wf>div{border:1px solid var(--nline);border-radius:20px;padding:22px;background:#111}
+.wf h4{font-size:18.5px;margin-bottom:4px}
+.wf .tag{display:inline-block;font-size:12px;font-weight:800;color:#111;background:var(--sig);border-radius:6px;padding:1px 8px;margin-bottom:12px}
+.flow{position:relative;list-style:none;margin:14px 0;padding:0 0 0 22px}
+.flow::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:2px;background:#333}
+.flow::after{content:"";position:absolute;left:1px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--sig);box-shadow:0 0 14px 3px rgba(255,90,31,.6);animation:sig 3.2s cubic-bezier(.6,0,.4,1) infinite}
+@keyframes sig{0%{top:6px;opacity:0}10%{opacity:1}90%{opacity:1}100%{top:calc(100% - 16px);opacity:0}}
+.flow li{position:relative;padding:4px 0;color:#d9d4ce;font-size:14.5px}
+.flow li::before{content:"";position:absolute;left:-21px;top:12px;width:8px;height:8px;border-radius:50%;background:#111;border:2px solid #555}
+.wf p{font-size:14px;color:var(--nsub);margin:0}
+.covers{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:20px}
+.covers figure{margin:0}
+.covers img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px}
+.covers figcaption{font-size:13.5px;margin-top:6px;color:#fff;font-weight:600}
+.covers figcaption span{display:block;color:var(--nsub);font-weight:400;font-size:12.5px}
+.olink{display:inline-flex;align-items:center;min-height:50px;margin-top:28px;border:1.5px solid var(--sig);color:var(--sig);border-radius:999px;padding:0 24px;font-weight:700;text-decoration:none;font-size:16px;transition:background .3s,color .3s}
+.olink:hover{background:var(--sig);color:#111}
+
+/* 역량 · 연락처 */
+.sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:36px}
+.sk h3{font-size:18px;padding-top:14px;border-top:2px solid var(--ink);margin-bottom:10px}
+.sk ul{margin:0;padding:0;list-style:none;color:var(--sub);font-size:15.5px}
+.sk li{padding:5px 0}
+.sk li b{color:var(--ink);font-weight:600}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:44px}
+.how div{background:var(--soft);border-radius:20px;padding:24px}
+.how b{display:block;font-size:19px;margin-bottom:6px}
+.how p{color:var(--sub);font-size:15.5px;margin:0}
+footer{background:#0e0c0b;color:#f3eee8}
+footer .big{font-size:clamp(38px,7.4vw,104px);font-weight:800;letter-spacing:-.05em;line-height:1.02}
+.contact{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.contact div{border:1px solid #2f2a26;border-radius:16px;padding:14px 18px;min-width:200px}
+.contact span{display:block;font-size:13px;color:#a89d92}
+
+/* ===== 트렌드 모션 (GDWEB 수상작 · motionsites 레퍼런스) ===== */
+.serif{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
+/* 인트로 로더 */
+#intro{position:fixed;inset:0;z-index:100;background:#0e0c0b;color:#f3eee8;display:flex;flex-direction:column;justify-content:flex-end;padding:var(--g);clip-path:inset(0 0 0 0);transition:clip-path 1s var(--ease)}
+#intro.out{clip-path:inset(0 0 100% 0)}
+#intro .cnt{font-size:clamp(80px,18vw,240px);font-weight:800;letter-spacing:-.06em;line-height:.9;font-variant-numeric:tabular-nums}
+#intro .row{display:flex;justify-content:space-between;align-items:end;gap:16px;border-top:1px solid #2f2a26;padding-top:14px;margin-top:10px;font-size:15px;color:#a89d92}
+#intro .row .serif{font-size:clamp(22px,3vw,34px);color:#f3eee8}
+/* 커서 */
+.cur{opacity:0;position:fixed;left:0;top:0;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#fff;mix-blend-mode:difference;pointer-events:none;z-index:90;transition:width .35s var(--ease),height .35s var(--ease),margin .35s var(--ease);will-change:transform}
+.cur.big{width:64px;height:64px;margin:-32px 0 0 -32px}
+/* 아치 + 콜아웃 (Dark Portfolio 템플릿 방식) */
+.arch{position:relative;justify-self:center;width:min(100%,560px);aspect-ratio:1/1.02}
+.arch .shape{position:absolute;left:26%;right:26%;top:4%;bottom:4%;border-radius:999px 999px 26px 26px;overflow:hidden;box-shadow:0 40px 100px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08)}
+.arch .shape img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity 1s ease,transform 6s linear}
+.arch .shape img.on{opacity:1}.arch .shape img:not(.on){opacity:0}
+.arch .shape::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(14,12,11,.75))}
+.arch .shape span{position:absolute;left:0;right:0;bottom:14px;text-align:center;z-index:1;font-size:13px;font-weight:600;color:#fff}
+.co{position:absolute;width:24%;font-size:13px;color:#a89d92;line-height:1.4}
+.co b{display:block;font-size:clamp(26px,3.2vw,40px);color:#f3eee8;letter-spacing:-.04em;line-height:1;margin-bottom:6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.co::after{content:"";position:absolute;top:.9em;height:1px;width:clamp(20px,6vw,70px);background:linear-gradient(90deg,#ff5a1f,rgba(255,90,31,.2));transform-origin:var(--lo,0) 50%}
+.co.l{left:0;text-align:left}.co.l::after{left:100%;margin-left:6px;--lo:0}
+.co.r{right:0;text-align:right}.co.r::after{right:100%;margin-right:6px;--lo:100%;background:linear-gradient(270deg,#ff5a1f,rgba(255,90,31,.2))}
+.co.t{top:10%}.co.b2{bottom:14%}
+/* 스크롤로 채워지는 큰 문장 (UBN 방식) */
+.fill{background:#0e0c0b;color:#f3eee8;padding-block:clamp(80px,12vw,180px)}
+.fill p{font-size:clamp(28px,4.6vw,64px);font-weight:700;letter-spacing:-.045em;line-height:1.22;margin:0;max-width:20em}
+.fill .wd{display:inline-block;white-space:nowrap}
+.fill .ch{opacity:.14;transition:opacity .25s linear}
+.fill .ch.lit{opacity:1}
+.fill .ch.acc.lit{color:var(--sig)}
+.fill small{display:block;margin-top:28px;color:#a89d92;font-size:15px}
+/* 툴 마키 */
+.tools{overflow:hidden;white-space:nowrap;border-block:1px solid #2a2522;padding-block:22px;margin-top:40px;-webkit-mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.tools .tr{display:inline-flex;gap:14px;padding-right:14px;animation:mq 34s linear infinite}
+.tools span{display:inline-flex;align-items:center;gap:8px;border:1px solid #3a332e;border-radius:999px;padding:9px 18px;font-size:15px;font-weight:600;color:#e9e2da}
+.tools span i{width:8px;height:8px;border-radius:50%;background:var(--sig)}
+.tools:hover .tr{animation-play-state:paused}
+/* 3D 카드 터널 (Card Tunnel 템플릿 방식) */
+.tunnel{position:relative;height:clamp(260px,34vw,420px);perspective:900px;overflow:hidden;margin-top:28px;-webkit-mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.tunnel .plane{position:absolute;inset:0;display:flex;align-items:center;transform:rotateY(-24deg) rotateX(8deg);transform-style:preserve-3d}
+.tunnel .tr{display:flex;gap:22px;padding-right:22px;animation:mq 26s linear infinite;transform-style:preserve-3d}
+.tunnel figure{margin:0;flex:none;width:clamp(150px,18vw,230px);transform-style:preserve-3d}
+.tunnel img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;box-shadow:0 30px 60px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.06)}
+.tunnel figcaption{font-size:13px;color:#fff;margin-top:8px;font-weight:600}
+.tunnel figcaption span{color:var(--nsub);font-weight:400;margin-left:6px}
+/* 빛줄기 (Changshin 방식) */
+.beam{position:absolute;left:50%;top:0;width:min(60vw,700px);height:min(80vh,700px);transform:translateX(-50%) scaleX(.04);transform-origin:50% 0;background:linear-gradient(180deg,rgba(255,90,31,.55),rgba(255,90,31,0) 85%);clip-path:polygon(44% 0,56% 0,100% 100%,0 100%);filter:blur(8px);pointer-events:none;opacity:.9}
+/* 확장 카드 (ULDesign 방식) */
+.hcover{clip-path:inset(var(--ci,0px) var(--cx,0px) round var(--cr,0px))}
+
+/* 등장 모션: 한 번만, 다시 숨기지 않음 */
+.js .h2.rv,.js .hcover h2.rv{filter:blur(12px)}
+.js .h2.rv.in,.js .hcover h2.rv.in{filter:blur(0);transition:opacity .9s var(--ease),transform 1.1s var(--ease),filter 1.1s var(--ease)}
+.js .sp .w2{display:inline-block;white-space:nowrap}
+.js .sp .c{display:inline-block;transform:translateY(110%) rotate(8deg);opacity:0;transition:transform 1s var(--ease),opacity .6s ease;transition-delay:calc(var(--i)*28ms + .15s)}
+.js .ld .sp .c{transform:none;opacity:1}
+.js .co{opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform 1s var(--ease);transition-delay:var(--d)}
+.js .co::after{transform:scaleX(0);transition:transform 1s var(--ease);transition-delay:calc(var(--d) + .3s)}
+.js .ld .co{opacity:1;transform:none}.js .ld .co::after{transform:scaleX(1)}
+.js .arch .shape{clip-path:inset(100% 0 0 0 round 999px 999px 26px 26px);transition:clip-path 1.4s var(--ease) .1s}
+.js .arch.ld .shape{clip-path:inset(0 0 0 0 round 999px 999px 26px 26px)}
+.js .rv{opacity:0;transform:translateY(32px);transition:opacity .9s var(--ease),transform 1.1s var(--ease);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+.js .line>span{transform:translateY(105%);transition:transform 1.1s var(--ease);transition-delay:var(--d,0s)}
+.js .ld .line>span{transform:none}
+.js .ba .bf{opacity:0;transform:translateX(-40px) rotate(-3deg);transition:opacity .9s var(--ease),transform 1.2s var(--ease)}
+.js .ba .af{opacity:0;transform:translateX(40px) rotate(3deg);transition:opacity .9s var(--ease) .15s,transform 1.2s var(--ease) .15s}
+.js .ba.in .bf,.js .ba.in .af{opacity:1;transform:none}
+.js .grow i{transform:scaleX(0);transition:transform 1.3s var(--ease) var(--d,.15s)}
+.js .grow.in i{transform:scaleX(1)}
+.js .card{opacity:0;transform:rotate(var(--r)) translateY(60px) scale(.92);transition:opacity 1s var(--ease),transform 1.3s var(--ease);transition-delay:var(--d,0s)}
+.js .ld .card{opacity:1;transform:rotate(var(--r)) translate3d(var(--mx,0),var(--my,0),0)}
+.js .ld .card.moving{transition:transform .5s ease-out}
+
+/* 태블릿 */
+@media(max-width:1020px){
+ .hgrid{grid-template-columns:minmax(0,1fr)}
+ .collage{width:min(100%,520px)}
+ .meta{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .meta div:last-child{grid-column:1/-1}
+ .process{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .diag,.fgrid,.ocols{grid-template-columns:minmax(0,1fr)}
+ .pr{grid-template-columns:minmax(0,1fr)}
+ .pr:nth-child(even) .ptxt{order:0}
+ .ba{max-width:560px}
+ .aarrr{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .aarrr div:last-child{grid-column:1/-1}
+ .hyps{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .prio{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .story{grid-template-columns:minmax(0,1fr)}
+ .stage{display:none}
+ .step{min-height:0;opacity:1;padding-block:26px;border-top:1px solid var(--nline)}
+ .step figure{display:block;margin:16px 0 0}
+ .step figure img{width:100%;border-radius:14px;border:1px solid var(--nline)}
+ .step figure.ph img{width:min(62%,300px);margin:auto;border:5px solid #222;border-radius:24px}
+ .step figure figcaption{font-size:13px;color:var(--nsub);margin-top:8px}
+ .wf,.how,.ext,.learn,.diff,.insights{grid-template-columns:minmax(0,1fr)}
+ .sk{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .covers{grid-template-columns:repeat(5,minmax(120px,1fr));overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+ .covers figure{scroll-snap-align:start}
+ .gal{grid-auto-columns:minmax(220px,60%)}
+ .hr{grid-template-columns:2.6em minmax(0,1fr);gap:6px 12px}
+ .hr>:nth-child(n+3){grid-column:2}
+ .hr.hd{display:none}
+}
+/* 휴대폰 */
+@media(max-width:600px){
+ body{font-size:16px}
+ .hero h1{font-size:clamp(33px,10vw,44px)}
+ .collage{aspect-ratio:1/.98}
+ .tiles{grid-template-columns:minmax(0,1fr)}
+ .tile{aspect-ratio:4/4}
+ .facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+ .process{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .dvis{grid-template-columns:minmax(0,.7fr) minmax(0,1fr);gap:10px}
+ .probs b{font-size:19px;min-width:3em}
+ .probs div{padding:14px}
+ .shift{grid-template-columns:minmax(0,1fr)}
+ .shift .arrow{transform:rotate(90deg);padding:0}
+ .nums{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .nums b{font-size:clamp(24px,7.6vw,32px)}
+ .nums div:last-child:nth-child(odd){grid-column:1/-1}
+ .fr{grid-template-columns:5.6em minmax(0,1fr) 3.8em;gap:8px;font-size:14px}
+ .fr span small{display:none}
+ .aarrr{grid-template-columns:minmax(0,1fr)}
+ .hyps{grid-template-columns:minmax(0,1fr)}
+ .gap{grid-template-columns:minmax(0,1fr)}
+ .prio{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .verdict{grid-template-columns:minmax(0,1fr)}
+ .sk{grid-template-columns:minmax(0,1fr)}
+ .bar{grid-template-columns:7.6em minmax(0,1fr) 3.4em;font-size:14px;gap:10px}
+ .ur{grid-template-columns:4.6em minmax(0,1fr) 5.6em;font-size:13.5px;gap:8px}
+ .devices{padding-right:14%}
+ .devices .phone{width:31%;right:-1%;bottom:-18px;border-width:4px;border-radius:18px}
+ .disp{font-size:clamp(56px,20vw,92px)}
+ .rings{width:110vw;right:-45vw;top:0}
+ .ask .q{font-size:280px;right:-60px;opacity:.6}
+ .hcover{min-height:76svh}
+ .phone{border-width:4px;border-radius:20px}
+ .phone img{border-radius:16px}
+ .gal{grid-auto-columns:80%}
+ .contact div{min-width:0;flex:1 1 100%}
+}
+@media(hover:none){.tile:hover img{transform:none}}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{transition:none!important;animation:none!important}
+ .js .rv{opacity:1;transform:none}.js .card{opacity:1;transform:rotate(var(--r))}
+ .js .line>span{transform:none}.js .grow i{transform:none}
+ .js .ba .bf,.js .ba .af{opacity:1;transform:none}
+ .frame img{clip-path:none;opacity:0}.frame img.on{opacity:1}
+ .rings i{opacity:.3;transform:scale(.6)}.flow::after{display:none}
+}
+
+@media(max-width:1020px){.arch{width:min(100%,470px)}}
+@media(max-width:600px){
+ .arch{aspect-ratio:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}
+ .arch .shape{position:relative;inset:auto;grid-column:1/-1;width:64%;margin:0 auto 6px;aspect-ratio:3/4}
+ .co{position:static;width:auto;text-align:left!important;border-top:1px solid #2f2a26;padding-top:10px}
+ .co::after{display:none}
+ .co b{font-size:28px}
+ .tunnel .plane{transform:rotateY(-14deg) rotateX(6deg)}
+ .fill p{font-size:clamp(25px,7.6vw,34px)}
+ .beam{width:110vw}
+}
+@media(prefers-reduced-motion:reduce){
+ #intro,.cur{display:none!important}
+ .js .sp .c,.js .co{transform:none;opacity:1}.js .co::after{transform:none}
+ .js .arch .shape{clip-path:none}.js .h2.rv,.js .hcover h2.rv{filter:none}
+ .fill .ch{opacity:1}.hcover{clip-path:none}.beam{transform:translateX(-50%)}
+}
+
+/* v4: 요약 카드 · 휴대폰 화면 원본 비율 */
+.sum{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.sc{display:flex;flex-direction:column;border-radius:26px;padding:clamp(22px,3vw,36px);text-decoration:none;color:#f3eee8;background:#171412;border:1px solid #2f2a26;transition:transform .5s var(--ease),border-color .4s}
+.sc:hover{transform:translateY(-4px)}
+.s1{border-top:4px solid var(--red)}.s2{border-top:4px solid var(--sig)}
+.sc .tag{align-self:flex-start;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;background:#2a2421;color:#e9e2da}
+.sc h2{font-size:clamp(26px,3vw,38px);margin:14px 0 18px}
+.sc dl{margin:0;display:grid;grid-template-columns:3.4em minmax(0,1fr);gap:14px 14px}
+.sc dt{font-size:13.5px;font-weight:800;color:#a89d92;padding-top:3px}
+.s1 dt{color:#ff7b72}.s2 dt{color:var(--sig)}
+.sc dd{margin:0;font-size:16px;line-height:1.6;color:#e9e2da}
+.sc dd ol{margin:0;padding-left:1.1em;display:grid;gap:8px}
+.sc dd b{color:#fff}
+.sc dd u{text-decoration:none;font-size:.86em;font-weight:700;color:#111;background:#e9e2da;border-radius:6px;padding:1px 6px;margin-right:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.s1 dd u{background:#ffd9d4}.s2 dd u{background:#ffd2c0}
+.sc dd .big{font-size:1.15em}
+.sc .go{margin-top:auto;padding-top:20px;font-size:15px;font-weight:700;color:#cfc6bd}
+.diag.one{grid-template-columns:minmax(0,1fr);max-width:860px}
+.phone{aspect-ratio:390/844}
+.phone img{object-fit:cover;object-position:top}
+.nums span{display:inline;margin:0;font-size:inherit;color:inherit}
+.nums>div>span{display:block;margin-top:10px;font-size:14px;color:var(--hsub)}
+.ba{max-width:620px}
+@media(max-width:1020px){
+ .step figure{display:none}
+ .step figure.ph{display:block}
+}
+@media(max-width:600px){
+ .sum{grid-template-columns:minmax(0,1fr)}
+ .sc dl{grid-template-columns:minmax(0,1fr);gap:4px}
+ .sc dd{margin-bottom:10px;font-size:15.5px}
+ .ba{gap:10px}
+ .ba figcaption{font-size:13px}
+ .pr .why{font-size:14.5px}
+}
+
+/* 하나돈까스 표지: 글자는 단색 바탕, 사진은 원본 비율 카드 */
+.hcover2{background:var(--hink);color:#fff;padding-block:clamp(88px,10vw,140px) clamp(56px,7vw,96px)}
+.hc-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hcover2 h2{font-size:clamp(30px,4.4vw,58px);margin-top:16px;letter-spacing:-.045em;line-height:1.18}
+.hcover2 h2 em{color:var(--mus)}
+.hcover2 p.rv:not(.serif){color:#e3dad0;margin-top:18px;font-size:clamp(16px,1.4vw,18px);line-height:1.7}
+.hc-photo{margin:0}
+.hc-photo img{width:100%;aspect-ratio:1400/787;object-fit:cover;border-radius:20px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.hc-photo figcaption{font-size:13px;color:#a89d92;margin-top:10px}
+.js .hcover2 h2.rv{filter:blur(12px)}.js .hcover2 h2.rv.in{filter:blur(0)}
+@media(max-width:1020px){.hc-grid{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.js .hcover2 h2.rv{filter:none}}
+
+@media(min-width:1600px){body{font-size:18px}.hero h1{font-size:92px}.arch{width:620px}.sc dd{font-size:17px}}
+
+/* v6: 시장 · 페르소나 · 니즈 · 전략 · 목표 */
+.mkt{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:30px}
+.mkt>div{background:#fff;border-radius:22px;padding:24px 22px;border:1px solid #e7dfd5}
+.mkt b{display:block;font-size:clamp(28px,3vw,40px);letter-spacing:-.04em;color:var(--red);line-height:1.1}
+.mkt span{display:block;margin-top:10px;font-size:14.5px;line-height:1.55;color:var(--hsub)}
+.src{margin-top:14px;color:var(--hsub)}
+.pers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:30px}
+.pc{background:#fff;border:1px solid #e7dfd5;border-radius:22px;padding:24px 22px;display:flex;flex-direction:column}
+.pc.main{background:var(--hink);color:#fff;border-color:var(--hink)}
+.pc.dim{opacity:.72}
+.pc .pt{align-self:flex-start;font-size:12.5px;font-weight:800;padding:3px 9px;border-radius:999px;background:#f1ebe3;color:var(--hink)}
+.pc.main .pt{background:var(--red);color:#fff}
+.pc h3{font-size:clamp(19px,1.7vw,22px);margin:12px 0 8px;letter-spacing:-.03em}
+.pc .q{font-family:'Instrument Serif',serif;font-style:italic;font-size:17px;margin:0 0 14px;color:var(--red)}
+.pc.main .q{color:#f0b13b}
+.pc dl{margin:auto 0 0;display:grid;gap:4px}
+.pc dt{font-size:12.5px;font-weight:800;color:var(--hsub);margin-top:6px}
+.pc.main dt{color:#bfb3a6}
+.pc dd{margin:0;font-size:14.5px;line-height:1.5}
+.needs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.7fr) minmax(0,1fr);gap:14px;margin-top:30px;align-items:stretch}
+.nd{background:#fff;border:1px solid #e7dfd5;border-radius:24px;padding:26px 24px}
+.nd small,.meet small,.strat small,.goal small{display:block;font-size:12.5px;font-weight:800;letter-spacing:.02em;color:var(--red)}
+.nd h3{font-size:clamp(20px,1.9vw,25px);margin:8px 0 12px;letter-spacing:-.03em}
+.nd .q{font-family:'Instrument Serif',serif;font-style:italic;font-size:17px;margin:-4px 0 12px;color:var(--hsub)}
+.nd ul{margin:0;padding-left:1.1em;display:grid;gap:8px;font-size:15.5px;line-height:1.5}
+.meet{border-radius:24px;padding:26px 22px;background:var(--red);color:#fff;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.meet small{color:#ffd9d4}
+.meet b{font-size:clamp(21px,2vw,27px);line-height:1.25;margin:10px 0;letter-spacing:-.03em}
+.meet span{font-size:14px;color:#ffe9e6}
+.strat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:30px}
+.strat>div{background:#fff;border:1px solid #e7dfd5;border-radius:22px;padding:22px}
+.strat b{display:block;font-size:19px;margin:8px 0 8px;letter-spacing:-.03em}
+.strat p{margin:0;font-size:14.5px;line-height:1.55;color:var(--hsub)}
+.goal{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1.2fr) auto minmax(0,1.5fr);gap:12px;align-items:center;margin-top:18px;background:var(--hink);color:#fff;border-radius:24px;padding:24px clamp(20px,3vw,34px)}
+.goal small{color:#ff9b92}
+.goal b{display:block;margin-top:6px;font-size:16.5px;line-height:1.45}
+.goal i{font-style:normal;font-size:24px;color:#ff9b92}
+/* OROT 어두운 판 */
+.needs.dk .nd,.strat.dk>div{background:#151413;border-color:#2c2926;color:#f3eee8}
+.needs.dk small,.strat.dk small{color:var(--sig)}
+.needs.dk .nd .q{color:#b5aca3}
+.needs.dk .meet{background:var(--sig);color:#111}
+.needs.dk .meet small{color:#3a1607}.needs.dk .meet span{color:#2b1206}
+.strat.dk p{color:#b5aca3}
+.goal.dk{background:#1b1816;border:1px solid #3a2a20}
+.goal.dk small,.goal.dk i{color:var(--sig)}
+@media(max-width:1020px){
+ .mkt,.pers,.strat{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .needs{grid-template-columns:minmax(0,1fr)}
+ .goal{grid-template-columns:minmax(0,1fr)}
+ .goal i{transform:rotate(90deg);justify-self:start}
+}
+@media(max-width:600px){
+ .mkt,.pers,.strat{grid-template-columns:minmax(0,1fr)}
+ .mkt{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .mkt>div{padding:18px 16px}.mkt span{font-size:13.5px}
+ 
+ .nd,.meet{padding:22px 20px}
+}
+
+/* 차별점 비교표 */
+.cmp-h{font-size:clamp(22px,2.4vw,32px);letter-spacing:-.035em;margin:clamp(48px,6vw,80px) 0 18px}
+.cmp-h em{font-style:normal;color:var(--red)}
+.cmp{overflow-x:auto;border-radius:22px;-webkit-overflow-scrolling:touch}
+.cmp table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5;min-width:640px}
+.cmp th,.cmp td{padding:14px 16px;text-align:left;vertical-align:top}
+.cmp thead th{font-size:13px;font-weight:800}
+.cmp tbody th{font-weight:800;white-space:nowrap}
+.cmp.lt{background:#fff;border:1px solid #e7dfd5}
+.cmp.lt thead th{background:#f1ebe3;color:var(--hsub)}
+.cmp.lt thead th:last-child{background:var(--red);color:#fff}
+.cmp.lt tbody tr+tr>*{border-top:1px solid #efe8df}
+.cmp.lt td{color:var(--hsub)}
+.cmp.lt td.me{background:#fff4f2;color:var(--hink)}
+.cmp.lt td.me b{color:var(--red)}
+.cmp.dk{background:#151413;border:1px solid #2c2926;color:#d9d4ce}
+.cmp.dk thead th{background:#1d1b19;color:#a89d92}
+.cmp.dk thead th:last-child{background:var(--sig);color:#111}
+.cmp.dk tbody tr+tr>*{border-top:1px solid #262321}
+.cmp.dk td{color:#a89d92}
+.cmp.dk td.me{background:#21160f;color:#fff}
+.cmp.dk td.me b{color:var(--sig)}
+.orot .cmp-h em{color:var(--sig)}
+@media(max-width:700px){
+ .cmp table{min-width:0;font-size:14px}
+ .cmp thead{display:none}
+ .cmp tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1px solid rgba(128,128,128,.22)}
+ .cmp tbody tr:first-child{border-top:0}
+ .cmp tbody tr+tr>*{border-top:0!important}
+ .cmp tbody th{grid-column:1/-1;padding:14px 16px 4px}
+ .cmp td{display:none;padding:6px 16px 14px}
+ .cmp td:nth-child(2),.cmp td.me{display:block}
+ .cmp td:nth-child(2)::before{content:'기존';display:block;font-size:12px;font-weight:800;opacity:.7}
+ .cmp td.me::before{content:'우리';display:block;font-size:12px;font-weight:800}
+ .cmp.lt td.me::before{color:var(--red)}.cmp.dk td.me::before{color:var(--sig)}
+ .cmp td.me{border-radius:10px;margin:0 10px 12px 0}
+}
+/* 넓은 화면: 빈 공간 줄이기 */
+@media(min-width:1440px){
+ :root{--g:clamp(32px,4vw,72px)}
+ .w{max-width:min(1680px,94vw)}
+ .hgrid{padding-block:clamp(24px,3vw,48px)}
+ .hero{min-height:min(100svh,980px)}
+ .sum{gap:22px}
+}
+@media(min-width:1800px){.sum{grid-template-columns:repeat(2,minmax(0,1fr))}.sc dd{font-size:17.5px}.sc h2{font-size:42px}}
+
+.paths{grid-column:1/-1;margin-top:16px;background:#fff;border:1px solid #e7dfd5;border-radius:20px;padding:20px 22px}
+.paths>b{font-size:15px}
+.paths ul{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.paths li{background:#fff4f2;border-radius:14px;padding:12px;font-size:14.5px;font-weight:700;line-height:1.35}
+.paths li i{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--red);color:#fff;font-style:normal;font-size:12px;margin-right:6px}
+.paths small{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--hsub)}
+.paths p{margin:10px 0 0;font-size:13.5px;color:var(--hsub)}
+@media(max-width:1020px){.paths ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* 요약 카드 v2 */
+.sc .one{margin:0 0 18px;font-size:17px;line-height:1.6;color:#d9d1c8}
+.sc .one b{color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:22px}
+.kpis div{background:#221e1b;border-radius:14px;padding:12px 12px 10px}
+.kpis b{display:block;font-size:clamp(22px,2.2vw,28px);letter-spacing:-.04em;line-height:1.1}
+.s1 .kpis b{color:#ff7b72}.s2 .kpis b{color:var(--sig)}
+.kpis span{display:block;margin-top:4px;font-size:12.5px;color:#a89d92}
+.sc h3{font-size:13px;font-weight:800;color:#a89d92;margin:0 0 10px;letter-spacing:.02em}
+.did{margin:0;padding:0;list-style:none;counter-reset:d;display:grid;gap:12px}
+.did li{counter-increment:d;position:relative;padding-left:30px;font-size:15.5px;line-height:1.5;color:#d9d1c8}
+.did li::before{content:counter(d);position:absolute;left:0;top:1px;width:21px;height:21px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;color:#111;background:#e9e2da}
+.s1 .did li::before{background:#ffd9d4}.s2 .did li::before{background:#ffd2c0}
+.did b{color:#fff}
+.did small{display:block;margin-top:3px;font-size:13px;color:#8f857b}
+.sc .go{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:22px}
+.sc .go a{font-size:14.5px;font-weight:700;color:#f3eee8;text-decoration:none;border:1px solid #3a3430;border-radius:999px;padding:9px 16px}
+.sc .go a.out{background:#f3eee8;color:#111;border-color:#f3eee8}
+.sc:hover{transform:none}
+@media(max-width:600px){.sc .one{font-size:16px}.kpis span{font-size:11.5px}}
+
+#nav{max-width:100vw;overflow:hidden}#nav .w{min-width:0;max-width:100%}
+.sum,.sc{min-width:0}
+html{overflow-x:hidden}
+.hr .st{white-space:normal;max-width:11em;text-align:center;line-height:1.3}
+
+.kick[id]{scroll-margin-top:90px}
+.ptoc{margin-top:22px;border-radius:20px;padding:16px 18px}
+.ptoc>b{display:block;font-size:13px;font-weight:800;margin-bottom:10px}
+.ptoc div{display:flex;flex-wrap:wrap;gap:8px}
+.ptoc a{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;text-decoration:none;border-radius:999px;padding:7px 12px;transition:background .25s}
+.ptoc i{font-style:normal;font-size:11.5px;opacity:.6}
+.ptoc.lt{background:#fff;border:1px solid #e7dfd5}.ptoc.lt>b{color:var(--hsub)}
+.ptoc.lt a{background:#f6f1ea;color:var(--hink)}.ptoc.lt a:hover{background:#ffd9d4}
+.ptoc.dk{background:#151413;border:1px solid #2c2926}.ptoc.dk>b{color:#a89d92}
+.ptoc.dk a{background:#221e1b;color:#f3eee8}.ptoc.dk a:hover{background:#3a2216}
+.strengths em{font-style:normal;color:#fff;font-weight:700}
+@media(max-width:600px){.ptoc a{font-size:13px;padding:6px 10px}}
+
+.own{display:inline-block;font-style:normal;font-size:11.5px;font-weight:800;padding:2px 8px;border-radius:999px;background:#e9e2da;color:#5a5048;vertical-align:middle;margin-left:4px;white-space:nowrap}
+.own.me{background:var(--red);color:#fff}
+.sc .own{background:#3a3430;color:#cfc6bd}.sc .own.me{background:#ff5a4f;color:#fff}
+.did li.team{color:#a89d92}.did li.team::before{content:'+';background:#3a3430;color:#cfc6bd}
+.process .own{display:block;width:max-content;margin:6px 0 0}
+.hooks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px}
+.hk{background:#fff;border:1px solid #e7dfd5;border-radius:22px;padding:22px;display:flex;flex-direction:column}
+.hk small{font-size:12.5px;font-weight:800;color:var(--red)}
+.hk b{font-size:clamp(19px,1.8vw,23px);letter-spacing:-.035em;line-height:1.3;margin:8px 0 14px}
+.hk .pf{margin:auto 0 0;padding-top:12px;border-top:1px dashed #e2d8cc;font-size:14.5px;line-height:1.55;color:var(--hsub)}
+.hk .pf i{font-style:normal;font-weight:800;color:var(--hink);margin-right:6px}
+@media(max-width:1020px){.hooks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.hooks{grid-template-columns:minmax(0,1fr)}}
+
+.evo{display:grid;gap:12px;margin-top:18px}
+.evo>div{background:#151413;border:1px solid #2c2926;border-radius:20px;padding:18px 20px}
+.evo small,.kpi small,.limits small,.ladder small{display:block;font-size:12.5px;font-weight:800;color:var(--sig)}
+.evo b{display:block;font-size:19px;margin:6px 0}
+.evo p{margin:0;color:#b5aca3;font-size:15px;line-height:1.55}
+.abc{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px}
+.abc li{font-size:14.5px;color:#e9e2da;background:#1f1b18;border-radius:12px;padding:8px 10px}
+.abc i{font-style:normal;font-weight:800;color:var(--sig);margin-right:8px}
+.nd .leak{margin:14px 0 0;padding-top:12px;border-top:1px dashed #3a342f;font-size:14px;color:#b5aca3}
+.nd .leak i{font-style:normal;font-weight:800;color:var(--sig);margin-right:6px}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.kpi>div{background:#151413;border:1px solid #2c2926;border-radius:20px;padding:20px}
+.kpi b{display:block;font-size:19px;margin:6px 0 10px;color:#f3eee8}
+.kpi code{display:block;font-family:inherit;font-size:14px;line-height:1.5;color:#d9d1c8;background:#1f1b18;border-radius:10px;padding:10px 12px}
+.kpi .guard{border-color:#4a2a1a}
+.dedup{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.dedup>div{background:#151413;border:1px solid #2c2926;border-radius:18px;padding:16px}
+.dedup b{display:block;font-size:28px;color:var(--sig);letter-spacing:-.03em}
+.dedup span{display:block;font-size:13.5px;color:#b5aca3;margin-top:4px;line-height:1.45}
+.ladder{margin-top:12px;background:#151413;border:1px solid #2c2926;border-radius:18px;padding:16px 18px}
+.ladder ol{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0;padding:0;list-style:none;counter-reset:l}
+.ladder li{counter-increment:l;font-size:13.5px;font-weight:700;color:#e9e2da;background:#221e1b;border-radius:999px;padding:6px 10px}
+.ladder li::before{content:counter(l) " ";color:var(--sig)}
+.ladder p{margin:10px 0 0;font-size:13.5px;color:#b5aca3}
+.limits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:clamp(64px,8vw,110px)}
+.limits>div{background:#151413;border:1px solid #2c2926;border-radius:22px;padding:22px 24px}
+.limits b{display:block;font-size:21px;margin:6px 0 12px;color:#f3eee8}
+.limits ul{margin:0;padding-left:1.1em;display:grid;gap:6px;color:#d9d1c8;font-size:15px;line-height:1.5}
+.limits p{margin:14px 0 0;font-size:14px;color:#b5aca3}
+.orot .h2 em,.orot h3 em{font-style:normal}
+@media(max-width:1020px){.kpi{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.kpi,.limits,.dedup{grid-template-columns:minmax(0,1fr)}.cmp.dk td:nth-child(3){display:none}}
+
+.ev{display:inline-block;vertical-align:middle;font-style:normal;font-size:12px;font-weight:800;letter-spacing:0;padding:3px 9px;border-radius:999px;margin-left:6px;line-height:1.3}
+.ev-s{background:#2a2421;color:#e9e2da}.ev-i{background:#14324a;color:#bfe1ff}.ev-t{background:#1f3a2a;color:#bff0cf}
+.ev-d{background:#2c2a14;color:#f1e08a}.ev-m{background:#222;color:#888}.ev-p{background:#3a2216;color:#ffb38f}
+.evleg{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:12px;font-size:13px;color:#a89d92}
+.evleg>b{width:100%;font-size:12.5px;color:#a89d92}
+.evleg .ev{margin:0 4px 0 0}
+.scope{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:16px}
+.scope>div{background:#151413;border:1px solid #2c2926;border-radius:18px;padding:16px}
+.scope small{font-size:12.5px;font-weight:800;color:var(--sig)}
+.scope p{margin:6px 0 0;font-size:14px;line-height:1.55;color:#d9d1c8}
+.scope .no{border-color:#5a2a1a}.scope .no small{color:#ff7b72}
+.loop{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;counter-reset:lp}
+.loop li{counter-increment:lp;position:relative;background:#151413;border:1px solid #2c2926;border-radius:18px;padding:16px 16px 16px 50px}
+.loop li::before{content:counter(lp);position:absolute;left:14px;top:15px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:800;background:var(--sig);color:#111}
+.loop b{display:block;font-size:16px;color:#f3eee8}
+.loop span{display:block;font-size:13.5px;line-height:1.5;color:#b5aca3;margin-top:4px}
+.selr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:12px}
+.selr>div{border:1px dashed #4a3a30;border-radius:18px;padding:16px}
+.selr small{font-size:13px;font-weight:800;color:#ffb38f}
+.selr p{margin:6px 0 0;font-size:14px;line-height:1.55;color:#d9d1c8}
+.stress{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}
+.stress>div{background:#151413;border:1px solid #2c2926;border-radius:20px;padding:20px}
+.stress small{font-size:12.5px;font-weight:800;color:var(--sig)}
+.stress b{display:block;font-size:34px;letter-spacing:-.03em;margin:6px 0;color:#bff0cf}
+.stress .neg b{color:#ff7b72}
+.stress p{margin:0;font-size:14px;line-height:1.55;color:#b5aca3}
+.road{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+.road li{background:#151413;border:1px solid #2c2926;border-radius:18px;padding:16px 14px;display:flex;flex-direction:column}
+.road i{font-style:normal;font-size:12px;font-weight:800;color:#111;background:var(--sig);border-radius:999px;width:max-content;padding:2px 9px}
+.road b{font-size:15.5px;color:#f3eee8;margin:10px 0 6px}
+.road p{margin:0;font-size:13.5px;line-height:1.5;color:#d9d1c8}
+.road span{margin-top:auto;padding-top:10px;font-size:12.5px;color:#a89d92;line-height:1.45}
+@media(max-width:1280px){.road{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:1020px){.scope,.loop,.selr{grid-template-columns:repeat(2,minmax(0,1fr))}.road{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.scope,.loop,.selr,.stress,.road{grid-template-columns:minmax(0,1fr)}.ev{font-size:11px}}
+.sc .kpis b{white-space:nowrap}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div id="prog" aria-hidden="true"></div>
+
+<nav id="nav" aria-label="섹션"><div class="w">
+  <b>포트폴리오</b>
+  <a href="#work">요약</a>
+  <a href="#hana">하나돈까스</a>
+  <a href="#orot">OROT MUSIC</a>
+  <a href="#skills">역량</a>
+  <a href="#contact">연락처</a>
+</div></nav>
+
+<header class="hero" id="top" data-nav="dk">
+  <div class="glow" aria-hidden="true"></div><div class="glow b" aria-hidden="true"></div>
+  <div class="w hgrid">
+    <div>
+      <p class="eyebrow rv"><span class="serif" style="font-size:1.5em;color:#f3eee8">Growth Marketer</span> &nbsp;·&nbsp; <span>전호윤</span></p>
+      <h1 id="h1"><span class="sp" style="display:block">데이터로 새는 곳을 찾고,</span><span class="sp r" style="display:block">사이트를 고쳐</span><span class="sp" style="display:block">숫자로 확인합니다.</span></h1>
+      <ul class="strengths rv" style="--d:.3s">
+        <li><b>01</b><span>공개된 데이터로 <em>진짜 문제</em>를 찾습니다</span></li>
+        <li><b>02</b><span>고객이 궁금한 순서로 <em>사이트를 다시 설계</em>합니다</span></li>
+        <li><b>03</b><span>효과를 <em>숫자로 재고</em> 2주마다 고칩니다</span></li>
+      </ul>
+      <div class="ctas rv" style="--d:.4s"><a class="btn p" href="#work">케이스 보기</a><a class="btn o" href="#contact">연락처</a></div>
+    </div>
+    <div class="arch" id="collage">
+      <div class="shape" aria-hidden="true"><img class="on" src="img/hana-interior.webp" alt="" width="1400" height="1050"><img src="img/od-mobile.webp" alt=""><img src="img/nw-hero.webp" alt=""><span id="archlab">하나돈까스 매장</span></div>
+      <div class="co l t" style="--d:.5s"><b>1위</b>하나돈까스<br>교육과정 평가</div>
+      <div class="co r t" style="--d:.62s"><b>26→1</b>상담까지<br>내려야 하는 화면</div>
+      <div class="co l b2" style="--d:.74s"><b>검토 중</b>하나돈까스 대표가<br>개편안 검토</div>
+      <div class="co r b2" style="--d:.86s"><b>사전 공개</b>OROT MUSIC<br>승인 곡 5곡 공개 중</div>
+    </div>
+  </div>
+  <div class="marq" aria-hidden="true"><div class="tr" id="mq"></div></div>
+</header>
+
+<section class="work" id="work" data-nav="dk"><div class="w">
+  <div class="sum">
+    <article class="sc s1 rv">
+      <span class="tag">프로젝트 1 · 팀 · 실제 브랜드 의뢰</span>
+      <h2>하나돈까스 가맹 모집</h2>
+      <p class="one">안 망하는 브랜드인데 가맹점이 <b>25곳에서 멈춘</b> 문제를, 사이트로 풀었습니다.</p>
+      <div class="kpis"><div><b>1위</b><span>교육과정 결과</span></div><div><b>26→1</b><span>상담까지 화면 수</span></div><div><b>16개</b><span>측정 이벤트</span></div></div>
+      <h3>내가 한 일</h3>
+      <ol class="did">
+        <li><b>전략 파트 전체</b> <em class="own me">단독</em> — SWOT·TOWS 전략, 목표, "끌리지만 과장은 아닌" 메시지<small>희소성·비교·낮은 문턱 같은 심리 장치를 공식 숫자로 뒷받침</small></li>
+        <li><b>디자인·랜딩 제작</b> <em class="own me">내 담당</em> — 가맹 모집 랜딩 v18<small>상담까지 26화면 → 1화면, 연락 경로 1 → 5가지</small></li>
+        <li><b>내일창업 LAB 랜딩</b> <em class="own me">내 담당</em> — 무료 창업교육 페이지 기획·설계<small>바로 계약이 부담스러운 예비 점주를 교육에서 먼저 만나는 입구</small></li>
+        <li><b>발표 PPT</b> <em class="own me">내 담당</em> — 전체 디자인과 컨셉, 전략 파트 슬라이드 단독<small>팀 결과를 한 흐름으로 묶은 발표 자료</small></li>
+        <li class="team"><b>팀과 함께</b> — 시장 데이터 분석 · 페르소나 · 측정 설계 · 발표<small>공정위 공시 API · 네이버 검색광고 · 설문 534명 · GTM · GA4 · Amplitude</small></li>
+      </ol>
+      <div class="go"><a href="#hana">과정 보기 ↓</a><a class="out" id="hanaLive" href="hana-landing/" target="_blank" rel="noopener">개편 랜딩 열기 ↗</a></div>
+    </article>
+    <article class="sc s2 rv" style="--d:.1s">
+      <span class="tag">프로젝트 2 · 개인 · 개발 중</span>
+      <h2>OROT MUSIC</h2>
+      <p class="one">기존 음악시장과 AI 음악시장을 나누고, <b>반응 좋은 AI 곡을 실제 음악가와 다시 만드는</b> 모델까지 혼자 설계하고 있습니다.</p>
+      <div class="kpis"><div><b>400차+</b><span>전략회의 기록</span></div><div><b>3안 → 1</b><span>사업 대안 압축</span></div><div><b>5곡</b><span>사전 공개판 운영 중</span></div></div>
+      <h3>내가 한 일</h3>
+      <ol class="did">
+        <li><b>시장 분리 · 범위 결정</b> — AI 음악만의 감상·발굴 시장, 초기 4장르로 시작<small>Deezer 통계 · AIM Chart 검토 · 장르 확대 3안 비교</small></li>
+        <li><b>범위 축소 → OROT SELECT</b> — 종합 거래 플랫폼 대신 차트 기반 선별 재제작<small>설계 단계 · 미출시 · 미검증</small></li>
+        <li><b>KPI · 단위경제 · 로드맵</b> — 청취에서 발매까지 지표, 세후 흑자 조건<small>공헌이익 예시 계산 · 거래 20% 감소 시 적자 확인</small></li>
+      </ol>
+      <div class="go"><a href="#orot">과정 보기 ↓</a></div>
+    </article>
+  </div>
+</div></section>
+
+<section class="fill" data-nav="dk" aria-label="일하는 방식"><div class="w">
+  <p id="fill" aria-label="광고비를 늘리기 전에, 고객이 어디서 멈추는지부터 봅니다. 공식 숫자로 신뢰를 만들고, 사이트를 고치고, 이벤트로 확인합니다.">광고비를 늘리기 전에, 고객이 <b>어디서 멈추는지</b>부터 봅니다. <b>공식 숫자</b>로 신뢰를 만들고, 사이트를 고치고, <b>이벤트로 확인</b>합니다.</p>
+  <small>— 두 프로젝트에서 반복한 방식</small>
+</div></section>
+
+<!-- ================= 하나돈까스 ================= -->
+<section id="hana">
+  <div class="hcover2" data-nav="dk">
+    <div class="w hc-grid">
+      <div>
+        <span class="chap rv"><i>1</i>하나돈까스 · 가맹 모집 그로스</span>
+        <p class="serif rv" style="font-size:clamp(26px,3.4vw,44px);margin:14px 0 0;color:#f0b13b">Trust over hype.</p>
+        <h2 class="rv" style="--d:.08s">최고 매출 대신 <em>안 망하는 공식 숫자</em>로 새 점주를 만나다</h2>
+        <p class="rv" style="--d:.16s">1999년 부산에서 시작한 수제 돈까스 브랜드의 실제 의뢰였습니다. 목표는 가맹점 25곳을 50곳으로 늘리는 것. 내부 매출 자료 없이 공개 데이터만으로 문제를 찾고, 가맹 모집 사이트를 개편했습니다.</p>
+      </div>
+      <figure class="hc-photo rv" style="--d:.2s"><img src="img/hana-store.webp" alt="밤에 불이 켜진 하나돈까스 매장 외관" width="1400" height="787"><figcaption>하나돈까스 매장 · 공식 사진</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="hana" data-nav="lt">
+    <div class="w" style="padding-block:clamp(32px,5vw,60px)">
+      <div class="meta">
+        <div class="rv"><span>의뢰 목표</span><b>가맹점 25 → 50곳</b></div>
+        <div class="rv" style="--d:.04s"><span>기간 · 형태</span><b>2주 · 팀 프로젝트</b></div>
+        <div class="rv" style="--d:.08s"><span>내 역할</span><b>전략 파트 단독 · 랜딩 기획·디자인·제작 · 발표 PPT 디자인·컨셉 · 내일창업 LAB 랜딩 설계</b></div>
+        <div class="rv" style="--d:.12s"><span>결과</span><b>교육과정 1위, 대표 검토 중</b></div>
+        <div class="rv" style="--d:.16s"><span>사용 도구</span><b>공정위 API · 네이버 검색광고 · GA4 · GTM · Amplitude</b></div>
+      </div>
+      <div class="ptoc lt rv" role="navigation" aria-label="이 프로젝트 목차"><b>이 프로젝트에서 볼 것</b><div><a href="#hs1"><i>01</i>진단</a><a href="#hs2"><i>02</i>시장 조사</a><a href="#hs3"><i>03</i>페르소나</a><a href="#hs4"><i>04</i>수요자와 공급자의 니즈</a><a href="#hs5"><i>05</i>고객 인사이트</a><a href="#hs6"><i>06</i>전략과 목표</a><a href="#hs7"><i>07</i>포지셔닝과 차별점</a><a href="#hs8"><i>08</i>내가 설계한 후킹</a><a href="#hs9"><i>09</i>휴대폰 화면 전후 비교</a><a href="#hs10"><i>10</i>측정</a><a href="#hs11"><i>11</i>가설과 실험</a></div></div>
+
+      <div style="margin-top:clamp(56px,7vw,96px)">
+        <span class="kick rv">그로스 과정</span>
+        <h2 class="h2 rv">진단부터 개선까지, 마케터로서 밟은 여섯 단계</h2>
+        <ol class="process">
+          <li class="rv"><b>진단</b><em class="own">팀 공동</em><span>공시·인허가·검색량으로 정체 원인 확인</span></li>
+          <li class="rv" style="--d:.05s"><b>고객</b><em class="own">팀 공동</em><span>영상 76개 댓글 2,647개, 설문 534명 분석</span></li>
+          <li class="rv" style="--d:.1s"><b>포지셔닝</b><em class="own me">내 담당</em><span>"최고 매출" → "안 망하는 공식 숫자"</span></li>
+          <li class="rv" style="--d:.15s"><b>사이트 개편</b><em class="own me">내 담당</em><span>고객 여정 순서로 화면과 상담 동선 재설계</span></li>
+          <li class="rv" style="--d:.2s"><b>측정 설계</b><em class="own">팀 공동</em><span>클릭·신청 같은 행동 16개를 기록하고, 방문→계약 5단계를 정의</span></li>
+          <li class="rv" style="--d:.25s"><b>가설·실험</b><em class="own">팀 공동</em><span>새는 단계마다 가설, 2주에 하나씩</span></li>
+        </ol>
+      </div>
+    </div>
+
+    <!-- 진단 -->
+    <div class="w band" style="padding-top:clamp(40px,6vw,80px)">
+      <div class="diag one">
+        <div>
+          <span class="kick rv" id="hs1">01 · 진단</span>
+          <h2 class="h2 rv">망하지 않는 브랜드인데, 매장은 <em>25곳에서 멈췄다</em></h2>
+          <p class="lede sub rv">8년 평균 폐점률 6.1%로, 같은 기준 업계 평균 15.2%의 절반도 안 됐습니다. 강점이 있는데도 '하나돈까스 창업' 검색은 한 달 10회 미만이었습니다. 문제는 브랜드가 아니라 <b>강점을 보여 주지 못하는 사이트</b>라고 판단했습니다.</p>
+          <div class="probs">
+            <div class="rv"><b>26화면</b><p><strong>상담이 너무 멀다</strong>(휴대폰 화면 높이 기준, 첫 화면에서 상담 폼까지) 휴대폰에서 상담 폼까지 26번 내려야 했고, 연락 방법은 폼 하나뿐이었습니다.</p></div>
+            <div class="rv" style="--d:.06s"><b>5~6배</b><p><strong>숫자가 믿기 어렵다</strong>(첫 화면의 최고 매장 매출 ÷ 평균 매출) 평균 월매출 약 3,700만 원인데, 첫 화면은 최고 매장 매출을 앞세웠습니다.</p></div>
+            <div class="rv" style="--d:.12s"><b>30%</b><p><strong>화면이 가려진다</strong>위아래 고정 메뉴가 휴대폰 화면의 30%를 덮었고, 설명은 전부 이미지였습니다.</p></div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hana band" data-nav="lt" style="padding-top:0">
+    <div class="w">
+      <span class="kick rv" id="hs2">02 · 시장 조사</span>
+      <h2 class="h2 rv">창업이 줄고 폐점이 늘어난 시장, 사람들은 <em>"안 망하는 곳"</em>을 찾고 있었다</h2>
+      <div class="mkt">
+        <div class="rv"><b>117개</b><span>영업 중인 돈까스 가맹 브랜드 · 가맹점 2,909곳</span></div>
+        <div class="rv" style="--d:.05s"><b>21.4%</b><span>돈까스 가맹 시장 폐점률(2024년 한 해) · 5곳 중 1곳 이상 문 닫음</span></div>
+        <div class="rv" style="--d:.1s"><b>942 → 508곳</b><span>프랜차이즈 신규 개점(2021 → 2024) · 창업 자체가 위축</span></div>
+        <div class="rv" style="--d:.15s"><b>4,160 vs &lt;10</b><span>월 검색 "창업박람회" vs "하나돈까스 창업" · 브랜드를 찾지 않고 박람회를 찾는다</span></div>
+      </div>
+      <p class="small src rv">자료: 공정거래위원회 가맹사업 정보공개 API(2024년 말), 네이버 검색광고 API(2026.11 조회), 경쟁사 가맹 페이지</p>
+
+      <div style="margin-top:clamp(64px,8vw,110px)">
+        <span class="kick rv" id="hs3">03 · 페르소나</span>
+        <h2 class="h2 rv">가맹점을 낼 사람은 <em>네 유형</em>, 핵심은 퇴직을 앞둔 50대 부부</h2>
+        <p class="lede sub rv">검색어·채널·지역 인허가 데이터로 예비 점주를 나누고, 유형마다 무엇을 먼저 보여 줄지 정했습니다.</p>
+        <div class="pers">
+          <div class="pc main rv"><span class="pt">A · 핵심 타깃</span><h3>퇴직 앞둔 50대 부부</h3><p class="q">"퇴직금 2억, 망하면 끝이에요."</p><dl><dt>찾는 말</dt><dd>창업박람회 4,160 · 소자본창업 3,450</dd><dt>머무는 곳</dt><dd>유튜브 · 밴드 · 박람회</dd><dt>보여 줄 것</dt><dd>낮은 폐점률, 부부 점주 인터뷰, 견학</dd></dl></div>
+          <div class="pc rv" style="--d:.05s"><span class="pt">B</span><h3>매출 줄어든 식당 사장</h3><p class="q">"지금 가게 설비로 바꿀 수 있나요?"</p><dl><dt>찾는 말</dt><dd>업종변경 470 (클릭당 6.4만 원)</dd><dt>머무는 곳</dt><dd>지역 자영업 커뮤니티 · 박람회</dd><dt>보여 줄 것</dt><dd>전환 비용, 공급가·원가</dd></dl></div>
+          <div class="pc rv" style="--d:.1s"><span class="pt">C</span><h3>두 번째 매장을 원하는 점주·지인</h3><p class="q">"아는 사장님 가게, 나도 해 볼까?"</p><dl><dt>찾는 말</dt><dd>거의 검색하지 않음 (월 10회 미만)</dd><dt>머무는 곳</dt><dd>점주 밴드 · 간담회</dd><dt>보여 줄 것</dt><dd>상권 보호 기준, 추천 혜택</dd></dl></div>
+          <div class="pc dim rv" style="--d:.15s"><span class="pt">D · 랜딩 제외</span><h3>유통 매장 운영 법인</h3><p class="q">"공장 공급이 안정적인가?"</p><dl><dt>찾는 말</dt><dd>정보공개서 1,040 (PC 61%)</dd><dt>판단</dt><dd>사이트가 아니라 본사 직접 영업으로 분리</dd></dl></div>
+        </div>
+      </div>
+
+      <div style="margin-top:clamp(64px,8vw,110px)">
+        <span class="kick rv" id="hs4">04 · 수요자와 공급자의 니즈</span>
+        <h2 class="h2 rv">점주도 본사도 원하는 건 같았다: <em>오래 가는 가게</em></h2>
+        <div class="needs">
+          <div class="nd rv"><small>수요자 · 예비 점주</small><h3>"믿어도 되는 곳인가?"</h3><ul><li>부풀린 최고 매출 말고 <b>확인 가능한 숫자</b></li><li>숨긴 비용 없이 <b>창업비 전체 구성</b></li><li>계약 전에 <b>직접 가서 보는 기회</b></li><li>바로 계약이 아닌 <b>부담 없는 첫 단계</b></li></ul></div>
+          <div class="meet rv" style="--d:.08s"><small>만나는 지점</small><b>오래 가는<br>20평 가족형 창업</b><span>메시지 · 사이트 · 캠페인을 이 한 줄에 맞춤</span></div>
+          <div class="nd sup rv" style="--d:.16s"><small>공급자 · 하나돈까스 본사</small><h3>"오래 함께 갈 점주인가?"</h3><ul><li>가맹점 <b>25곳 → 50곳</b></li><li>기존 점주의 <b>상권 보호</b></li><li>맞지 않는 입지·과투자는 <b>미리 거르기</b></li><li>과장 광고 규제를 지키는 <b>공시 기준 표현</b></li></ul></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 고객 인사이트 -->
+  <div class="ask band" data-nav="dk">
+    <div class="w">
+      <span class="kick rv" id="hs5" style="color:#ffd9d4">05 · 고객 인사이트</span>
+      <h2 class="rv">예비 점주가 가장 불안한 건 매출이 아니라 "본사를 믿어도 될까"였다</h2>
+      <p class="lede rv">창업 영상 댓글을 분류하고 설문을 돌려, 사이트가 먼저 답해야 할 질문을 정했습니다.</p>
+      <div class="insights">
+        <div class="rv"><b>2,647개</b><p>창업 영상 76개의 댓글을 분류. 공감을 가장 많이 받은 고민은 본사 신뢰였습니다.</p></div>
+        <div class="rv" style="--d:.06s"><b>10명 중 2명</b><p>설비비가 예상보다 높으면 같은 브랜드를 고르겠다는 예비 창업자(설문 534명).</p></div>
+        <div class="rv" style="--d:.12s"><b>6단계</b><p>첫인상 → 불안 → 비용 → 내 가게 → 확인 → 결정. 단계마다 사이트와 캠페인이 먼저 답하게 설계했습니다.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hana band" data-nav="lt">
+    <div class="w">
+      <span class="kick rv" id="hs6">06 · 전략과 목표 (내 담당 · 단독)</span>
+      <h2 class="h2 rv">가진 강점으로, <em>가장 싼 길목</em>부터</h2>
+      <p class="lede sub rv">강점·약점(SWOT)을 기회·위협과 짝지어(TOWS) 전략 네 개를 뽑고, 사업 목표를 사이트에서 잴 수 있는 숫자까지 내렸습니다.</p>
+      <div class="strat">
+        <div class="rv"><small>SO · 공격 (1순위)</small><b>폐점률을 비교 리포트로</b><p>브랜드 11곳 공시 비교 리포트로 "정보공개서" 비교 검색 수요를 잡는다</p></div>
+        <div class="rv" style="--d:.05s"><small>WO · 보완</small><b>가장 싼 길목부터</b><p>노출이 거의 없으니 부산 창업박람회 검색(클릭당 4,440원)부터 공략</p></div>
+        <div class="rv" style="--d:.1s"><small>ST · 방어</small><b>"오래 가는 창업"</b><p>창업 위축기에는 빨리 버는 창업보다 오래 가는 창업을 말한다</p></div>
+        <div class="rv" style="--d:.15s"><small>WT · 회피</small><b>비용은 먼저 공개</b><p>소형 브랜드와 효율 경쟁을 피하고 창업비 구성을 숨기지 않는다</p></div>
+      </div>
+      <div class="goal rv">
+        <div><small>사업 목표</small><b>가맹점 25 → 50곳</b></div>
+        <i aria-hidden="true">→</i>
+        <div><small>마케팅 목표</small><b>리포트 → 견학 → 상담 신청 늘려 계약까지</b></div>
+        <i aria-hidden="true">→</i>
+        <div><small>성공 지표 (KPI)</small><b>리포트·견학·상담 신청 수 · 상담→계약 전환율 · 박람회 QR 유입</b></div>
+      </div>
+      <p class="small src rv">가치사다리: 문턱이 낮은 순서로 첫 행동을 설계 — 비교 리포트(이름·번호만) → 본점·공장 견학 → 가맹 상담 → 전화 상담</p>
+
+      <div style="margin-top:clamp(80px,10vw,140px)">
+      <span class="kick rv" id="hs7">07 · 포지셔닝과 차별점</span>
+      <h2 class="h2 rv">"가장 많이 버는 집"이 아니라 <em>"오래 살아남는 집"</em>으로</h2>
+      <div class="shift">
+        <div class="from rv"><small>기존 메시지</small><h3>지점별 최고 매출 공개</h3><p>"성공법칙! 부산 A점 2억 2,313만 원" — 극소수 매장의 숫자라 오히려 의심을 샀습니다.</p></div>
+        <div class="arrow rv" aria-hidden="true">→</div>
+        <div class="to rv" style="--d:.1s"><small>새 메시지</small><h3>공정위가 공개한 <em>평균</em>과 <em>폐점률</em></h3><p>누구나 확인할 수 있는 공시 숫자로 "본사를 믿어도 될까"에 먼저 답했습니다.</p></div>
+      </div>
+      <div class="diff">
+        <div class="rv"><b><span data-n="6.1" data-f="1">6.1</span>%</b><h4>업계 절반 이하 폐점률</h4><p>8년 평균, 업계 15.2%. 사이트 첫 영역에 배치했습니다.</p></div>
+        <div class="rv" style="--d:.06s"><b>4.40억</b><h4>가맹점 1곳 연평균 매출</h4><p>공시 기준, 보통 돈까스 브랜드 2.94억의 1.5배.</p></div>
+        <div class="rv" style="--d:.12s"><b>9,400만</b><h4>창업 비용을 먼저 공개</h4><p>항목별 금액과 계산기로 "내 예산으로 가능할까"에 답했습니다.</p></div>
+      </div>
+
+      <h3 class="cmp-h rv">다른 가맹 브랜드와 <em>무엇을 다르게 뒀나</em></h3>
+<div class="cmp lt rv"><table><thead><tr><th>비교 항목</th><th>일반 돈까스 가맹 페이지</th><th>하나돈까스 개편안</th></tr></thead><tbody><tr><th scope="row">매출 숫자</th><td>공시 평균의 2~3배인 <b>최고 매장</b> 숫자</td><td class="me">공정위 공시 <b>평균</b> 4.40억 + "매출은 수익이 아님" 문구</td></tr><tr><th scope="row">폐점 정보</th><td>거의 공개하지 않음</td><td class="me">폐점률을 업계 분포와 <b>나란히 공개</b> (경쟁사 이름은 빼고)</td></tr><tr><th scope="row">창업 비용</th><td>"상담 시 안내"</td><td class="me">9개 항목 <b>전부 공개</b>, 공시 금액과 기준 차이까지 표기</td></tr><tr><th scope="row">첫 행동</th><td>긴 상담 신청서 하나</td><td class="me">리포트 → 견학 → 상담, <b>문턱 낮은 순서</b>의 5가지 연락 방법</td></tr><tr><th scope="row">검색 노출</th><td>문구가 이미지라 검색·AI가 못 읽음</td><td class="me">모든 문구를 텍스트로, <b>FAQ 구조화 데이터</b>로 AI 검색 대응</td></tr><tr><th scope="row">매장 형태</th><td>10~15평 혼밥형 또는 50평·2억 원</td><td class="me">그 사이 빈자리인 <b>20평 가족형</b> 일식 돈카츠</td></tr></tbody></table></div><p class="small src rv">비교 대상: 영업 중인 돈까스 가맹 브랜드 모집 페이지(2026.11.24 확인). 참고한 성장 브랜드: 점주 영상을 쓰는 곳, 하위 매출까지 공개하는 곳</p>      </div>
+
+      <div style="margin-top:clamp(80px,10vw,140px)">
+        <span class="kick rv" id="hs8">08 · 내가 설계한 후킹 (내 담당)</span>
+        <h2 class="h2 rv">"이거 진짜야?" 싶을 만큼 끌리게, <em>근거를 보면 믿게</em></h2>
+        <p class="lede sub rv">창업 광고는 과장되면 바로 의심받습니다. 그래서 모든 후킹 장치 옆에 의심을 푸는 근거를 한 쌍으로 붙였습니다. 직접 겪은 경험에서 "사람이 언제 멈추고, 언제 믿는가"를 출발점으로 기획·디자인했습니다.</p>
+        <div class="hooks">
+          <div class="hk rv"><small>희소성</small><b>"2026년, 딱 10곳만"</b><p class="pf"><i>근거</i>모집 수를 숫자로 못 박아 "아무나 받는 곳"이 아님을 보여 줌</p></div>
+          <div class="hk rv" style="--d:.05s"><small>긴급성</small><b>"선착순 · 마감 전에 지금 전화"</b><p class="pf"><i>근거</i>마감 기준은 실제 특전 한도 "선착순 10곳" 하나뿐. 카운트다운 같은 가짜 마감은 쓰지 않고, 조건은 계약 전 서면으로 안내</p></div>
+          <div class="hk rv" style="--d:.1s"><small>비교 기준점</small><b>"보통 브랜드의 1.5배"</b><p class="pf"><i>근거</i>최고 매장이 아니라 공정위 공시 평균 4.40억, 출처 표기</p></div>
+          <div class="hk rv" style="--d:.15s"><small>혜택 제시</small><b>"오픈 지원 1,100만 원"</b><p class="pf"><i>근거</i>창업비 9개 항목을 전부 공개해 "숨긴 비용" 의심을 막음</p></div>
+          <div class="hk rv" style="--d:.2s"><small>작은 약속부터</small><b>"3칸이면 리포트 무료"</b><p class="pf"><i>근거</i>계약이 아니라 자료 받기 → 견학 → 상담으로 한 계단씩</p></div>
+          <div class="hk rv" style="--d:.25s"><small>눈으로 확인</small><b>"직접 보고 결정하세요"</b><p class="pf"><i>근거</i>본점 식사 · 공장 견학 · 질의응답으로 "본사를 믿어도 될까"에 답함</p></div>
+        </div>
+        <p class="small src rv">지킨 선: 최고 매장 매출·"월매출 4천만 원 이상" 같은 표현은 쓰지 않고, 모든 숫자에 출처와 기준 시점을 표기. "매출은 수익이 아닙니다" 문구 유지.</p>
+      </div>
+
+      <!-- 전후 비교 -->
+      <div style="margin-top:clamp(80px,10vw,140px)">
+        <span class="kick rv" id="hs9">09 · 휴대폰 화면 전후 비교</span>
+        <h2 class="h2 rv">같은 브랜드, <em>다른 사이트</em></h2>
+        <p class="lede sub rv">휴대폰 화면 기준으로 기존 사이트와 개편한 랜딩을 나란히 놓았습니다. 바꾼 이유는 모두 앞의 진단과 고객 인사이트에서 나왔습니다.</p>
+        <div class="pairs"><div class="pr">
+            <div class="ptxt"><span class="no rv">① 첫 화면</span><h3 class="rv">자랑 대신 <em>혜택과 상담 버튼</em></h3><p class="sub rv">기존 첫 화면은 지점별 최고 매출만 나열했습니다. 개편 후엔 창업 혜택과 상담 버튼을 바로 보이게 했습니다.</p><div class="why rv"><b>왜 바꿨나</b> · 방문자는 3초 안에 "나한테 뭐가 좋은지"와 "어떻게 연락하는지"를 알아야 떠나지 않습니다.</div></div>
+            <div class="ba"><figure class="bf"><figcaption><i>전</i>기존 사이트</figcaption><div class="phone"><img src="img/ph-old-1.webp" alt="기존 첫 화면: 지점별 최고 매출" width="780" height="1688" loading="lazy"></div></figure><figure class="af"><figcaption><i>후</i>개편 사이트</figcaption><div class="phone"><img src="img/ph-new-1.webp" alt="개편 첫 화면: 2026년 딱 10곳, 오픈 지원 1,100만 원, 상담 버튼" width="780" height="1688" loading="lazy"></div></figure></div>
+          </div><div class="pr">
+            <div class="ptxt"><span class="no rv">② 매출 숫자</span><h3 class="rv">한 매장 매출표 대신 <em>공식 평균</em></h3><p class="sub rv">한 매장의 월별 매출표를, 공정위가 공개한 가맹점 평균 매출(4.40억, 보통 브랜드의 1.5배)로 바꿨습니다.</p><div class="why rv"><b>왜 바꿨나</b> · 부풀린 숫자는 의심을 삽니다. 누구나 확인할 수 있는 숫자가 신뢰를 만듭니다.</div></div>
+            <div class="ba"><figure class="bf"><figcaption><i>전</i>기존 사이트</figcaption><div class="phone"><img src="img/ph-old-2.webp" alt="기존: 한 매장의 월별 매출표" width="780" height="1688" loading="lazy"></div></figure><figure class="af"><figcaption><i>후</i>개편 사이트</figcaption><div class="phone"><img src="img/ph-new-2.webp" alt="개편: 가맹점 1곳 연평균 4.40억, 보통 브랜드의 1.5배" width="780" height="1688" loading="lazy"></div></figure></div>
+          </div><div class="pr">
+            <div class="ptxt"><span class="no rv">③ 상담 방법</span><h3 class="rv">긴 신청서 하나 대신 <em>3칸짜리 첫 단계</em></h3><p class="sub rv">기존엔 개인정보 동의문이 화면을 채운 신청서 하나뿐이었습니다. 개편 후엔 이름·번호·지역 3칸만 적으면 비교 리포트를 문자로 보내고, 다음 날 확인 전화 → 1주 뒤 견학 초대로 이어지게 했습니다.</p><div class="why rv"><b>왜 바꿨나</b> · 창업은 바로 상담하기 어려운 큰 결정입니다. 부담 없는 "자료 받기"를 첫 단계로 두면 연락처가 남고, 다음 단계로 이어갈 수 있습니다.</div></div>
+            <div class="ba"><figure class="bf"><figcaption><i>전</i>기존 사이트</figcaption><div class="phone"><img src="img/ph-old-3.webp" alt="기존: 긴 개인정보 동의가 있는 가맹문의 신청서" width="780" height="1688" loading="lazy"></div></figure><figure class="af"><figcaption><i>후</i>개편 사이트</figcaption><div class="phone"><img src="img/ph-new-3.webp" alt="개편: 무료로 받아 보기, 이름·휴대폰·희망 지역 3칸과 리포트 받기 버튼, 신청 후 문자 발송·확인 전화·견학 초대 단계" width="780" height="1688" loading="lazy"></div></figure></div>
+            <div class="paths rv"><b>개편 랜딩의 연락 경로 5가지</b><ul><li><i>1</i>전화 1670-1999<small>상단 띠·마지막 화면</small></li><li><i>2</i>상담 신청<small>헤더 버튼·마지막 폼</small></li><li><i>3</i>본점·공장 견학 신청<small>견학 섹션·타깃별 카드</small></li><li><i>4</i>비교 리포트 받기<small>위 화면, 3칸 입력</small></li><li><i>5</i>챗봇<small>상단 메뉴</small></li></ul><p>+ 박람회 기간엔 부스 현장 상담 예약</p></div>
+          </div>
+        </div>
+        <p class="small src rv" style="margin-top:28px">기존: hanadon.co.kr 휴대폰 화면(2026년 12월) · 개편: 팀이 만든 가맹 모집 랜딩 v18(교육과정 결과물, 실제 사이트에는 아직 반영 전) · <a href="hana-landing/" target="_blank" rel="noopener" style="color:var(--red);font-weight:700">개편 랜딩 직접 보기 ↗</a></p>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="hana band" data-nav="lt">
+    <div class="w">
+      <span class="kick rv">개선 요약</span>
+      <h2 class="h2 rv">사이트에서 바뀐 것</h2>
+      <div class="nums">
+        <div class="rv"><small>상담까지 화면 수</small><b><s>26</s> → <em>1</em></b><span>첫 화면 하단 고정 상담 막대</span></div>
+        <div class="rv" style="--d:.05s"><small>연락 방법</small><b><s>1</s> → <em><span data-n="5">5</span></em>가지</b><span>전화·신청·견학·비교 자료·챗봇</span></div>
+        <div class="rv" style="--d:.1s"><small>신청서 칸</small><b><s>5</s> → <em>3</em>칸</b><span>이름·연락처·지역만</span></div>
+        <div class="rv" style="--d:.15s"><small>화면 가리는 고정 메뉴</small><b><s>30%</s> → <em>0</em></b><span>읽는 영역 확보</span></div>
+        <div class="rv" style="--d:.2s"><small>측정 이벤트</small><b><s>0</s> → <em><span data-n="16">16</span></em>개</b><span>GTM·GA4·Amplitude 연결</span></div>
+        <div class="rv" style="--d:.25s"><small>매출 표기</small><b style="font-size:clamp(20px,2.2vw,28px);white-space:normal">최고 매장 → <em>공시 평균</em></b><span>출처·기준 연도 함께 표기</span></div>
+      </div>
+
+      <!-- 측정 -->
+      <div style="margin-top:clamp(80px,10vw,140px)">
+        <span class="kick rv" id="hs10">10 · 측정 (GTM · GA4 · Amplitude로 만든 대시보드)</span>
+        <h2 class="h2 rv">가장 중요한 목표 숫자: <em>정보공개서를 받은 사람 수</em></h2>
+        <p class="lede sub rv">가맹 계약 직전 단계인 '정보공개서 수령'을 북극성 지표(가장 중요한 단 하나의 숫자)로 정하고, 방문부터 다섯 단계 퍼널(방문→계약까지 거치는 단계)을 이벤트(클릭·신청 같은 행동 기록)로 쟀습니다. 실제 데이터를 받기 전이라 Amplitude 60일 가정 데이터로 대시보드와 분석 방법을 먼저 검증했습니다.</p>
+        <div class="fgrid">
+          <div class="funnel grow rv" aria-label="5단계 퍼널, 단계별 전환율">
+            <div class="fr"><span>방문<small>page_viewed</small></span><div class="t"><i style="width:100%"></i><u>9,317명</u></div><em>기준</em></div>
+            <div class="fr"><span>연락 시작<small>contact_started</small></span><div class="t"><i style="width:13.1%;min-width:70px"></i><u>1,222명</u></div><em>13.1%</em></div>
+            <div class="fr leak"><span>상담 신청<small>lead_submitted</small></span><div class="t"><i style="width:12.6%;min-width:56px"></i><u>154명</u></div><em>12.6%</em></div>
+            <div class="fr"><span>상담 연결<small>consult_connected</small></span><div class="t"><i style="width:55.8%"></i><u>86명</u></div><em>55.8%</em></div>
+            <div class="fr"><span>정보공개서<small>disclosure_delivered</small></span><div class="t"><i style="width:19.8%;min-width:44px"></i><u>17명</u></div><em>19.8%</em></div>
+            <p class="small src" style="margin:12px 0 0">% = 앞 단계 대비 전환율 · Amplitude 60일 가정 데이터, 실제 성과 아님</p>
+          </div>
+          <div class="reads">
+            <div class="rv"><b>가정 데이터에서 본 누수 후보: 연락 시작 → 신청 (87% 이탈)</b><p>연락하려다 폼 앞에서 멈춘다. → 신청서 칸 줄이기가 1순위 가설.</p></div>
+            <div class="rv" style="--d:.06s"><b>많이 오는 길 ≠ 계약까지 가는 길</b>
+              <div class="grow" style="margin-top:6px">
+                <div class="chan"><span>메타 광고</span><i style="width:9%"></i><em>0.9%</em></div>
+                <div class="chan hi"><span>지인 추천</span><i style="width:53%"></i><em>5.3%</em></div>
+              </div>
+              <p style="margin-top:8px">방문 대비 상담 신청률. 광고비를 늘리기보다 점주 추천 동선을 키우는 쪽이 효율적일 것이라는 가설 (실데이터로 확인 필요).</p></div>
+            <div class="rv" style="--d:.12s"><b>다음 날 재방문 12.5%, 7일 뒤 6.9%</b><p>창업은 여러 번 보고 결정한다. → 신청 안 한 방문자를 다시 부르는 리타기팅·교육 초대가 필요.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 가설 -->
+      <div style="margin-top:clamp(80px,10vw,140px)">
+        <span class="kick rv" id="hs11">11 · 가설과 실험</span>
+        <h2 class="h2 rv">새는 곳마다 가설 하나, <em>2주에 하나씩</em></h2>
+        <div class="hyp">
+          <div class="hr hd"><span>ID</span><span>가설</span><span>잴 지표 · 목표</span><span>상태</span></div>
+          <div class="hr rv"><span class="id">H1</span><div><b>신청서를 5칸에서 3칸으로 줄이면 신청이 는다</b></div><span>연락 시작 → 신청 12.6% → 18%</span><span class="st done">개편 랜딩 적용 (실사이트 반영 전)</span></div>
+          <div class="hr rv"><span class="id">H2</span><div><b>수익 정보를 위로 올리면 연락 시작이 는다</b></div><span>방문 → 연락 시작 13.1% → 목표치 미정</span><span class="st">다음 2주</span></div>
+          <div class="hr rv"><span class="id">H3</span><div><b>신청 1시간 안에 전화하면 상담 연결이 는다</b></div><span>신청 → 연결 55.8% → 목표치 미정</span><span class="st">본사 요청</span></div>
+          <div class="hr rv"><span class="id">H4</span><div><b>점주 추천 혜택을 만들면 질 좋은 리드가 는다</b></div><span>추천 유입 비중 · 성사율</span><span class="st">제안</span></div>
+          <div class="hr rv"><span class="id">H5</span><div><b>박람회 상담을 미리 예약받으면 현장 리드가 는다</b></div><span>박람회 예약 수 · 연결률</span><span class="st">제안</span></div>
+        </div>
+        <p class="small src rv" style="margin-top:14px">목표치가 정해진 H1만 달성해도 정보공개서 수령은 17명에서 약 24명으로 늡니다(신청 154 → 220명, 이후 단계 전환율은 그대로 둔 가정 데이터 기준 계산).</p>
+      </div>
+
+      <!-- 사이트 밖 -->
+      <div style="margin-top:clamp(80px,10vw,140px)">
+        <span class="kick rv">사이트 밖 캠페인 (AARRR 퍼널)</span>
+        <h2 class="h2 rv">고객이 들어와서 계약하기까지, <em>단계마다 장치</em>를 붙였다</h2>
+        <div class="aarrr">
+          <div class="rv" data-l="A"><small>① 들어오게</small><b>박람회 사전 예약</b><p>부산·대구 창업박람회 30분 1:1 상담을 팝업으로 미리 예약.</p></div>
+          <div class="rv" style="--d:.05s" data-l="A"><small>② 연락하게</small><b>한 손 상담</b><p>첫 화면 상담 막대, 3칸 신청서, 견학 신청.</p></div>
+          <div class="rv" style="--d:.1s" data-l="R"><small>③ 다시 오게</small><b>내일창업 LAB 초대</b><p>신청 1시간 안에 전화, 사흘 뒤 무료 창업교육에 초대.</p></div>
+          <div class="rv" style="--d:.15s" data-l="R"><small>④ 소개하게</small><b>점주 추천</b><p>성사율이 가장 높은 추천 경로를 키우는 혜택.</p></div>
+          <div class="rv" style="--d:.2s" data-l="R"><small>⑤ 계약하게</small><b>업종 전환 지원</b><p>철거·간판비 최대 500만 원으로 전환 점주 계약.</p></div>
+        </div>
+        <div class="ext">
+          <div class="rv"><h3>내일창업 LAB <em class="own me">내 담당 · 랜딩 기획·설계</em></h3><p>계약 의무 없는 무료 창업교육 랜딩 콘셉트입니다. 본사를 믿어도 될지 망설이는 예비 점주를 교육에서 먼저 만납니다. 강사·일정·재원이 확정되지 않은 시안입니다.</p><a href="https://naeil-changup-lab-preview.hoyoon0.chatgpt.site/">시안 보기 ↗</a></div>
+          <div class="rv" style="--d:.08s"><h3>현장을 보여 주는 콘텐츠</h3><p>숫자 옆에 실제 매장·공장 사진을 붙여 "본사를 믿어도 될까"에 눈으로 답했습니다.</p></div>
+        </div>
+      </div>
+
+      <div style="margin-top:clamp(64px,8vw,110px)">
+        <span class="kick rv">배운 점</span>
+        <div class="learn">
+          <div class="rv"><b>숫자는 크기보다 신뢰</b><p>최고 매출보다 평균과 폐점률이 고관여 고객을 더 오래 붙잡을 것이라고 봤습니다.</p></div>
+          <div class="rv" style="--d:.06s"><b>측정은 개편과 함께</b><p>이벤트를 먼저 설계하니 개편 효과를 단계별로 말할 수 있게 됐습니다.</p></div>
+          <div class="rv" style="--d:.12s"><b>사이트 밖까지가 퍼널</b><p>신청 뒤 전화 속도와 교육 초대까지 이어야 계약 단계가 움직입니다.</p></div>
+        </div>
+        <p class="small src rv" style="margin-top:24px">자료: 공정거래위원회 가맹사업 공시, 행정안전부 인허가 데이터, 네이버 검색광고 API, 유튜브 창업 영상 76개 댓글 2,647개, 예비 창업자 설문 534명. 퍼널·채널·재방문 수치는 Amplitude 60일 가정 데이터로, 실제 성과가 아닙니다. 사진은 하나돈까스 공식 사진입니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= OROT ================= -->
+<section class="orot" id="orot" data-nav="dk"><div class="w ohead">
+  <div class="beam" data-scrub="beam" aria-hidden="true"></div>
+  <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
+  <span class="chap rv"><i>2</i>OROT MUSIC · 개인 프로젝트 · 사전 공개</span>
+  <p class="disp" id="disp" aria-label="OROT MUSIC"><span class="line"><span>OROT</span></span><span class="line"><span style="--d:.1s">MUSIC.</span></span></p>
+  <h2 class="h2 rv" style="margin-top:22px;max-width:18em">AI 음악이 쏟아질수록, <em>믿고 찾을 수 있는 곳</em>이 필요하다</h2>
+  <p class="lede rv">기존 음악시장과 AI 음악시장을 분리해 무분별한 음원 공급을 억제하고, AI 음악 전문 감상·발굴 플랫폼의 <b>유효 청취 데이터</b>로 가능성 있는 곡을 실제 음악가와 연결하는 <b>선별 재제작·발매 모델</b>을 설계했습니다. 초기에는 전자음악 4장르로 시작했고, 400차가 넘는 전략회의로 시장·제품·수익 구조를 혼자 설계하고 있습니다.</p>
+  <div class="meta" style="margin-top:30px">
+    <div class="rv"><span>상태</span><b>사전 공개판 운영 중 (승인 곡 5곡) · 정식 오픈 전</b></div>
+    <div class="rv" style="--d:.04s"><span>장르 전략</span><b>초기 4장르 → 전체 장르 확대 재검토 중</b></div>
+    <div class="rv" style="--d:.08s"><span>다음 전략</span><b>OROT SELECT · 설계 단계, 미출시</b></div>
+    <div class="rv" style="--d:.12s"><span>내 역할</span><b>1인 기획·전략·운영 설계, 개발은 AI 에이전트 활용</b></div>
+    <div class="rv" style="--d:.16s"><span>주소</span><b>orotmusic.com</b></div>
+  </div>
+  <div class="ptoc dk rv" role="navigation" aria-label="이 프로젝트 목차"><b>이 프로젝트에서 볼 것</b><div><a href="#os1"><i>01</i>시장 문제와 시장 분리</a><a href="#os2"><i>02</i>초기 세분화: 장르 범위</a><a href="#os3"><i>03</i>두 고객과 여정</a><a href="#os4"><i>04</i>대안 비교와 범위 축소</a><a href="#os5"><i>05</i>구현 화면</a><a href="#os6"><i>06</i>OROT SELECT</a><a href="#os7"><i>07</i>퍼널 KPI와 가드레일</a><a href="#os8"><i>08</i>수익 모델과 단위경제</a><a href="#os9"><i>09</i>차후 업데이트 로드맵</a><a href="#os10"><i>10</i>운영 자동화</a></div></div>
+  <div class="evleg rv"><b>이 프로젝트의 상태 표시</b><span><em class="ev ev-s">전략</em> 기획·의사결정</span><span><em class="ev ev-i">구현</em> 코드·화면 확인 (개발 서버)</span><span><em class="ev ev-t">테스트</em> 격리 환경·날짜 명시</span><span><em class="ev ev-d">배포</em> orotmusic.com 사전 공개판 (2026.12.12 확인)</span><span><em class="ev ev-m">측정</em> 실사용 데이터 — 해당 없음</span><span><em class="ev ev-p">계획</em> 후속·미출시</span></div>
+
+  <div class="persp"><div class="devices" data-scrub="tilt">
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>orotmusic.com · 개발 중 화면</span></div><img src="img/od-home.webp" alt="개발 중인 OROT 홈: 장르 채널 다이얼과 Afro House 채널 카드" width="1400" height="861" loading="lazy"></div>
+    <div class="phone"><img src="img/od-mobile.webp" alt="개발 중인 OROT 휴대폰 홈" width="780" height="1688" loading="lazy"></div>
+  </div></div>
+  <span class="demo rv">개발 서버 캡처(2026.12)이며 곡·숫자는 테스트용 데모 데이터입니다. 왼쪽 메뉴의 Studio는 이후 범위에서 제외했습니다</span>
+
+  <!-- 시장 · 포지셔닝 -->
+  <div class="ocols">
+    <div>
+      <span class="kick rv" id="os1">01 · 시장 문제와 시장 분리 (가설)</span>
+      <h3 class="rv">AI 곡은 쏟아지는데 듣는 사람은 그대로, <em>시장을 나눠야 한다</em> <em class="ev ev-s">전략</em></h3>
+      <div class="bars grow rv">
+        <div class="bar"><span>AI 곡 업로드 비중</span><i style="width:50%"></i><em>50%+</em></div>
+        <div class="bar dim"><span>AI 곡 재생 비중</span><i style="width:3%"></i><em>1~3%</em></div>
+        <div class="bar"><span>AI 표시 찬성</span><i style="width:80%"></i><em>80%</em></div>
+        <div class="bar dim"><span>AI 곡 건너뛸 의향</span><i style="width:40%"></i><em>40%</em></div>
+      </div>
+      <p class="small rv" style="color:var(--nsub);margin-top:14px">자료: Deezer 2026년 7월 발표, Deezer·Ipsos 2025 조사(9,000명)</p>
+      <p class="rv" style="color:#d9d4ce;margin-top:18px">AI 음악이 기존 음악시장에 그대로 쏟아지면 서로 신뢰를 잃는다고 봤습니다. 그래서 무분별한 발매 대신 <b>AI 음악만의 독립된 감상·발굴 시장</b>을 먼저 만들고, 검증된 곡만 바깥으로 내보내는 구조를 출발점으로 삼았습니다. AI 사용 이력을 숨기거나 규제를 우회하는 사업이 아닙니다. <b>OROT 사용자 조사로 입증한 문제가 아니라, 외부 사례와 시장 조사에서 세운 가설</b>입니다.</p>
+    </div>
+    <div>
+      <span class="kick rv" id="os2">02 · 초기 세분화: 장르 범위</span>
+      <h3 class="rv">처음엔 <em>4장르로 좁혔다</em>, 지금은 넓힐지 다시 따진다</h3>
+      <div class="evo">
+        <div class="rv"><small>초기 결정 · MVP</small><b>전자음악 4장르만</b><p>곡이 적을 때 모든 장르를 열면 빈 검색 결과와 품질 편차, 운영 비용이 커진다고 판단</p></div>
+        <div class="rv" style="--d:.06s"><small>2026.12 재검토 · 미확정</small><b>전체 장르로 넓힐까</b><p>세 가지 안을 비용·브랜딩·검색 경험·공급·권리 심사·유료 전환으로 비교 중</p>
+          <ol class="abc"><li><i>A</i>한 사이트에서 전 장르</li><li><i>B</i>한 사이트, 장르군별 탐색 분리</li><li><i>C</i>OROT는 전자음악, R&amp;B·힙합·팝은 별도 브랜드</li></ol></div>
+      </div>
+      <p class="small rv" style="color:var(--nsub);margin-top:12px">확정 기준: 실제 곡 공급량, 장르별 첫 청취율, 검색 무결과 비율, 운영 원가가 확보된 뒤 결정. 빈 장르 페이지를 미리 대량 노출하지 않음.</p>
+    </div>
+  </div>
+
+  <div style="margin-top:clamp(48px,6vw,80px)">
+    <h3 class="cmp-h rv" style="color:#f3eee8">다른 음악 서비스와 비교: <em>솔직하게</em></h3>
+    <p class="rv" style="color:#d9d4ce;max-width:46em">경쟁 AI 음악 플랫폼(AIM Chart)에는 이미 심사, AI 크레딧, 큐레이션이 있습니다. 그래서 "심사"나 "AI 표시"를 OROT만의 무기라고 쓰지 않았습니다. 혼자 운영하는 작은 플랫폼이 현실적으로 할 수 있는 것만 차별점 후보로 남겼습니다.</p>
+<div class="cmp dk rv" style="margin-top:20px"><table><thead><tr><th>비교 항목</th><th>대형 스트리밍</th><th>AI 음악 플랫폼<br>(AIM Chart · Souna 등)</th><th>OROT · 1인 운영의 현실</th></tr></thead><tbody>
+<tr><th scope="row">곡 수 · 인지도</th><td>압도적</td><td>이미 확보</td><td class="me"><b>열세</b> — 정면 경쟁 불가. 그래서 범위를 좁혀 시작</td></tr>
+<tr><th scope="row">심사 · AI 표시</th><td>일부 표시</td><td>심사·AI 크레딧 <b style="color:#f3eee8">이미 있음</b></td><td class="me">차별점 아님. <b>자동 기술 분석이 1차</b>, 사람은 최종 확인만 해야 혼자 감당 가능</td></tr>
+<tr><th scope="row">차트</th><td>재생 수 기반</td><td>자체 차트 운영</td><td class="me"><b>실제 유효 청취만 집계</b>, 집계 전엔 순위 비노출. 가짜 재생·합성 순위는 표시 안 함</td></tr>
+<tr><th scope="row">탐색 방식</th><td>개인화 알고리즘</td><td>범용 장르·큐레이션</td><td class="me"><b>장르 단위 탐색 + 실제 청취 차트</b>. 세부 탐색 기준은 후속 후보</td></tr>
+<tr><th scope="row">창작자에게</th><td>유통사 경유</td><td>업로드·노출</td><td class="me">비공개 초안 → 분석 → 승인 흐름과 <b>품질 피드백</b> (설계 단계)</td></tr>
+<tr><th scope="row">창작자 기회</th><td>유통 수익 중심</td><td>노출·차트</td><td class="me"><b>OROT SELECT</b> — 반응 좋은 곡을 실제 음악가와 재제작 (설계·미검증)</td></tr>
+<tr><th scope="row">운영 비용</th><td>대규모 조직</td><td>팀 운영</td><td class="me"><b>작게 시작해서 가능한 것만</b> — 기능 수보다 오픈 필수 과제 우선</td></tr>
+</tbody></table></div><p class="small src rv" style="color:var(--nsub)">경쟁사 내용: 2026.12.06 AIM Chart 기능·정책 검토(OROT 전략회의 기록, 공식 원문 재확인 필요). "유일한 서비스"·"경쟁사 없음"으로 쓰지 않음. OROT 항목은 모두 차별화 "가설"이며 실사용 데이터로 아직 검증하지 않음</p>
+  </div>
+
+  <!-- 페르소나 · 니즈 -->
+  <div style="margin-top:clamp(80px,10vw,140px)">
+    <span class="kick rv" id="os3">03 · 두 고객과 여정</span>
+    <h2 class="h2 rv">듣는 사람과 만드는 사람, <em>두 개의 퍼널</em>을 따로 설계했다</h2>
+    <div class="needs dk">
+      <div class="nd rv"><small>수요자 · 무료 청취자</small><h3>"내 취향 곡을 빨리 찾고 싶다"</h3><ul><li>유입 → 장르 탐색 → 곡 상세</li><li><b>첫 정상 재생</b> → 유효 청취</li><li>저장·플레이리스트 → <b>재방문</b></li></ul><p class="leak"><i>먼저 막을 이탈</i>무결과 검색 · 첫 재생 오류</p></div>
+      <div class="meet rv" style="--d:.08s"><small>둘을 잇는 것</small><b>믿을 수 있는<br>공개 과정</b><span>권리·품질을 확인한 곡만, 실제 청취만 세는 차트</span></div>
+      <div class="nd sup rv" style="--d:.16s"><small>공급자 · AI 데모 창작자</small><h3>"올린 곡이 묻히지 않고 피드백을 받고 싶다"</h3><ul><li>가입 → 비공개 초안 → 파일·권리 입력</li><li>기술 분석 → 사람 확인 → <b>승인·공개</b></li><li>반응 데이터 확인 → <b>재제출</b></li></ul><p class="leak"><i>먼저 막을 이탈</i>필수 증빙 오류 · 심사 대기</p></div>
+    </div>
+    <p class="small rv" style="color:var(--nsub);margin-top:12px">SELECT 단계에서는 고객이 둘 더 생깁니다: 일감이 필요한 <b>가수·래퍼·프로듀서·세션·엔지니어</b>, 제작비를 부담할 <b>아티스트·레이블</b>. 모든 고객군의 니즈와 지불 의사는 조사 전 가설입니다. 지불 의사와 재방문은 출시 후 검증 대상으로 남겨 뒀습니다.</p>
+
+    <h3 class="cmp-h rv" style="color:#f3eee8">전략회의에서 내린 <em>핵심 결정</em></h3>
+    <div class="strat dk">
+      <div class="rv"><small>결정 1 · 범위</small><b>4장르로 시작</b><p>정면 경쟁 대신 장르 정체성과 콘텐츠 밀도부터 (과거 MVP 결정). 현재 확대 재검토 중</p></div>
+      <div class="rv" style="--d:.05s"><small>결정 2 · 신뢰</small><b>공급량보다 권리·품질</b><p>권리 11항목 + 사람이 듣는 품질 5축을 분리해 판단 (설계 단계, 실운영 미승인)</p></div>
+      <div class="rv" style="--d:.1s"><small>결정 3 · 차트</small><b>가짜 순위는 안 보인다</b><p>합성 카탈로그, 가짜 재생 수, 검증 안 된 TOP 순위를 운영 화면에서 제외</p></div>
+      <div class="rv" style="--d:.15s"><small>결정 4 · 수익</small><b>설계와 출시를 분리</b><p>유료 순위·심사 통과 판매·수익 보장·발매 보장은 금지. 결제·정산·환불·원가 근거 없이는 결제를 열지 않음</p></div>
+    </div>
+  </div>
+
+  <!-- 그로스 모델 -->
+  <div style="margin-top:clamp(80px,10vw,140px)">
+    <span class="kick rv" id="os4">04 · 대안 비교와 범위 축소</span>
+    <h2 class="h2 rv">기능을 늘리는 대신 <em>검증에 필요한 범위</em>를 골랐다 <em class="ev ev-s">전략</em></h2>
+    <p class="lede rv" style="color:#d9d4ce">창작자 수익화를 풀려고 AI 음악 거래, 가수·프로듀서 매칭, 제작 중개, 유통, 구독, 정산까지 검토했습니다. 한 번에 다 만들면 권리·분쟁·정산·개발 비용이 감당되지 않아, 기존 사이트로 돌아와 <b>차트 기반 선별 재제작</b>을 핵심 가설로 남겼습니다.</p>
+<div class="cmp dk rv" style="margin-top:22px"><table><thead><tr><th>대안</th><th>장점</th><th>핵심 한계</th><th>판정</th></tr></thead><tbody>
+<tr><th scope="row">기존 AI 음원사이트만</th><td>기존 자산 활용, 운영 범위 작음</td><td>청취·차트만으로는 창작자 수익화와 차별성 부족 가능</td><td class="me"><b>핵심 제품 유지</b></td></tr>
+<tr><th scope="row">종합 제작·거래·유통 플랫폼</th><td>수익원 다양, 음악가 경제활동</td><td>권리·분쟁·정산·제작 관리·개발 비용 급증</td><td class="me"><b>초기 보류</b></td></tr>
+<tr><th scope="row">기존 사이트 + SELECT</th><td>감상·차트 활용, 선별된 곡에만 사람의 재제작 기회</td><td>부정 재생, 제작비, 유통 적격성, 구매 수요 미검증</td><td class="me"><b>우선 검증 전략</b></td></tr>
+</tbody></table></div>
+    <div class="scope rv">
+      <div><small>유지</small><p>Home · Discover · Chart · 장르 · 플레이리스트 · 플레이어, 아티스트 프로필 · 비공개 초안 · 기술 분석 · 권리·품질 심사 · 관리자</p></div>
+      <div><small>보류</small><p>전면 구인구직·제작 거래 마켓, 직접 글로벌 유통·로열티 정산, 영상·게임·매장 음악 라이선스, DJ 특화 유료 기능</p></div>
+      <div><small>제외</small><p>HOOK 숏폼 탐색, 전문 웹 Studio·자체 생성기·스템 분리, 자체 지갑, 청취 구독(Fan Pass 등 과거 가격안), 무제한 등록·발매</p></div>
+      <div class="no"><small>금지</small><p>유료 순위, 심사 통과 판매, 수익·발매 보장, AI 사용 은폐</p></div>
+    </div>
+    <p class="small rv" style="color:var(--nsub);margin-top:10px">제외·보류는 포트폴리오와 로드맵 기준입니다. 코드에서 실제 삭제가 끝났다는 뜻은 아닙니다.</p>
+    <h3 class="cmp-h rv" style="color:#f3eee8">쌓인 아이디어를 <em>덜어낸 기록</em></h3>
+    <div class="dedup">
+        <div class="rv"><b>29건</b><span>중복 실행 후보를 통합</span></div>
+        <div class="rv" style="--d:.06s"><b>17건</b><span>보류·폐기·수정 검토로 분류</span></div>
+        <div class="rv" style="--d:.12s"><b>P0~P5</b><span>배포·재생·권리·가입·복구·실측 순으로 재배치</span></div>
+      </div>
+      <div class="ladder rv"><small>상태를 섞어 말하지 않는 기준</small><ol><li>코드 구현</li><li>로컬 테스트 통과</li><li>스테이징 배포</li><li>실서비스 사용</li><li>실제 매출</li></ol><p>예: 격리 환경 SQL 테스트 59/59 통과는 "운영 출시"가 아니라 2단계로 적습니다.</p></div>
+      <p class="small rv" style="color:var(--nsub);margin-top:10px">숫자는 정리 원장의 건수이며, 모두 실제 폐기·코드 제거가 끝났다는 뜻은 아닙니다.</p>
+  </div>
+
+  <!-- 화면별 그로스 장치 -->
+  <div style="margin-top:clamp(80px,10vw,140px)">
+    <span class="kick rv" id="os5">05 · 구현 화면 (Claude 에이전트 · React · Spring · Supabase)</span>
+    <h2 class="h2 rv">개발 중인 사이트의 화면마다 <em>맡은 퍼널 단계</em>가 있다 <em class="ev ev-i">구현</em></h2>
+    <p class="small rv" style="color:var(--nsub);margin:-6px 0 18px">아래는 개발 서버 캡처(2026.12)이며 곡·숫자는 테스트용 데모 데이터입니다. 실제 공개 사이트(orotmusic.com 사전 공개판)에는 홈·음악·차트·장르·플레이리스트·곡 제출이 열려 있고, 차트는 <b>실제 청취 집계 전이라 순위를 보여 주지 않습니다</b>. "가짜 순위 비노출" 결정이 실제 배포 화면에 반영된 상태입니다. <em class="ev ev-d">배포</em></p>
+    <div class="story">
+      <div id="osteps"></div>
+      <div class="stage" aria-hidden="true"><div class="frame" id="oframe"></div><p class="cap" id="ocap"></p></div>
+    </div>
+  </div>
+
+  <!-- SELECT · KPI · 단위경제 · 로드맵 -->
+  <div style="margin-top:clamp(80px,10vw,140px)">
+    <span class="kick rv" id="os6">06 · OROT SELECT (신규 전략)</span>
+    <h2 class="h2 rv">차트를 넘어 <em>실제 음악 제작 기회</em>로 <em class="ev ev-p">설계 · 미출시 · 미검증</em></h2>
+    <p class="lede rv" style="color:#d9d4ce">일정 기간 좋은 반응을 얻은 AI 데모를 유효 청취와 독립 심사로 고르고, 실제 가수·프로듀서·엔지니어와 연결해 <b>사람이 다시 만드는</b> 모델입니다. AI 창작자에게는 작품을 살릴 기회를, 일감이 필요한 음악가에게는 작업 기회를 줍니다. 권리·제작비·유통 적격성을 충족한 곡만 발매 후보가 됩니다. "SELECT"는 가칭이며 이름·선정 기준·가격·계약은 미확정입니다.</p>
+    <ol class="loop rv">
+      <li><b>무료 감상</b><span>유입 → 실제 유효 청취·저장</span></li>
+      <li><b>후보 발굴</b><span>일정 기간 상위권 유지 또는 전문가 추천</span></li>
+      <li><b>독립 심사</b><span>원곡자 동의 · 재제작 권리 확인</span></li>
+      <li><b>음악가 매칭</b><span>가수·프로듀서·세션·엔지니어 참여 신청</span></li>
+      <li><b>제작비·계약</b><span>아티스트·레이블·원곡자·스폰서의 자발적 계약</span></li>
+      <li><b>사람의 재제작</b><span>실질적인 인간 창작 기여</span></li>
+      <li><b>발매 심사</b><span>권리 · 품질 · AI 사용 이력 · 유통사별 적격성</span></li>
+      <li><b>선별 외부 발매</b><span>승인된 곡만 파트너 유통 → 계약 정산 → 재참여</span></li>
+    </ol>
+    <div class="selr">
+      <div class="rv"><small>1위 ≠ 자동 발매</small><p>순위는 심사 기회일 뿐입니다. 유지 기간·최소 고유 청취자·부정 재생 필터·선정 건수는 실측 후 확정하고, 트래픽이 적을 땐 1위를 보상 기준으로 쓰지 않습니다.</p></div>
+      <div class="rv" style="--d:.05s"><small>OROT가 제작비를 대지 않음</small><p>초기 직접 보조금·무조건 제작비 지원은 제외. 음악가가 스스로 견적을 내고 적정 보수를 보호합니다.</p></div>
+      <div class="rv" style="--d:.1s"><small>신규 기능은 최소로</small><p>후보 상태 · 참여 신청 · 제작비·권리·계약 체크 · 진행 현황·정산 관리만. 종합 스튜디오나 거래 시스템은 만들지 않습니다.</p></div>
+      <div class="rv" style="--d:.15s"><small>권리와 거래 안전</small><p>사람이 다시 불러도 비AI 인정·발매 승인이 보장되지 않습니다. AI 이력은 투명하게 관리하고, 승인된 결제·지급 대행과 작업 범위·검수·환불·분쟁 절차를 둡니다. 법률 검토 전 미확정.</p></div>
+    </div>
+  </div>
+
+  <div style="margin-top:clamp(80px,10vw,140px)">
+    <span class="kick rv" id="os7">07 · 퍼널 KPI와 가드레일</span>
+    <h2 class="h2 rv">청취에서 발매까지, <em>단계마다 잴 것</em> <em class="ev ev-s">측정 설계</em></h2>
+<div class="cmp dk rv" style="margin-top:22px"><table><thead><tr><th>단계</th><th>지표 · 정의</th><th>상태</th></tr></thead><tbody>
+<tr><th scope="row">유입 → 청취</th><td>첫 유효 청취 세션 ÷ 적격 방문 세션</td><td class="me">계측 여부 확인 필요</td></tr>
+<tr><th scope="row">탐색</th><td>검색 후 실제 재생 시작 세션 ÷ 검색 세션</td><td class="me">측정 설계</td></tr>
+<tr><th scope="row">유지</th><td>첫 유효 청취 후 7일 내 재청취 사용자 ÷ 최초 청취 코호트</td><td class="me">측정 설계</td></tr>
+<tr><th scope="row">창작자 등록</th><td>제출 완료 ÷ 비공개 초안 · 유료 등록 ÷ 적격 결제 제안</td><td class="me">설계 · 유료 미출시</td></tr>
+<tr><th scope="row">발굴 → 선정</th><td>독립 심사 통과 곡 ÷ 적격 후보곡 (차트 순위와 별도 이벤트)</td><td class="me">SELECT 설계</td></tr>
+<tr><th scope="row">매칭 → 제작</th><td>제작 계약 ÷ 매칭 후보 · 완료 작업 ÷ 계약 작업</td><td class="me">SELECT 설계</td></tr>
+<tr><th scope="row">창작자 · 음악가 성과</th><td>판매곡 비율, 비용 회수율, 실제 지급액 · 첫 수익까지 기간, 실질 시간당 보수, 재참여</td><td class="me">미측정</td></tr>
+<tr><th scope="row">사업</th><td>상품별 공헌이익, 유료 CAC, 재구매, 환불·분쟁비, 월간 세후 잔액·현금</td><td class="me">가정 · 측정 설계</td></tr>
+<tr><th scope="row">보호 (가드레일)</th><td>부정 재생, 중복·권리 위반, 발매 거절, 발매 집중도, 지급 의무, 저장·전송·심사 원가</td><td class="me">가드레일 설계</td></tr>
+</tbody></table></div>
+    <div class="ladder rv" style="margin-top:14px"><small>용어 정의</small><p style="margin-top:8px;color:#d9d1c8"><b>유효 청취</b> = 정상적으로 일정 시간 이상 재생된 청취. 같은 사용자의 반복·비정상 재생과 운영자·테스트 재생은 제외합니다. 기준 시간(초)과 반복 한도는 실측 데이터를 본 뒤 확정합니다. <b>가장 먼저 볼 숫자</b>는 "첫 유효 청취 후 7일 재청취율"입니다. 다시 듣지 않는 곳에서는 차트도, SELECT 후보도 의미가 없기 때문입니다.</p></div>
+    <p class="small rv" style="color:var(--nsub);margin-top:10px">이전 계획의 HOOK → 곡 탐색 지표는 HOOK 제외 결정에 따라 삭제했습니다. 이벤트 이름과 수집 여부는 실제 코드·Analytics 확인 전 확정하지 않습니다.</p>
+  <div style="margin-top:clamp(60px,8vw,110px)">
+    <h3 class="cmp-h rv" id="cold" style="color:#f3eee8">첫 사용자를 어떻게 모을까: <em>공급부터 채운다</em> <em class="ev ev-p">실험 계획 · 미실행</em></h3>
+    <p class="rv" style="color:#b5aca3;font-size:15.5px;max-width:52em">음악 플랫폼은 곡이 없으면 듣는 사람이 오지 않고, 듣는 사람이 없으면 창작자가 오지 않습니다. 광고비를 쓰기 전에 이 순서를 정했습니다.</p>
+    <div class="scope">
+      <div><small>1 · 공급 밀도</small><p>4장르로 좁혀 장르마다 들을 곡이 있게 함. 지금 사전 공개판은 승인 곡 5곡으로 시작</p></div>
+      <div><small>2 · 창작자 유입</small><p>무료 비공개 초안과 기술 분석 피드백, 이후 SELECT 후보가 될 수 있다는 기회가 올리는 이유</p></div>
+      <div><small>3 · 청취자 유입</small><p>곡 승인 시 n8n이 채널별 문구와 UTM 링크를 만들어, 채널별 첫 유효 청취를 비교</p></div>
+      <div><small>4 · 재방문</small><p>가입 뒤 비슷한 곡 추천, 7일 미재생 시 복귀 메일. 7일 재청취율로 판단</p></div>
+    </div>
+    <p class="small rv" style="color:var(--nsub);margin-top:10px">채널별 예산과 목표치는 1단계(초기 사용자 검증)에서 실측 전환을 본 뒤 정합니다.</p>
+  </div>
+  </div>
+
+  <div style="margin-top:clamp(80px,10vw,140px)">
+    <span class="kick rv" id="os8">08 · 수익 모델과 단위경제</span>
+    <h2 class="h2 rv">거래가 늘수록 <em>손실이 커지지 않게</em> <em class="ev ev-s">시뮬레이션 · 실적 아님</em></h2>
+    <p class="lede rv" style="color:#d9d4ce">무료로 들어오게 하고, 정식 데모 등록의 소액 유료화와 실제 제작·거래 수수료로 최소 마진을 만드는 구조를 비교했습니다. 유료 등록은 심사·카탈로그 서비스의 대가이며, 구매자가 없는 상태에서는 등록비를 늘리지 않습니다.</p>
+<div class="cmp dk rv" style="margin-top:22px"><table><thead><tr><th>항목</th><th>검증 후보 가격</th><th>1건당 공헌이익 (예시 계산)</th></tr></thead><tbody>
+<tr><th scope="row">청취 · 가입 · 음악가 기본 프로필</th><td>0원</td><td class="me">무료 이용 비용을 별도 측정</td></tr>
+<tr><th scope="row">건별 정식 등록</th><td>4,900원 vs 5,900원 (가격 실험)</td><td class="me">5,900원 기준 약 1,598원</td></tr>
+<tr><th scope="row">선택형 창작자 구독</th><td>14,900원/월, 최대 3곡 심사</td><td class="me">한도를 전부 쓴다고 보고 약 2,375원</td></tr>
+<tr><th scope="row">음악 판매 중개</th><td>수수료 10% (판매자 부담)</td><td class="me">3만 원 판매 시 약 777원</td></tr>
+<tr><th scope="row">제작 중개</th><td>수수료 10%</td><td class="me">10만 원 제작 시 약 2,091원</td></tr>
+<tr><th scope="row">외부 발매 · 정산</th><td>계약별</td><td class="me">초기 매출 0원 가정, 유통 계약 전 보류</td></tr>
+</tbody></table></div>
+    <p class="small rv" style="color:var(--nsub);margin-top:10px">가정: 일반과세 중개사업자, 가격에 VAT 포함, 결제 수수료 총액의 4.5%, 직접 처리비 등록 3,500원 · 판매 600원 · 제작 2,500원. 예) 등록 5,900 ÷ 1.1 − 5,900 × 4.5% − 3,500 ≈ 1,598원. 실제 PG·세액·인건비 견적 아님.</p>
+    <div class="stress">
+      <div class="rv"><small>스트레스 테스트 · 기준</small><b>+13.89만 원</b><p>월 등록 500곡 · 판매 600건 · 제작 120건, 고정비 100만 원, 대표자 보험료 등 30만 원, 이익의 15% 세금 충당 → 대표자 월 추정 잔액</p></div>
+      <div class="rv neg" style="--d:.06s"><small>모든 거래량 20% 감소</small><b>−11.89만 원</b><p>같은 가격·비용에서 거래만 줄어도 적자. 그래서 가격 확정과 확장을 보류했습니다.</p></div>
+    </div>
+    <p class="small rv" style="color:var(--nsub);margin-top:10px"><b>가상 시뮬레이션이며 실제 매출·세후 이익·법정 세율이 아닙니다.</b> 이전 종합 거래형 모델을 평가한 숫자라 SELECT의 예상 매출로 쓰지 않으며, SELECT 수익은 별도 수요·원가 산정 전입니다.</p>
+    <div class="ladder rv" style="margin-top:16px"><small>월간 세후 흑자 조건</small><p style="margin-top:8px;color:#d9d1c8">서버 · 저장·전송 · 심사 인력 · 고객지원 · 마케팅 · 회계·법률 · 결제·지급 · 환불·분쟁 · 세금 · 보험료를 모두 넣고도 흑자, 판매자 지급금과 가용 현금은 별도 보호. 거래 감소와 원가 상승을 동시에 시험합니다. 매출 없이 고정비가 있으면 적자이며 흑자를 보장할 수 없습니다.</p></div>
+  </div>
+
+  <div style="margin-top:clamp(80px,10vw,140px)">
+    <span class="kick rv" id="os9">09 · 차후 업데이트 로드맵</span>
+    <h2 class="h2 rv">날짜가 아니라 <em>조건을 통과해야</em> 다음 단계로 <em class="ev ev-p">계획</em></h2>
+    <ol class="road">
+      <li class="rv"><i>0</i><b>출시 기반 점검</b><p>실제 배포 · 재생 · 등록 · 심사 · 권리 철회 · 모바일 · 운영비 확인</p><span>통과: 실환경 증거, 합성 데이터 제거</span></li>
+      <li class="rv"><i>1</i><b>초기 사용자 검증</b><p>첫 유효 청취 · 검색 · 저장 · 재방문 계측</p><span>통과: 실사용 로그, 유효 재생 정의</span></li>
+      <li class="rv"><i>2</i><b>수요 확인</b><p>음악가 참여 의사, 실제 구매·제작 예산, 장르별 공급·수요</p><span>통과: 실제 응답·견적·원가</span></li>
+      <li class="rv"><i>3</i><b>SELECT 제한 파일럿</b><p>상위권·추천 후보 → 심사 → 최소 제작 계약</p><span>통과: 부정 재생 통제, 제작비, 동의, 법률 검토</span></li>
+      <li class="rv"><i>4</i><b>유료화 실험</b><p>건별 4,900/5,900원 · 월 14,900원 · 수수료 비교</p><span>통과: 결제·환불·지급 승인, 지불 의사, 세후 손익</span></li>
+      <li class="rv"><i>5</i><b>선별 외부 발매</b><p>파트너 유통과 계약 정산, 결과·재참여 측정</p><span>통과: 권리, AI 고지, 유통사 승인</span></li>
+      <li class="rv"><i>6</i><b>확장 재평가</b><p>장르 확대, 추가 제작 서비스, 별도 브랜드</p><span>통과: 실측 전환·원가, 지속 흑자</span></li>
+    </ol>
+    <p class="small rv" style="color:var(--nsub);margin-top:10px">하지 않을 것: 가짜 차트·재생, 1위 자동 발매, OROT 무조건 제작비 지원, 무제한 장르·등록·발매, 직접 유통망, AI 태그 회피. 출시일·계약·발매 수량·목표 수익은 미확정입니다.</p>
+  </div>
+
+  <!-- n8n -->
+  <div style="margin-top:clamp(80px,10vw,140px)">
+    <span class="kick rv" id="os10">10 · 운영 자동화 (n8n)</span>
+    <h2 class="h2 rv">1인 운영의 병목을 <em>n8n</em>으로 푼다</h2>
+    <p class="lede rv">실측 데이터가 쌓이기 전, 지표와 측정 계획에 맞춰 자동화를 먼저 설계했습니다.</p>
+    <div class="wf">
+      <div class="rv"><span class="tag">설계</span><h4>신규 청취자 재방문</h4><ol class="flow"><li>가입 웹훅</li><li>당일 환영 메일</li><li>3일차 비슷한 곡 추천</li><li>7일 미재생 시 복귀 메일</li></ol><p>지표: 7일 재방문 청취율</p></div>
+      <div class="rv" style="--d:.08s"><span class="tag">설계</span><h4>주간 퍼널 리포트</h4><ol class="flow"><li>매주 월요일 실행</li><li>GA4·Amplitude API 조회</li><li>시트 누적, Claude 요약</li><li>메일·디스코드 발송</li></ol><p>지표: 첫 유효 청취 · 7일 재방문 · 가드레일</p></div>
+      <div class="rv" style="--d:.16s"><span class="tag">설계</span><h4>신곡 출시 배포</h4><ol class="flow"><li>운영자 곡 승인</li><li>채널별 문구 초안</li><li>UTM 링크 생성</li><li>SNS 예약 게시</li></ol><p>지표: 채널별 첫 유효 청취</p></div>
+    </div>
+  </div>
+
+  <div class="limits">
+    <div class="rv"><small>현재까지 한 것</small><b>지금 말할 수 있는 것</b><ul><li>orotmusic.com 사전 공개판: 승인 곡 5곡, 집계 전 차트 순위 미표시 <em class="ev ev-d">배포</em></li><li>시장 분리 문제의식과 초기 4장르 포지셔닝 결정 <em class="ev ev-s">전략</em></li><li>대안 3개 비교 후 범위 축소, SELECT 설계 <em class="ev ev-s">전략</em></li><li>탐색·재생·초안·분석·심사·관리자 화면 <em class="ev ev-i">구현</em></li><li>격리 환경 SQL 59/59 등 기술 실험 <em class="ev ev-t">테스트</em></li><li>KPI 정의, 단위경제 시뮬레이션, 조건형 로드맵 <em class="ev ev-p">계획</em></li></ul></div>
+    <div class="rv" style="--d:.08s"><small>아직 아닌 것</small><b>성과로 쓰지 않은 것</b><ul><li>정식 오픈, 신규 이용자·재방문·매출 (사전 공개판은 계측 전)</li><li>SELECT 선정·매칭·제작·발매 실적</li><li>결제·정산 출시, 유료 전환율</li></ul><p>다음: 출시 기반 점검 → 실사용 계측으로 수요와 비용을 확인한 뒤 단계적으로 업데이트</p></div>
+  </div>
+  <div class="tunnel" aria-label="공개된 곡 커버"><div class="plane"><div class="tr"><figure><img src="img/cover1.webp" alt="Stay Beside Me 커버" width="214" height="214" loading="lazy"><figcaption>Stay Beside Me<span>UK Garage</span></figcaption></figure><figure><img src="img/cover2.webp" alt="Who's in the Room 커버" width="214" height="214" loading="lazy"><figcaption>Who's in the Room<span>Drum &amp; Bass</span></figcaption></figure><figure><img src="img/cover3.webp" alt="Astronaut 커버" width="214" height="214" loading="lazy"><figcaption>Astronaut<span>Techno</span></figcaption></figure><figure><img src="img/cover4.webp" alt="Electric Color 커버" width="214" height="214" loading="lazy"><figcaption>Electric Color<span>UK Garage</span></figcaption></figure><figure><img src="img/cover5.webp" alt="OH! 커버" width="214" height="214" loading="lazy"><figcaption>OH!<span>House</span></figcaption></figure><figure><img src="img/cover1.webp" aria-hidden="true" alt="Stay Beside Me 커버" width="214" height="214" loading="lazy"><figcaption>Stay Beside Me<span>UK Garage</span></figcaption></figure><figure><img src="img/cover2.webp" aria-hidden="true" alt="Who's in the Room 커버" width="214" height="214" loading="lazy"><figcaption>Who's in the Room<span>Drum &amp; Bass</span></figcaption></figure><figure><img src="img/cover3.webp" aria-hidden="true" alt="Astronaut 커버" width="214" height="214" loading="lazy"><figcaption>Astronaut<span>Techno</span></figcaption></figure><figure><img src="img/cover4.webp" aria-hidden="true" alt="Electric Color 커버" width="214" height="214" loading="lazy"><figcaption>Electric Color<span>UK Garage</span></figcaption></figure><figure><img src="img/cover5.webp" aria-hidden="true" alt="OH! 커버" width="214" height="214" loading="lazy"><figcaption>OH!<span>House</span></figcaption></figure><figure><img src="img/cover1.webp" aria-hidden="true" alt="Stay Beside Me 커버" width="214" height="214" loading="lazy"><figcaption>Stay Beside Me<span>UK Garage</span></figcaption></figure><figure><img src="img/cover2.webp" aria-hidden="true" alt="Who's in the Room 커버" width="214" height="214" loading="lazy"><figcaption>Who's in the Room<span>Drum &amp; Bass</span></figcaption></figure><figure><img src="img/cover3.webp" aria-hidden="true" alt="Astronaut 커버" width="214" height="214" loading="lazy"><figcaption>Astronaut<span>Techno</span></figcaption></figure><figure><img src="img/cover4.webp" aria-hidden="true" alt="Electric Color 커버" width="214" height="214" loading="lazy"><figcaption>Electric Color<span>UK Garage</span></figcaption></figure><figure><img src="img/cover5.webp" aria-hidden="true" alt="OH! 커버" width="214" height="214" loading="lazy"><figcaption>OH!<span>House</span></figcaption></figure></div></div></div>
+  <p class="small rv" style="color:var(--nsub);margin-top:10px">현재 orotmusic.com에 공개된 직접 제작 곡 5곡</p>
+  <a class="olink rv" href="https://orotmusic.com/">orotmusic.com 열기 ↗</a>
+  <div style="height:clamp(72px,10vw,140px)"></div>
+</div></section>
+
+<!-- 역량 -->
+<section class="band" id="skills" data-nav="lt"><div class="w">
+  <h2 class="h2 rv">AI 그로스 마케팅 과정에서 익히고 실제로 쓴 것</h2>
+  <div class="sk">
+    <div class="rv"><h3>전략</h3><ul><li><b>3C · STP</b> · 포지셔닝 재정의</li><li><b>고객 여정 지도</b> · 6단계 설계</li><li><b>AARRR</b> · 단계별 캠페인</li><li><b>가치사다리</b> · 무료 교육 리드</li></ul></div>
+    <div class="rv" style="--d:.06s"><h3>측정 · 분석</h3><ul><li><b>GA4 · GTM</b> · 이벤트 택소노미</li><li><b>Amplitude</b> · 퍼널 · 리텐션</li><li><b>코호트 · LTV</b> · 단위경제</li><li><b>대시보드</b> · 북극성 지표</li></ul></div>
+    <div class="rv" style="--d:.12s"><h3>데이터 수집</h3><ul><li><b>공정위 · 행안부</b> 공공 API</li><li><b>네이버 검색광고</b> 키워드량</li><li><b>유튜브 댓글</b> 분류</li><li><b>설문</b> 설계 · 분석</li></ul></div>
+    <div class="rv" style="--d:.18s"><h3>만들기 · 자동화</h3><ul><li><b>랜딩페이지</b> 기획 · 개편</li><li><b>Claude 에이전트</b> 개발 운영</li><li><b>n8n</b> 워크플로 설계</li><li><b>AEO</b> · 구조화 데이터</li></ul></div>
+  </div>
+  <div class="how">
+    <div class="rv"><b>평균은 보장이 아니다</b><p>최고 기록 대신 공시 평균을 쓰고, 숫자 옆에 출처와 기준 시점을 적습니다.</p></div>
+    <div class="rv" style="--d:.06s"><b>가정은 가정이라고 쓴다</b><p>가정 데이터, 목표값, 설계 단계를 숫자 바로 옆에 표시합니다.</p></div>
+    <div class="rv" style="--d:.12s"><b>한 번에 하나만 바꾼다</b><p>새는 단계마다 가설 하나를 세우고 2주 단위로 효과를 확인합니다.</p></div>
+  </div>
+</div></section>
+
+<footer class="band" id="contact" data-nav="dk"><div class="w">
+  <p class="big rv">함께 일할<br>이야기를 기다립니다.</p>
+  <div class="contact">
+    <div class="rv"><span>이름</span><span>전호윤</span></div>
+    <div class="rv" style="--d:.05s"><span>이메일</span><a href="mailto:orotcoffee@gmail.com">orotcoffee@gmail.com</a></div>
+    <div class="rv" style="--d:.1s"><span>전화</span><a href="tel:01044549964">010-4454-9964</a></div>
+  </div>
+  <p class="small" style="margin-top:32px;color:#8a8079">하나돈까스 브랜드명과 자료는 교육과정 프로젝트 결과물을 소개하기 위해 사용했습니다.</p>
+</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+
+const loop=(id,items)=>{const el=$(id);if(!el)return;const r=items.map(x=>`<span>${x}</span><span>·</span>`).join('');el.innerHTML=r+r};
+loop('#mq',["<b>하나돈까스</b> 교육과정 1위","상담 <i>26 → 1</i> 화면","북극성 · 5단계 퍼널","가설 <i>2주</i> 단위","<b>OROT MUSIC</b> 사전 공개","포지셔닝 · 단위경제","n8n 자동화 설계","GA4 · GTM · Amplitude"]);
+loop('#tk',["상담까지 <em>26 → 1</em> 화면","연락 방법 <em>1 → 5</em> 가지","폐점률 <em>6.1%</em> vs 업계 15.2%","신청서 <em>5 → 3</em> 칸","측정 이벤트 <em>0 → 16</em> 개"]);
+
+/* OROT 화면별 단계 */
+const os=[
+ {k:"첫 재생 만들기",t:"장르 채널 홈: 들어오자마자 <em>한 번에 재생</em>",p:"검색이나 가입 없이 장르 다이얼을 돌리고 'Play this channel'을 누르면 바로 들립니다. 첫 방문에서 첫 재생까지 걸리는 단계를 최소로 줄였습니다.",m:"잴 지표 <b>첫 유효 청취 전환율</b>",img:"od-home",mi:"od-mobile",cap:"홈 · 장르 채널 다이얼"},
+ {k:"다시 오게 하기",t:"주간 장르 차트: <em>다시 올 이유</em>",p:"장르별 주간·월간 차트와 순위 변동을 보여 줍니다. 실제 청취 집계 전에는 순위를 만들어 보여 주지 않도록 해, 신뢰를 지표보다 먼저 지켰습니다.",m:"잴 지표 <b>7일 재방문 청취율</b>",img:"od-chart",mi:"od-mobile2",cap:"장르 차트 · 주간 순위"},
+ {k:"새 곡 찾게 하기",t:"Discover: 검색과 <em>추천 묶음</em>",p:"최근 검색, 신곡, 추천, 플레이리스트, 아티스트로 발견 경로를 나눴습니다. 유입 채널별로 어떤 경로에서 첫 재생이 나는지 비교하려는 설계입니다.",m:"잴 지표 <b>검색 성공률(검색 후 실제 재생)</b>",img:"od-discover",cap:"Discover · 발견 경로"},
+ {k:"아티스트가 다시 올리게",t:"아티스트 대시보드: <em>반응이 보여야</em> 다시 낸다",p:"재생, 청취자, 좋아요, 플레이리스트 추가, 팔로워와 유입 경로·국가를 보여 줍니다. 반응을 보고 다시 제출하는지, 나중에 SELECT 후보를 고르는 근거가 되는 화면입니다.",m:"잴 지표 <b>아티스트 재제출률</b>",img:"od-stats",cap:"아티스트 대시보드 · 데모 데이터"},
+ {k:"곡 품질 지키기",t:"곡 제출: <em>권리부터 확인</em>하는 입구",p:"원본 음원·커버 규격, 권리 확인, 공개 전 비공개 테스트를 안내합니다. 비공개 초안 → 기술 분석 → 권리·품질 심사 순서로 두어 카탈로그 품질을 지킵니다.",m:"잴 지표 <b>업로드 완료율, 심사 소요 시간</b>",img:"od-apply",cap:"곡 제출 · 시작 전 안내"},
+ {k:"혼자서도 운영되게",t:"관리자 품질 화면: <em>문제를 숫자로</em> 먼저 본다",p:"분석 실패, 공개 실패, 커버 누락, 대기 작업을 한 화면에 모았습니다. 혼자 운영해도 카탈로그가 멈추지 않게 하는 것이 그로스의 전제라고 봤습니다.",m:"잴 지표 <b>미해결 문제 수, 처리 시간</b>",img:"od-quality",cap:"관리자 · 품질과 장애"}
+];
+const OS=$('#osteps'),OF=$('#oframe'),OC=$('#ocap');
+OS.innerHTML=os.map((s,i)=>`<article class="step${i?'':' on'}" data-i="${i}"><span class="no">${String(i+1).padStart(2,'0')} · ${s.k}</span><h4>${s.t}</h4><p>${s.p}</p><p class="m">${s.m}</p><figure${s.mi?' class="ph"':''}><img src="img/${s.mi||s.img}.webp" alt="" loading="lazy"><figcaption>${s.cap}${s.img==='od-stats'||s.img==='od-promote'?'':' · 개발 중 화면'}</figcaption></figure></article>`).join('');
+OF.innerHTML=os.map((s,i)=>`<img src="img/${s.img}.webp" alt="" width="1400" height="861"${i?'':' class="on"'}>`).join('');
+OC.textContent=os[0].cap+' · 개발 중 화면, 데모 데이터';
+const fi=[...OF.children],st=[...OS.children];let cur=0;
+const setStep=i=>{if(i===cur)return;fi.forEach(x=>x.classList.remove('was'));fi[cur].classList.replace('on','was');st[cur].classList.remove('on');cur=i;fi[i].classList.add('on');st[i].classList.add('on');OC.textContent=os[i].cap+' · 개발 중 화면, 데모 데이터'};
+const so=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting)setStep(+e.target.dataset.i)},{rootMargin:'-45% 0px -45% 0px'});
+st.forEach(x=>so.observe(x));
+
+/* 등장 · 숫자 */
+const count=el=>{if(reduce)return;const n=+el.dataset.n,f=+(el.dataset.f||0),t0=performance.now(),d=1200;const tick=t=>{const p=Math.min((t-t0)/d,1);el.textContent=(n*(1-(1-p)**3)).toFixed(f);if(p<1)requestAnimationFrame(tick);else el.textContent=n.toFixed(f)};requestAnimationFrame(tick)};
+const ro=new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting)continue;const t=e.target;t.classList.add(t.id==='disp'?'ld':'in');t.querySelectorAll('[data-n]').forEach(count);ro.unobserve(t)}},{rootMargin:'0px 0px -8% 0px'});
+$$('.rv,.grow,.ba,#disp').forEach(el=>ro.observe(el));
+/* 글자 쪼개기 */
+$$('.sp').forEach(el=>{let i=0;el.innerHTML=el.textContent.split(' ').map(w=>`<span class="w2">${[...w].map(c=>`<span class="c" style="--i:${i++}">${c}</span>`).join('')}</span>`).join(' ')});
+/* 스크롤로 채워지는 문장 */
+const fp=$('#fill');let fc=[];
+{const walk=(node,acc)=>{let h='';node.childNodes.forEach(n=>{if(n.nodeType===3){h+=n.textContent.split(/(\s+)/).map(w=>/^\s+$/.test(w)?w:`<span class="wd">${[...w].map(c=>`<span class="ch${acc?' acc':''}">${c}</span>`).join('')}</span>`).join('')}else h+=walk(n,true)});return h};
+ const html=walk(fp,false);fp.innerHTML=`<span aria-hidden="true">${html}</span>`;fc=[...fp.querySelectorAll('.ch')]}
+/* 도구 띠 */
+const tl=['GA4','Google Tag Manager','Amplitude','네이버 검색광고 API','공정위 가맹사업 API','행안부 인허가 데이터','설문 534명','유튜브 댓글 분석','n8n','Claude 에이전트','Supabase'];
+{const r=tl.map(x=>`<span><i></i>${x}</span>`).join('');const te=$('#tools');if(te)te.innerHTML=r+r}
+/* 아치 사진 순환 */
+{const im=$$('.arch .shape img'),lb=['하나돈까스 매장','OROT MUSIC 사전 공개','하나돈까스 개편 랜딩'];let k=0;if(!reduce)setInterval(()=>{im[k].classList.remove('on');k=(k+1)%im.length;im[k].classList.add('on');$('#archlab').textContent=lb[k]},3200)}
+/* 인트로 로더 */
+const start=()=>{$('#h1').classList.add('ld');$('#collage').classList.add('ld')};
+const seen=(()=>{try{const v=sessionStorage.getItem('pf-intro');sessionStorage.setItem('pf-intro','1');return v}catch(e){return null}})();
+if(!reduce&&!seen){
+ const d=document.createElement('div');d.id='intro';d.setAttribute('aria-hidden','true');d.innerHTML='<div class="cnt">0</div><div class="row"><span class="serif">Growth Marketer Portfolio</span><span>하나돈까스 · OROT MUSIC</span></div>';document.body.appendChild(d);
+ const c=d.querySelector('.cnt'),t0=performance.now();const tk=t=>{const p=Math.min((t-t0)/1100,1);c.textContent=Math.round(100*(1-(1-p)**2));if(p<1)requestAnimationFrame(tk);else{d.classList.add('out');setTimeout(start,250);setTimeout(()=>d.remove(),1100)}};requestAnimationFrame(tk);
+}else requestAnimationFrame(start);
+/* 커서 · 자석 버튼 (마우스 기기만) */
+if(fine&&!reduce){const cu=document.createElement('div');cu.className='cur';cu.setAttribute('aria-hidden','true');document.body.appendChild(cu);
+ let x=innerWidth/2,y=innerHeight/2,cx=x,cy=y;addEventListener('pointermove',e=>{x=e.clientX;y=e.clientY;cu.style.opacity=1});
+ const lp=()=>{cx+=(x-cx)*.2;cy+=(y-cy)*.2;cu.style.transform=`translate3d(${cx}px,${cy}px,0)`;requestAnimationFrame(lp)};lp();
+ document.addEventListener('pointerover',e=>cu.classList.toggle('big',!!e.target.closest('a,button,.tile')));
+ $$('.btn,.olink').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`});b.addEventListener('pointerleave',()=>b.style.transform='')})}
+
+/* 마우스 따라 움직이는 첫 화면 카드 */
+const cards=$$('#collage .card');
+if(fine&&!reduce){$('.hero').addEventListener('pointermove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;cards.forEach(c=>{const d=+c.dataset.depth;c.classList.add('moving');c.style.setProperty('--mx',(x*d).toFixed(1)+'px');c.style.setProperty('--my',(y*d).toFixed(1)+'px')})})}
+
+/* 스크롤 연동 */
+const P=$('#prog'),nav=$('#nav'),links=$$('nav a'),secs=links.map(a=>$(a.getAttribute('href')));
+const zones=$$('[data-nav]'),scr=$$('[data-scrub]');
+const upd=()=>{const h=document.documentElement,vh=innerHeight;
+ P.style.transform=`scaleX(${h.scrollTop/Math.max(1,h.scrollHeight-vh)})`;
+ let z=null;for(const el of zones){const r=el.getBoundingClientRect();if(r.top<=30&&r.bottom>30)z=el.dataset.nav}
+ nav.classList.toggle('lt',z==='lt');
+ const y=scrollY+vh*.35;links.forEach((a,i)=>{const s=secs[i];a.classList.toggle('on',!!s&&s.offsetTop<=y&&s.offsetTop+s.offsetHeight>y)});
+ if(fc.length&&!reduce){const r=fp.getBoundingClientRect(),q=Math.min(Math.max((vh*.85-r.top)/(r.height+vh*.35),0),1),n=Math.round(q*fc.length);fc.forEach((c,i)=>c.classList.toggle('lit',i<n))}
+ if(reduce)return;
+ for(const el of scr){const r=el.getBoundingClientRect();if(r.bottom<-50||r.top>vh+50)continue;const p=Math.min(Math.max((vh-r.top)/(vh+r.height),0),1),t=el.dataset.scrub;
+  if(t==='expand'){const q=Math.min(Math.max((vh-r.top)/(vh*.85),0),1),e=1-q;el.style.setProperty('--ci',(e*Math.min(60,vh*.08)).toFixed(1)+'px');el.style.setProperty('--cx',(e*Math.min(80,innerWidth*.06)).toFixed(1)+'px');el.style.setProperty('--cr',(e*32).toFixed(1)+'px');const im=el.querySelector('img');im.style.transform=`scale(${(1.2-.2*p).toFixed(4)})`}
+  else if(t==='beam')el.style.transform=`translateX(-50%) scaleX(${(.04+.96*Math.min(p/.5,1)).toFixed(3)})`;
+  else if(t==='zoom')el.style.transform=`scale(${(1.2-.2*p).toFixed(4)})`;
+  else if(t==='spin')el.style.transform=`translateY(-50%) rotate(${(p*40-20).toFixed(2)}deg)`;
+  else if(t==='tilt'){const q=Math.min(p/.55,1),a=(innerWidth<600?10:18)*(1-q);el.style.transform=`rotateX(${a.toFixed(2)}deg) scale(${(.9+.1*q).toFixed(4)})`}}};
+let busy=false;const on=()=>{if(busy)return;busy=true;requestAnimationFrame(()=>{upd();busy=false})};
+addEventListener('scroll',on,{passive:true});addEventListener('resize',on);upd();
+}
+</script>
+</body>
+</html>
