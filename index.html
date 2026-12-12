@@ -994,7 +994,7 @@ p,li,dd{word-break:keep-all}
  .ptoc div{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:0 18px 2px;scroll-snap-type:x proximity}
  .ptoc div::-webkit-scrollbar{display:none}
  .ptoc a{flex:0 0 auto;scroll-snap-align:start}
- .ptoc>b::after{content:"  ← 옆으로 넘기기";font-weight:600;opacity:.6}
+ .ptoc>b::after{content:"  · 끌거나 ›로 넘기기";font-weight:600;opacity:.6}
 }
 .evd{margin-top:10px}.evd .evleg{margin-top:0}
 #where{font-size:12.5px;padding:7px 14px;bottom:12px}
@@ -1034,6 +1034,18 @@ p,li,dd{word-break:keep-all}
 /* v17e hero: no overlapping crossfade */
 .arch .shape img{transition:opacity .45s ease,transform 6s linear}
 .arch .shape img.on{transition:opacity .45s ease .45s,transform 6s linear}
+
+/* v17f toc swipe */
+@media(max-width:760px){.ptoc div{scroll-padding-inline:18px}}
+@media(max-width:760px){
+ .ptoc{position:relative;overflow:hidden}
+ .ptoc .tocnav{position:absolute;top:10px;right:12px;display:flex;gap:6px}
+ .ptoc .tocnav button{width:32px;height:32px;border-radius:50%;border:1px solid currentColor;background:transparent;color:inherit;font-size:16px;line-height:1;cursor:pointer;opacity:.8}
+ .ptoc .tocnav button:disabled{opacity:.2;cursor:default}
+ .ptoc.lt .tocnav{color:var(--hink)}.ptoc.dk .tocnav{color:#f3eee8}
+ .ptoc>b{padding-right:80px}
+}
+@media(min-width:761px){.ptoc .tocnav{display:none}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -1796,6 +1808,17 @@ addEventListener('scroll',on,{passive:true});addEventListener('resize',on);upd()
    const stop=ev=>{ev.preventDefault();ev.stopPropagation()};sc.addEventListener('click',stop,{capture:true,once:true});setTimeout(()=>sc.removeEventListener('click',stop,{capture:true}),50)}});}
  };
  mk(document.getElementById('osteps'),'dk osw');document.querySelectorAll('.pairs.car').forEach(p=>mk(p,'lt psw'));})();
+
+(()=>{document.querySelectorAll('.ptoc').forEach(pt=>{const sc=pt.querySelector('div');if(!sc)return;
+ const nav=document.createElement('span');nav.className='tocnav';nav.innerHTML='<button type="button" aria-label="목차 이전">‹</button><button type="button" aria-label="목차 다음">›</button>';pt.appendChild(nav);
+ const [pb,nb]=nav.querySelectorAll('button');const upd=()=>{pb.disabled=sc.scrollLeft<4;nb.disabled=sc.scrollLeft+sc.clientWidth>=sc.scrollWidth-4};
+ pb.onclick=()=>sc.scrollBy({left:-sc.clientWidth*.7,behavior:'smooth'});nb.onclick=()=>sc.scrollBy({left:sc.clientWidth*.7,behavior:'smooth'});
+ sc.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+ if(matchMedia('(pointer:fine)').matches){sc.classList.add('drag');sc.addEventListener('dragstart',e=>e.preventDefault());let down=0,sx=0,sl=0,mv=0;
+  sc.addEventListener('pointerdown',e=>{if(e.button!==0||sc.scrollWidth<=sc.clientWidth+2)return;down=1;mv=0;sx=e.clientX;sl=sc.scrollLeft});
+  addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-sx;if(Math.abs(dx)>4&&!mv){mv=1;sc.classList.add('dragging')}if(mv)sc.scrollLeft=sl-dx});
+  addEventListener('pointerup',()=>{if(!down)return;down=0;if(mv){sc.classList.remove('dragging');const stop=ev=>{ev.preventDefault();ev.stopPropagation()};sc.addEventListener('click',stop,{capture:true,once:true});setTimeout(()=>sc.removeEventListener('click',stop,{capture:true}),50)}});}
+});})();
 </script>
 </body>
 </html>
