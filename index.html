@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>전호윤 · 마케팅 포트폴리오</title>
 <meta name="claude:search" content="마케팅 신입 지원 포트폴리오. 프랜차이즈 가맹 모집 사이트를 진단하고 개편한 전후 비교, 차별점, 퍼널 측정과 가설 실험, 그리고 개발 중인 AI 전자음악 플랫폼 OROT MUSIC의 시장 분리 전략, 범위 축소, OROT SELECT 설계, 단위경제, n8n 자동화를 담은 원페이지 케이스 스터디입니다.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Instrument+Serif:ital@0;1&display=swap">
@@ -1067,7 +1068,12 @@ p,li,dd{word-break:keep-all}
  details.more{margin-top:18px}
 }
 </style>
-<script>document.documentElement.classList.add('js')</script>
+<style>/* v18 no-shift hero: lines never re-wrap when the web font arrives */
+#h1 .sp{white-space:nowrap}
+</style>
+<style>html.fw .hgrid{visibility:hidden}</style>
+<script>(()=>{const h=document.documentElement;h.classList.add('js','fw');const done=()=>h.classList.remove('fw');let fr=Promise.resolve();try{if(document.fonts&&document.fonts.load)fr=Promise.all([document.fonts.load('800 40px Pretendard','데이터로 새는 곳을 찾고 사이트를 고쳐 숫자로 확인합니다'),document.fonts.load('400 16px Pretendard','공개된 데이터로 진짜 문제를 찾습니다 고객이 궁금한 순서로'),document.fonts.load('600 16px Pretendard','케이스 보기 연락처')])}catch(e){}
+window.__fr=Promise.race([fr.catch(()=>{}),new Promise(r=>setTimeout(r,3000))]).then(done)})()</script>
 </head>
 <body>
 <div id="prog" aria-hidden="true"></div>
@@ -1731,8 +1737,8 @@ const start=()=>{$('#h1').classList.add('ld');$('#collage').classList.add('ld')}
 const seen=(()=>{try{const v=sessionStorage.getItem('pf-intro');sessionStorage.setItem('pf-intro','1');return v}catch(e){return null}})();
 if(!reduce&&!seen){
  const d=document.createElement('div');d.id='intro';d.setAttribute('aria-hidden','true');d.innerHTML='<div class="cnt">0</div><div class="row"><span class="serif">Marketing Portfolio</span><span>하나돈까스 · OROT MUSIC</span></div>';document.body.appendChild(d);
- const c=d.querySelector('.cnt'),t0=performance.now();const tk=t=>{const p=Math.min((t-t0)/1100,1);c.textContent=Math.round(100*(1-(1-p)**2));if(p<1)requestAnimationFrame(tk);else{d.classList.add('out');setTimeout(start,250);setTimeout(()=>d.remove(),1100)}};requestAnimationFrame(tk);
-}else requestAnimationFrame(start);
+ const c=d.querySelector('.cnt'),t0=performance.now();const tk=t=>{const p=Math.min((t-t0)/1100,1);c.textContent=Math.round(100*(1-(1-p)**2));if(p<1)requestAnimationFrame(tk);else(window.__fr||Promise.resolve()).then(()=>{d.classList.add('out');setTimeout(start,250);setTimeout(()=>d.remove(),1100)})};requestAnimationFrame(tk);
+}else (window.__fr||Promise.resolve()).then(()=>requestAnimationFrame(start));
 /* 커서 · 자석 버튼 (마우스 기기만) */
 if(fine&&!reduce){const cu=document.createElement('div');cu.className='cur';cu.setAttribute('aria-hidden','true');document.body.appendChild(cu);
  let x=innerWidth/2,y=innerHeight/2,cx=x,cy=y;addEventListener('pointermove',e=>{x=e.clientX;y=e.clientY;cu.style.opacity=1});
