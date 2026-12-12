@@ -222,3 +222,21 @@ body.hana{--cr:#f7efe2;--cr2:#efe2cd;--rd:#b8241c;--rd2:#8f1a14;--gd:#e2a447;--b
 @media (min-width:900px){.mk{grid-template-columns:repeat(3,1fr)}.pb{grid-template-columns:repeat(3,1fr)}.nd{grid-template-columns:1fr .8fr 1fr}.jr{grid-template-columns:repeat(6,1fr)}.msg{grid-template-columns:1fr auto 1fr}.msg .arr{transform:none}.goal{grid-template-columns:1fr auto 1.3fr auto 1.3fr}.goal i{transform:none}.aarrr{grid-template-columns:repeat(2,1fr)}.aarrr .lab{grid-column:1/-1}.ins{grid-template-columns:repeat(3,1fr)}.hy{display:grid;grid-template-columns:1fr 1fr;column-gap:30px}}
 .proof b,.mk b{white-space:nowrap}@media (max-width:599px){.proof div{grid-template-columns:7.2em 1fr}.proof b{font-size:34px}}
 .proof b span{display:inline;margin:0;font-size:inherit;color:inherit}
+
+/* fold */
+details.more{margin-top:24px;border-radius:16px}
+details.more>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-radius:14px;font-size:15px;font-weight:800;letter-spacing:-.02em;-webkit-tap-highlight-color:transparent;transition:background .2s}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary i{position:relative;width:14px;height:14px;flex:none}
+details.more>summary i::before,details.more>summary i::after{content:"";position:absolute;left:0;top:6px;width:14px;height:2px;border-radius:2px;background:currentColor;transition:transform .3s}
+details.more>summary i::after{transform:rotate(90deg)}
+details.more[open]>summary i::after{transform:rotate(0)}
+details.more[open]>.more-b{animation:moreIn .45s cubic-bezier(.19,1,.22,1)}
+@keyframes moreIn{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.more-b>h3:first-child{margin-top:22px!important}
+.more-b>.pb:first-child,.more-b>.cmpt:first-child,.more-b>.ins:first-child{margin-top:14px}
+@media (prefers-reduced-motion:reduce){details.more[open]>.more-b{animation:none}}
+details.more>summary{background:#fffaf2;color:var(--rd);border:1.5px solid rgba(184,36,28,.35)}
+details.more>summary:hover{background:#fff3e2}
+section[style*="var(--br)"] details.more>summary{background:rgba(255,247,236,.06);color:var(--gd);border-color:#5a3f30}
+html,body{overflow-x:clip}

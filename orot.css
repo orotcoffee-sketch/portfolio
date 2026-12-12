@@ -205,3 +205,22 @@ body.orot{--bk:#070707;--bk2:#121212;--ln:#262626;--tx:#f2eee9;--mu:#9b948d;--or
 .road .now b::after{content:"지금 여기";margin-left:8px;font-size:11px;font-weight:900;color:#000;background:var(--or);border-radius:999px;padding:2px 8px;vertical-align:2px}
 @media (max-width:599px){.price{font-size:13px}.price span{padding:10px 7px}.stress{grid-template-columns:1fr}}
 @media (min-width:900px){.loop{grid-template-columns:repeat(6,1fr)}.rules{grid-template-columns:1fr 1fr}.road{display:grid;grid-template-columns:repeat(3,1fr);gap:0 24px}}
+
+/* fold */
+details.more{margin-top:24px;border-radius:16px}
+details.more>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-radius:14px;font-size:15px;font-weight:800;letter-spacing:-.02em;-webkit-tap-highlight-color:transparent;transition:background .2s}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary i{position:relative;width:14px;height:14px;flex:none}
+details.more>summary i::before,details.more>summary i::after{content:"";position:absolute;left:0;top:6px;width:14px;height:2px;border-radius:2px;background:currentColor;transition:transform .3s}
+details.more>summary i::after{transform:rotate(90deg)}
+details.more[open]>summary i::after{transform:rotate(0)}
+details.more[open]>.more-b{animation:moreIn .45s cubic-bezier(.19,1,.22,1)}
+@keyframes moreIn{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.more-b>h3:first-child{margin-top:22px!important}
+.more-b>.pb:first-child,.more-b>.cmpt:first-child,.more-b>.ins:first-child{margin-top:14px}
+@media (prefers-reduced-motion:reduce){details.more[open]>.more-b{animation:none}}
+details.more>summary{background:var(--bk2);color:var(--tx);border:1px solid var(--ln)}
+details.more>summary span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--or);margin-right:10px;vertical-align:1px}
+details.more>summary:hover{border-color:var(--or)}
+details.more>summary i{color:var(--or)}
+html,body{overflow-x:clip}
