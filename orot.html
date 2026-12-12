@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OROT MUSIC · 전호윤 포트폴리오</title>
+<meta name="description" content="AI 음악 감상 플랫폼 OROT MUSIC 개인 프로젝트. 문제, 내 역할, 한 일 3가지, 현재 상태와 배운 점.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="site.css">
+<script>document.documentElement.className='js'</script>
+<style>
+.kick{color:var(--mus)}
+.dk .kick{color:var(--mus)}
+.lessons li::before{background:var(--mus);color:#111}
+.callout{border-color:var(--mus)}
+.alt{display:grid;gap:10px;margin-top:20px}
+.alt div{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.alt b{font-size:16px}.alt span{grid-column:1;font-size:14px;color:var(--sub)}
+.alt i{grid-row:1/3;grid-column:2;font-style:normal;font-size:13px;font-weight:800;padding:4px 10px;border-radius:999px;background:var(--soft);white-space:nowrap}
+.alt .pick{border:2px solid var(--ink)}.alt .pick i{background:var(--ink);color:#fff}
+.songs{display:flex;gap:12px;overflow-x:auto;scrollbar-width:none;margin-top:18px;padding-bottom:4px}
+.songs::-webkit-scrollbar{display:none}
+.songs figure{flex:0 0 120px;margin:0}
+.songs img{width:120px;height:120px;border-radius:12px;object-fit:cover}
+.songs figcaption{font-size:13.5px;font-weight:700;margin-top:6px;line-height:1.35}
+.songs figcaption small{display:block;font-weight:500;color:var(--nsub)}
+.two-col{display:grid;gap:14px;margin-top:20px}
+.two-col>div{border:1px solid #2c2622;border-radius:16px;padding:18px}
+.two-col h3{font-size:16px;margin-bottom:8px}
+.two-col ul{margin:0;padding-left:18px;color:var(--nsub);font-size:15px}
+@media (min-width:900px){.two-col{grid-template-columns:1fr 1fr}.alt{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<nav><div class="w"><a class="me" href="./">전호윤</a><a class="l" href="hana.html">하나돈까스</a><a class="l" href="orot.html" aria-current="page">OROT MUSIC</a><a class="l" href="./#contact">연락처</a></div></nav>
+
+<header class="phero dk">
+  <div class="w grid">
+    <div>
+      <span class="kick">프로젝트 2 · 개인 프로젝트 · 사전 공개</span>
+      <h1><small>OROT MUSIC</small>AI 음악이 쏟아질수록, 믿고 찾을 곳이 필요하다</h1>
+      <dl class="facts">
+        <dt>무엇</dt><dd>AI로 만든 음악을 듣고 발굴하는 감상 플랫폼</dd>
+        <dt>내 역할</dt><dd>1인 기획·전략·운영 · 화면 구현은 AI 에이전트 활용</dd>
+        <dt>상태</dt><dd>orotmusic.com 사전 공개 · 정식 오픈 전</dd>
+      </dl>
+    </div>
+    <div class="shot"><img src="img/od-home.webp" alt="OROT MUSIC 홈: 장르 채널 다이얼" width="1400" height="861"></div>
+  </div>
+</header>
+
+<section class="sec">
+  <div class="w">
+    <span class="kick">01 · 문제</span>
+    <h2 class="h2 rv">올라오는 곡의 절반이 AI인데, 듣는 곡은 3%도 안 된다</h2>
+    <p class="lede rv">DJ로 일하며 음악을 가까이 해 온 만큼, AI 음악이라는 새 흐름이 눈에 들어왔습니다.</p>
+    <div class="nums">
+      <div class="num rv"><b><em>50%+</em></b><span>AI 곡 업로드 비중</span></div>
+      <div class="num rv"><b>1~3%</b><span>AI 곡 재생 비중</span></div>
+      <div class="num rv"><b>80%</b><span>AI 곡 표시에 찬성</span></div>
+    </div>
+    <p class="callout rv">가설: AI 음악을 기존 시장과 나눠, 듣고 발굴하는 공간을 따로 만들면 찾는 사람이 생긴다.</p>
+    <p class="small">자료: Deezer 2026년 7월 발표, Deezer·Ipsos 2025 조사(9,000명) · 외부 통계로 세운 가설이며 아직 검증 전입니다.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="w">
+    <span class="kick">02 · 한 일 3가지</span>
+    <h2 class="h2 rv">하고 싶은 것과 할 수 있는 것을 나눴다</h2>
+    <div class="did">
+
+      <article>
+        <header class="rv"><span class="no">① 범위 결정</span><h3>다 만들지 않고, 검증할 것만</h3>
+        <p class="sub" style="margin-top:8px">처음엔 거래·유통·정산까지 하려 했지만, 혼자 감당할 수 있는지 세 가지 안으로 비교하고 범위를 줄였습니다. 장르도 전자음악 4장르로 좁혀 시작했습니다.</p></header>
+        <div class="alt">
+          <div class="rv"><b>감상 사이트만</b><span>운영은 가볍지만 차별성이 약함</span><i>기반 유지</i></div>
+          <div class="rv"><b>제작·거래·유통 전부</b><span>권리·정산·개발 비용이 혼자 감당 불가</span><i>보류</i></div>
+          <div class="pick rv"><b>감상 + 선별 재제작</b><span>반응 좋은 곡만 사람과 다시 만드는 안</span><i>우선 검증</i></div>
+        </div>
+      </article>
+
+      <article>
+        <header class="rv"><span class="no">② 화면 구현</span><h3>화면마다 하나의 역할</h3>
+        <p class="sub" style="margin-top:8px">들어오자마자 듣고, 다시 오고, 창작자가 다시 올리게 하는 흐름으로 6개 화면을 설계했습니다.</p></header>
+        <div class="cmp scr rv" data-slider>
+          <div class="track">
+            <div class="slide"><img src="img/od-home.webp" alt="홈: 장르 채널 다이얼" loading="lazy" width="1400" height="861"><h4>홈 · 들어오자마자 한 번에 재생</h4><p>검색이나 가입 없이 장르를 골라 바로 듣게 했습니다.</p></div>
+            <div class="slide"><img src="img/od-chart.webp" alt="주간 장르 차트" loading="lazy" width="1400" height="861"><h4>차트 · 다시 올 이유</h4><p>실제 청취가 쌓이기 전에는 순위를 만들어 보여 주지 않도록 했습니다.</p></div>
+            <div class="slide"><img src="img/od-discover.webp" alt="Discover: 검색과 추천" loading="lazy" width="1400" height="861"><h4>Discover · 새 곡 찾기</h4><p>신곡·추천·플레이리스트로 발견 경로를 나눴습니다.</p></div>
+            <div class="slide"><img src="img/od-stats.webp" alt="아티스트 대시보드" loading="lazy" width="1400" height="861"><h4>아티스트 대시보드 · 반응이 보여야 다시 낸다</h4><p>재생·좋아요·유입 경로를 보여 줘 창작자가 다시 올리게 했습니다.</p></div>
+            <div class="slide"><img src="img/od-apply.webp" alt="곡 제출 화면" loading="lazy" width="1400" height="861"><h4>곡 제출 · 권리부터 확인</h4><p>공개 전에 권리와 품질을 확인하는 순서를 두었습니다.</p></div>
+            <div class="slide"><img src="img/od-quality.webp" alt="관리자 품질 화면" loading="lazy" width="1400" height="861"><h4>관리자 · 혼자서도 운영되게</h4><p>문제가 생긴 곡을 한 화면에 모아 1인 운영을 가능하게 했습니다.</p></div>
+          </div>
+          <div class="ctl"><button class="pv" type="button" aria-label="이전">‹</button><span class="dots"></span><span class="cnt small"></span><button class="nx" type="button" aria-label="다음">›</button></div>
+        </div>
+        <p class="small" style="text-align:center">개발 서버 캡처 · 곡과 숫자는 테스트용 데모 데이터</p>
+      </article>
+
+      <article>
+        <header class="rv"><span class="no">③ 수익 구조 점검</span><h3>팔기 전에, 남는지부터 계산</h3>
+        <p class="sub" style="margin-top:8px">곡 등록 1건에 5,900원을 받는다고 가정하고 실제로 얼마가 남는지 계산했습니다. 거래가 20% 줄면 적자가 되는 걸 확인하고, 가격은 아직 정하지 않았습니다.</p></header>
+        <div class="calc rv">
+          <div><span>받는 돈</span><span>5,900원</span></div>
+          <div><span>부가세</span><span>−536원</span></div>
+          <div><span>결제 수수료 4.5%</span><span>−266원</span></div>
+          <div><span>심사·처리 비용</span><span>−3,500원</span></div>
+          <div><span>남는 돈</span><span>1,598원</span></div>
+        </div>
+        <p class="small">시뮬레이션이며 실제 매출이 아닙니다.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="sec dk">
+  <div class="w">
+    <span class="kick">03 · 지금 상태와 배운 점</span>
+    <h2 class="h2 rv">솔직하게, 여기까지 왔습니다</h2>
+    <div class="two-col">
+      <div class="rv"><h3>한 것</h3><ul><li>orotmusic.com 사전 공개판 배포</li><li>직접 만든 음원 5곡 공개, 글로벌 스트리밍 배급</li><li>3가지 안 비교 후 범위 축소</li><li>6개 화면 설계·구현</li></ul></div>
+      <div class="rv"><h3>아직 아닌 것</h3><ul><li>정식 오픈, 이용자·재방문 데이터</li><li>매출·결제</li><li>선별 재제작 실적</li></ul></div>
+    </div>
+    <div class="songs rv">
+      <figure><img src="img/cover1.webp" alt="Stay Beside Me 커버" loading="lazy" width="214" height="214"><figcaption>Stay Beside Me<small>UK Garage</small></figcaption></figure>
+      <figure><img src="img/cover2.webp" alt="Who's in the Room 커버" loading="lazy" width="214" height="214"><figcaption>Who's in the Room<small>Drum &amp; Bass</small></figcaption></figure>
+      <figure><img src="img/cover3.webp" alt="Astronaut 커버" loading="lazy" width="214" height="214"><figcaption>Astronaut<small>Techno</small></figcaption></figure>
+      <figure><img src="img/cover4.webp" alt="Electric Color 커버" loading="lazy" width="214" height="214"><figcaption>Electric Color<small>UK Garage</small></figcaption></figure>
+      <figure><img src="img/cover5.webp" alt="OH! 커버" loading="lazy" width="214" height="214"><figcaption>OH!<small>House</small></figcaption></figure>
+    </div>
+
+    <h2 class="h2 rv" style="margin-top:48px">배운 점</h2>
+    <ol class="lessons">
+      <li class="rv"><b>하고 싶은 것과 할 수 있는 것은 다르다</b><span>아이디어를 다 담기보다, 혼자 감당할 수 있는 범위로 줄이는 결정이 더 중요했습니다.</span></li>
+      <li class="rv"><b>말로 끝내지 않고 작게라도 만든다</b><span>AI 에이전트를 활용해 직접 사전 공개판까지 만들어 보며 아이디어를 현실로 옮기는 법을 배웠습니다.</span></li>
+      <li class="rv"><b>아직 아닌 숫자는 성과로 쓰지 않는다</b><span>설계·테스트·실제 결과를 구분해 적는 습관을 이 프로젝트에서 들였습니다.</span></li>
+    </ol>
+    <div class="btns"><a class="btn p" href="https://orotmusic.com" target="_blank" rel="noopener">orotmusic.com 열기 ↗</a></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="w next">
+    <a href="hana.html"><small>← 이전 프로젝트</small><b>하나돈까스 가맹 모집</b></a>
+    <a href="./"><small>처음으로 →</small><b>포트폴리오 첫 화면</b></a>
+  </div>
+</section>
+
+<footer><div class="w"><b>전호윤</b><div class="row"><span>orotcoffee@gmail.com</span><span>010-4424-9964</span></div></div></footer>
+<script src="site.js" defer></script>
+</body>
+</html>
