@@ -113,3 +113,5 @@ details.more>summary span::before{display:none}
 .o-cover{margin:0 0 clamp(40px,6vw,72px)}
 .o-cover img{width:100%;border:1px solid var(--ln)}
 .o-cover figcaption,.h-stage+figcaption{font-size:12.5px;color:var(--mu);margin-top:8px}
+.h-head .lede{margin-top:16px;color:var(--bs)}
+@media (min-width:900px){.h-facts{grid-template-columns:repeat(5,1fr);max-width:none}}
