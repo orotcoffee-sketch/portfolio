@@ -5,198 +5,191 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>전호윤 · 마케팅 포트폴리오</title>
 <meta name="description" content="신입 마케터 전호윤의 포트폴리오. 하나돈까스 가맹 모집 개편(팀 프로젝트)과 AI 음악 플랫폼 OROT MUSIC(개인 프로젝트).">
-<meta name="theme-color" content="#0e0c0b">
+<meta name="theme-color" content="#fbfaf7">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=DM+Serif+Display:ital@0;1&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap">
 <link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="calm.css">
 <script>document.documentElement.className='js'</script>
 <style>
-body.home{--bg:#0e0c0b;--tx:#f3eee8;--mu:#a39a91;--ln:#2a2522;--or:#ff5a1f;--cr:#f7efe2;--rd:#b8241c;--gd:#e2a447;background:var(--bg);color:var(--tx)}
-.home nav{background:rgba(14,12,11,.78);border-bottom:1px solid var(--ln)}
-.cond{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;text-transform:uppercase}
-.serif{font-family:"DM Serif Display",Georgia,serif;font-weight:400}
+.serif{font-family:"DM Serif Display",Georgia,serif;font-weight:400;letter-spacing:0}
 
-/* hero */
-.hx{position:relative;overflow:hidden;padding:clamp(28px,5vw,56px) 0 clamp(40px,6vw,72px)}
-.hx .grain{position:absolute;inset:-40%;pointer-events:none;background:radial-gradient(closest-side,rgba(255,90,31,.35),transparent) 75% 15%/55vw 55vw no-repeat,radial-gradient(closest-side,rgba(226,164,71,.22),transparent) 10% 90%/60vw 60vw no-repeat;animation:drift 18s ease-in-out infinite alternate}
-@keyframes drift{to{transform:translate3d(-4%,3%,0) rotate(6deg)}}
-.hx .w{position:relative}
-.meta{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--mu)}
-.meta i{font-style:normal;display:inline-flex;align-items:center;gap:7px}
-.meta i::before{content:"";width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 4px rgba(61,220,132,.18);animation:pulse 2s infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(61,220,132,0)}}
-.name{display:block;font-size:clamp(76px,19vw,250px);line-height:.84;letter-spacing:-.01em;margin-top:clamp(18px,4vw,36px)}
-.name span{display:inline-block;opacity:0;filter:blur(16px);transform:translateY(.15em);animation:in 1s cubic-bezier(.19,1,.22,1) forwards;animation-delay:calc(var(--i) * 70ms)}
-.name .o{color:transparent;-webkit-text-stroke:1.5px var(--tx)}
-@keyframes in{to{opacity:1;filter:none;transform:none}}
-.say{font-size:clamp(28px,5vw,60px);font-weight:900;letter-spacing:-.05em;line-height:1.18;margin-top:clamp(20px,3vw,32px)}
-.cyc{display:inline-grid;vertical-align:bottom;overflow:hidden;height:1.18em}
-.cyc b{grid-area:1/1;color:var(--or);transform:translateY(110%);animation:cyc 7.5s cubic-bezier(.7,0,.2,1) infinite;animation-delay:calc(var(--i) * 2.5s)}
-@keyframes cyc{0%{transform:translateY(110%)}6%,30%{transform:translateY(0)}36%,100%{transform:translateY(-110%)}}
-.lead{color:var(--mu);font-size:clamp(15.5px,1.5vw,18px);max-width:34em;margin-top:16px}
-.bento{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:28px}
-.bento div{border:1px solid var(--ln);border-radius:18px;padding:16px;background:rgba(255,255,255,.025);backdrop-filter:blur(6px)}
-.bento b{display:block;font-size:clamp(30px,5vw,44px);line-height:1;color:var(--tx)}
-.bento span{font-size:13.5px;color:var(--mu)}
-.bento div:first-child{grid-column:1/-1;display:flex;align-items:center;gap:14px;background:var(--or);border-color:var(--or);color:#120a06}
-.bento div:first-child b{color:#120a06;font-size:clamp(30px,6vw,50px);white-space:nowrap}
-.bento div:first-child span{color:#2a140a;font-weight:600}
+/* hero: a quiet title page */
+.hx{padding:clamp(56px,10vw,128px) 0 clamp(40px,6vw,72px)}
+.meta{display:flex;justify-content:space-between;gap:12px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sub)}
+.hx h1{margin-top:clamp(40px,7vw,80px);font-size:clamp(40px,7vw,84px);font-weight:700;letter-spacing:-.04em;line-height:1.05}
+.hx h1 .serif{display:block;font-size:.42em;color:var(--sub);margin-top:10px}
+.say{margin-top:clamp(28px,4vw,40px);font-size:clamp(20px,2.4vw,28px);font-weight:600;letter-spacing:-.03em;line-height:1.45;max-width:24em}
+.lead{color:var(--sub);font-size:16px;max-width:34em;margin-top:14px}
+.facts3{display:grid;grid-template-columns:1fr;margin-top:clamp(36px,5vw,56px);border-top:1px solid var(--ink)}
+.facts3 div{padding:16px 0;border-bottom:1px solid var(--line)}
+.facts3 b{display:block;font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:clamp(28px,3.4vw,38px);line-height:1.1}
+.facts3 span{font-size:14px;color:var(--sub)}
 
-/* skills marquee */
-.mq{border-block:1px solid var(--ln);overflow:hidden;padding:14px 0}
-.mq div{display:inline-flex;white-space:nowrap;animation:mq 34s linear infinite}
-.mq span{font-size:clamp(20px,3vw,32px);padding:0 20px;color:var(--mu)}
-.mq span:nth-child(odd){color:var(--tx)}
-.mq span::after{content:"✦";color:var(--or);font-size:.6em;margin-left:40px;vertical-align:.2em}
-@keyframes mq{to{transform:translateX(-50%)}}
-
-/* doors */
-.doors{display:grid;gap:14px;margin-top:28px}
-.door{position:relative;display:flex;flex-direction:column;border-radius:28px;overflow:hidden;text-decoration:none;isolation:isolate;transition:flex-grow .7s cubic-bezier(.19,1,.22,1),transform .5s}
-.door .num{font-size:14px;font-weight:800;letter-spacing:.08em}
-.door .vis{position:relative;height:clamp(230px,60vw,300px);overflow:hidden;flex:none}
-.door .bot{margin-top:auto;padding:22px;position:relative;z-index:2}
-.door h3{margin:6px 0 8px}
-.door p{font-size:15px;margin:0;max-width:30em}
-.door ul{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-.door li{font-size:12.5px;font-weight:800;padding:4px 10px;border-radius:999px}
-.door .go{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-weight:800}
-.door .go::after{content:"→";transition:transform .4s}
-.door:hover .go::after{transform:translateX(6px)}
-.door .top{display:flex;justify-content:space-between;padding:20px 22px;position:relative;z-index:2}
-/* hana door */
-.d-h{background:var(--cr);color:#2b1a12}
-.d-h .num,.d-h .go{color:var(--rd)}
-.d-h h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:clamp(40px,6vw,64px);line-height:1;color:var(--rd)}
-.d-h p{color:#6e5545}.d-h li{background:#efe2cd}
-.d-h .ring{position:absolute;z-index:1;left:50%;top:50%;height:92%;aspect-ratio:1;border-radius:50%;overflow:hidden;transform:translate(-50%,-50%) scale(var(--s,1));transition:transform .8s cubic-bezier(.19,1,.22,1);box-shadow:0 24px 60px rgba(80,20,10,.3)}
-.d-h .ring img{width:100%;height:100%;object-fit:cover}
-.d-h .bigw{position:absolute;z-index:0;top:50%;left:0;transform:translateY(-50%);white-space:nowrap;font-family:"DM Serif Display",Georgia,serif;font-size:clamp(90px,16vw,200px);color:transparent;-webkit-text-stroke:1.5px rgba(184,36,28,.35);animation:mq 30s linear infinite}
-.d-h:hover .ring{--s:1.06}
-/* orot door */
-.d-o{background:#050505;color:var(--tx);border:1px solid var(--ln)}
-.d-o .num,.d-o .go{color:var(--or)}
-.d-o h3{font-family:"Barlow Condensed",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(52px,8vw,88px);line-height:.9}
-.d-o h3 span{color:var(--or)}
-.d-o p{color:var(--mu)}.d-o li{background:#1b1b1b}
-.d-o .disc{position:absolute;z-index:1;left:50%;top:50%;height:96%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);background:repeating-radial-gradient(circle,#191919 0 2px,#0a0a0a 2px 4px);box-shadow:0 30px 70px rgba(0,0,0,.8),0 0 0 1px #222;animation:spin 7s linear infinite}
-.d-o .disc img{position:absolute;inset:33%;width:34%;height:34%;border-radius:50%;object-fit:cover}
-.d-o .disc::after{content:"";position:absolute;inset:48.5%;border-radius:50%;background:#050505}
-.d-o:hover .disc{animation-duration:2.4s}
-.d-o .glow{position:absolute;inset:auto -30% -30% -30%;height:70%;background:radial-gradient(closest-side,rgba(255,90,31,.3),transparent);z-index:0}
-@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+/* work: cover + caption, like a publication shelf */
+.work{display:grid;gap:clamp(40px,6vw,64px);margin-top:clamp(28px,4vw,44px)}
+.pj{display:block;text-decoration:none}
+.pj figure{margin:0;aspect-ratio:4/3;overflow:hidden;border:1px solid var(--line);background:var(--soft)}
+.pj img{width:100%;height:100%;object-fit:cover;object-position:top}
+.pj .no{display:flex;justify-content:space-between;margin-top:16px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sub)}
+.pj h3{margin-top:8px;font-size:clamp(22px,2.6vw,28px);font-weight:700;letter-spacing:-.03em}
+.pj p{margin-top:8px;color:var(--sub);font-size:15.5px;max-width:32em}
+.pj ul{list-style:none;padding:0;margin:12px 0 0;font-size:13.5px;color:var(--sub)}
+.pj li{display:inline}
+.pj li+li::before{content:" · "}
+.pj .go{display:inline-block;margin-top:14px;font-size:14.5px;font-weight:600;border-bottom:1px solid var(--ink);padding-bottom:2px}
+.pj:hover .go{color:var(--sig);border-color:var(--sig)}
+.pj:hover figure{border-color:var(--ink)}
 
 /* how */
-.how{display:grid;gap:0;margin-top:28px;border-top:1px solid var(--ln)}
-.how div{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;padding:22px 0;border-bottom:1px solid var(--ln)}
-.how em{font-style:normal;grid-row:1/3;font-size:clamp(46px,7vw,72px);line-height:.9;color:var(--or)}
-.how b{font-size:clamp(20px,2.6vw,26px);letter-spacing:-.04em}
-.how span{color:var(--mu);font-size:15px}
-.h2x{font-size:clamp(28px,4.6vw,54px);font-weight:900;letter-spacing:-.05em;line-height:1.15}
-.h2x .serif{font-style:italic;color:var(--gd);font-weight:400}
-.home .kick{color:var(--or)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.chips span{font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;border:1px solid var(--ln);transition:background .3s,color .3s}
-.chips span:hover{background:var(--tx);color:var(--bg)}
+.h2x{font-size:clamp(24px,3vw,34px);font-weight:700;letter-spacing:-.03em;line-height:1.3}
+.how{display:grid;margin-top:28px;border-top:1px solid var(--ink)}
+.how div{display:grid;grid-template-columns:3em 1fr;gap:2px 12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.how em{font-style:normal;grid-row:1/3;font-family:"DM Serif Display",Georgia,serif;font-size:22px;line-height:1.2;color:var(--sub)}
+.how b{font-size:17px;letter-spacing:-.02em}
+.how span{color:var(--sub);font-size:15px}
+.skills{margin-top:24px;font-size:14.5px;color:var(--sub);line-height:1.9}
+.skills b{color:var(--ink);font-weight:600;margin-right:8px}
 
 /* contact */
-.talk{padding-block:clamp(72px,10vw,140px);text-align:center;position:relative;overflow:hidden}
-.talk .big{display:block;font-size:clamp(70px,17vw,220px);line-height:.85}
-.talk .big .o{color:transparent;-webkit-text-stroke:1.5px var(--tx)}
-.talk a.mail{display:inline-block;margin-top:24px;font-size:clamp(18px,2.6vw,28px);font-weight:800;text-decoration:none;border-bottom:2px solid var(--or);padding-bottom:4px}
-.talk p{color:var(--mu);margin-top:14px}
-.home footer{background:#080706;border-top:1px solid var(--ln)}
+.talk h2{font-size:clamp(24px,3vw,34px);font-weight:700;letter-spacing:-.03em}
+.talk a.mail{display:inline-block;margin-top:18px;font-size:clamp(18px,2.2vw,24px);font-weight:600;text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:2px}
+.talk a.mail:hover{color:var(--sig);border-color:var(--sig)}
+.talk p{color:var(--sub);margin-top:12px}
+
+/* contents page (issuu: numbered index right after the cover) */
+.toc{list-style:none;padding:0;margin:clamp(24px,4vw,36px) 0 0;border-top:1px solid var(--ink)}
+.toc a{display:grid;grid-template-columns:3.2em 1fr auto;align-items:baseline;gap:12px;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.toc em{font-style:normal;font-family:"DM Serif Display",Georgia,serif;font-size:clamp(24px,3vw,34px);line-height:1}
+.toc b{font-size:clamp(16px,1.8vw,19px);font-weight:600;letter-spacing:-.02em}
+.toc small{display:block;font-size:13.5px;color:var(--sub);font-weight:400;margin-top:2px}
+.toc span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sub)}
+.toc a:hover b{color:var(--sig)}
+
+/* project opener: big number + meta row */
+.pj .big{display:block;font-family:"DM Serif Display",Georgia,serif;font-size:clamp(40px,5vw,60px);line-height:1;margin-top:18px}
+.pj dl{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:4px 28px;margin:14px 0 0;font-size:13.5px}
+.pj dt{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--sub)}
+.pj dd{margin:0;font-weight:500}
+
+/* about / cv page */
+.cv{display:grid;gap:36px;margin-top:clamp(24px,4vw,36px)}
+.cv .intro p{font-size:16.5px;max-width:30em}
+.cv h3{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--sub);padding-bottom:10px;border-bottom:1px solid var(--ink);margin-bottom:6px}
+.cv ul{list-style:none;padding:0;margin:0 0 28px}
+.cv li{display:grid;grid-template-columns:1fr auto;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.cv li span{color:var(--sub);font-size:13.5px;white-space:nowrap}
+.cv .tools li{display:inline-block;border:0;padding:0;font-size:14.5px;color:var(--sub)}
+.cv .tools li+li::before{content:" · "}
+.cv .how{margin-top:24px}
 
 @media (min-width:900px){
-  .bento{grid-template-columns:1.3fr 1fr 1fr}
-  .bento div:first-child{grid-column:auto;display:block}
-  .bento div:first-child b{margin-bottom:6px}
-  .doors{display:flex;gap:16px}
-  .door{flex:1 1 0;min-height:680px}
-  .door .vis{flex:1;height:auto;min-height:320px}
-  .door:hover{flex-grow:1.35}
-  .how{grid-template-columns:repeat(3,1fr);gap:28px;border-top:0}
-  .how div{grid-template-columns:1fr;border-top:2px solid var(--tx);border-bottom:0}
+  .cv{grid-template-columns:1fr 1fr;gap:56px}
+  .facts3{grid-template-columns:repeat(3,1fr);column-gap:32px;border-top:0}
+  .facts3 div{border-top:1px solid var(--ink);border-bottom:0}
+  .work{grid-template-columns:1fr 1fr;gap:40px}
+  .how{grid-template-columns:repeat(3,1fr);column-gap:32px;border-top:0}
+  .how div{grid-template-columns:1fr;border-top:1px solid var(--ink);border-bottom:0}
   .how em{grid-row:auto}
+  .cv .how{grid-template-columns:1fr;border-top:1px solid var(--ink)}
+  .cv .how div{grid-template-columns:3em 1fr;border-top:0;border-bottom:1px solid var(--line)}
+  .cv .how em{grid-row:1/3}
 }
-@media (prefers-reduced-motion:reduce){.hx .grain,.mq div,.d-h .bigw,.d-o .disc,.cyc b{animation:none}.cyc b:not(:first-child){display:none}.cyc b{transform:none}.name span{animation:none;opacity:1;filter:none;transform:none}}
 </style>
 </head>
 <body class="home">
-<nav><div class="w"><a class="me" href="./">전호윤</a><a class="l" href="hana.html">하나돈까스</a><a class="l" href="orot.html">OROT MUSIC</a><a class="l" href="#contact">연락처</a></div></nav>
+<nav><div class="w"><a class="me" href="./">전호윤</a><a class="l" href="hana.html">하나돈까스</a><a class="l" href="orot.html">OROT MUSIC</a><a class="l" href="#about">소개</a><a class="l" href="#contact">연락처</a></div></nav>
 
 <header class="hx">
-  <div class="grain" aria-hidden="true"></div>
   <div class="w">
-    <div class="meta"><span>MARKETING PORTFOLIO · 2026</span><i>구직 중</i></div>
-    <h1 class="name cond" aria-label="전호윤 JEON HOYUN"><span style="--i:0">Jeon</span> <span class="o" style="--i:2">Hoyun</span></h1>
-    <p class="say">사람의 <span class="cyc"><b style="--i:0">트렌드를</b><b style="--i:1">심리를</b><b style="--i:2">반응을</b></span><br>디자인으로 풉니다.</p>
-    <p class="lead">신입 마케터 전호윤입니다. 카페·베이크샵 매니저와 라운지 DJ로 오래 일하며, 사람들이 무엇에 반응하고 어디서 망설이는지 현장에서 먼저 배웠습니다.</p>
-    <div class="bento">
-      <div class="rv"><b class="cond">5팀 중 1위</b><span>하나돈까스 가맹 모집 개편<br>팀 프로젝트 · VISIONARY AWARD</span></div>
-      <div class="rv"><b class="cond">480h</b><span>어도비코리아 AI 마케팅 과정</span></div>
-      <div class="rv"><b class="cond">~4년</b><span>라운지·펍 DJ 현장 경험</span></div>
+    <div class="meta"><span>Marketing Portfolio</span><span>2026</span></div>
+    <h1>전호윤<span class="serif">Jeon Hoyun</span></h1>
+    <p class="say">사람의 트렌드와 심리를 읽고, 디자인으로 풀어내는 신입 마케터입니다.</p>
+    <p class="lead">카페·베이크샵 매니저와 라운지 DJ로 오래 일하며, 사람들이 무엇에 반응하고 어디서 망설이는지 현장에서 먼저 배웠습니다. 현재 구직 중입니다.</p>
+    <div class="facts3">
+      <div><b>5팀 중 1위</b><span>하나돈까스 가맹 모집 개편 · 팀 프로젝트 · Visionary Award</span></div>
+      <div><b>480시간</b><span>어도비코리아 AI 마케팅 과정</span></div>
+      <div><b>약 4년</b><span>라운지·펍 DJ 현장 경험</span></div>
     </div>
   </div>
 </header>
 
-<div class="mq" aria-hidden="true"><div><span class="cond">Trend</span><span class="cond">Psychology</span><span class="cond">Design</span><span class="cond">Photoshop</span><span class="cond">GA4 · GTM</span><span class="cond">Amplitude</span><span class="cond">Trend</span><span class="cond">Psychology</span><span class="cond">Design</span><span class="cond">Photoshop</span><span class="cond">GA4 · GTM</span><span class="cond">Amplitude</span></div></div>
-
-<section class="sec" id="work">
+<section class="sec" id="contents" style="border-top:1px solid var(--line)">
   <div class="w">
-    <span class="kick">SELECTED WORK · 02</span>
-    <h2 class="h2x rv">성격이 다른 <span class="serif">두 프로젝트</span></h2>
-    <div class="doors">
-      <a class="door d-h rv" href="hana.html">
-        <div class="top"><span class="num">01 · TEAM</span><span class="num">2주</span></div>
-        <div class="vis"><div class="bigw" aria-hidden="true">Hana Donkatsu · Hana Donkatsu · Hana Donkatsu ·</div><div class="ring"><img src="img/hana-store.webp" alt="하나돈까스 매장 외관" width="1400" height="787" loading="lazy"></div></div>
-        <div class="bot">
-          <h3>Hana<br>Donkatsu</h3>
-          <p>잘 안 망하는 브랜드인데 가맹점이 25곳에서 멈춘 이유를 찾고, 예비 점주의 불안에 먼저 답하도록 가맹 모집을 다시 설계했습니다.</p>
-          <ul><li>5팀 중 1위</li><li>내 담당 · 전략·심리 장치</li><li>상담까지 26 → 1화면</li></ul>
-          <span class="go">케이스 보기</span>
-        </div>
+    <span class="kick">Contents</span>
+    <ol class="toc">
+      <li><a href="#p1"><em>01.</em><b>하나돈까스 가맹 모집 개편<small>팀 프로젝트 · 전략·심리 장치</small></b><span>Team</span></a></li>
+      <li><a href="#p2"><em>02.</em><b>OROT MUSIC<small>개인 프로젝트 · 기획·전략·운영</small></b><span>Solo</span></a></li>
+      <li><a href="#about"><em>03.</em><b>소개와 이력<small>일하는 방식 · 경험 · 도구</small></b><span>About</span></a></li>
+      <li><a href="#contact"><em>04.</em><b>연락처</b><span>Contact</span></a></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="work" style="border-top:1px solid var(--line)">
+  <div class="w">
+    <span class="kick">Selected Work</span>
+    <h2 class="h2x">성격이 다른 두 프로젝트</h2>
+    <div class="work">
+      <a class="pj rv" id="p1" href="hana.html">
+        <figure><img src="img/hana-store.webp" alt="하나돈까스 매장 외관" width="1400" height="787" loading="lazy"></figure>
+        <span class="big">01.</span>
+        <h3>하나돈까스 가맹 모집 개편</h3>
+        <dl><div><dt>기간</dt><dd>2주</dd></div><div><dt>형태</dt><dd>팀 프로젝트</dd></div><div><dt>결과</dt><dd>5팀 중 1위</dd></div></dl>
+        <p>잘 안 망하는 브랜드인데 가맹점이 25곳에서 멈춘 이유를 찾고, 예비 점주의 불안에 먼저 답하도록 가맹 모집을 다시 설계했습니다.</p>
+        <ul><li>내 담당: 전략·심리 장치·PPT 디자인</li><li>상담까지 26화면 → 1화면</li></ul>
+        <span class="go">케이스 보기 →</span>
       </a>
-      <a class="door d-o rv" href="orot.html">
-        <div class="glow" aria-hidden="true"></div>
-        <div class="top"><span class="num">02 · SOLO</span><span class="num">PRE-LAUNCH</span></div>
-        <div class="vis"><div class="disc" aria-hidden="true"><img src="img/cover3.webp" alt="" width="214" height="214" loading="lazy"></div></div>
-        <div class="bot">
-          <h3>Orot<br><span>Music.</span></h3>
-          <p>AI 음악은 쏟아지는데 듣는 사람은 적다는 데서 출발해, AI 음악만을 위한 감상 공간을 혼자 기획하고 사전 공개판까지 만들었습니다.</p>
-          <ul><li>1인 기획·운영</li><li>3가지 안 → 범위 축소</li><li>직접 만든 곡 5곡</li></ul>
-          <span class="go">케이스 보기</span>
-        </div>
+      <a class="pj rv" id="p2" href="orot.html">
+        <figure><img src="img/od-home.webp" alt="OROT MUSIC 사전 공개판 첫 화면" loading="lazy"></figure>
+        <span class="big">02.</span>
+        <h3>OROT MUSIC</h3>
+        <dl><div><dt>단계</dt><dd>사전 공개</dd></div><div><dt>형태</dt><dd>개인 프로젝트</dd></div><div><dt>역할</dt><dd>기획·전략·운영</dd></div></dl>
+        <p>AI 음악은 쏟아지는데 듣는 사람은 적다는 데서 출발해, AI 음악만을 위한 감상 공간을 혼자 기획하고 사전 공개판까지 만들었습니다.</p>
+        <ul><li>3가지 안 → 범위 축소</li><li>직접 만든 곡 5곡</li></ul>
+        <span class="go">케이스 보기 →</span>
       </a>
     </div>
   </div>
 </section>
 
-<section class="sec" style="border-top:1px solid var(--ln)">
+<section class="sec" id="about" style="border-top:1px solid var(--line)">
   <div class="w">
-    <span class="kick">HOW I WORK</span>
-    <h2 class="h2x rv">느낌으로 시작해서, <span class="serif">근거로</span> 확인합니다</h2>
-    <div class="how">
-      <div class="rv"><em class="cond">01</em><b>트렌드</b><span>사람들이 지금 무엇을 찾는지 검색량·댓글·통계로 먼저 봅니다.</span></div>
-      <div class="rv"><em class="cond">02</em><b>고객 심리</b><span>무엇이 망설이게 하고 무엇이 움직이게 하는지, 양쪽 입장에서 생각합니다.</span></div>
-      <div class="rv"><em class="cond">03</em><b>디자인</b><span>찾은 답을 한눈에 보이는 화면과 자료로 정리합니다.</span></div>
+    <span class="kick">About</span>
+    <h2 class="h2x">느낌으로 시작해서, 근거로 확인합니다</h2>
+    <div class="cv">
+      <div class="intro">
+        <p>카페·베이크샵 매니저와 라운지 DJ로 일하며 손님이 무엇에 반응하고 어디서 망설이는지 가까이에서 봤습니다. 지금은 그 감각을 데이터로 확인하고, 한눈에 보이는 화면과 자료로 정리하는 일을 합니다.</p>
+        <div class="how">
+          <div class="rv"><em>01</em><b>트렌드</b><span>사람들이 지금 무엇을 찾는지 검색량·댓글·통계로 먼저 봅니다.</span></div>
+          <div class="rv"><em>02</em><b>고객 심리</b><span>무엇이 망설이게 하고 무엇이 움직이게 하는지, 양쪽 입장에서 생각합니다.</span></div>
+          <div class="rv"><em>03</em><b>디자인</b><span>찾은 답을 한눈에 보이는 화면과 자료로 정리합니다.</span></div>
+        </div>
+      </div>
+      <div>
+        <h3>Experience</h3>
+        <ul><li>라운지·펍 DJ<span>약 4년</span></li><li>카페·베이크샵 매니저<span></span></li></ul>
+        <h3>Education · Award</h3>
+        <ul><li>어도비코리아 AI 마케팅 과정<span>480시간</span></li><li>하나돈까스 가맹 모집 개편 · Visionary Award<span>5팀 중 1위</span></li><li>Adobe Photoshop ACP<span>자격</span></li></ul>
+        <h3>Tools</h3>
+        <ul class="tools"><li>Photoshop</li><li>PPT 디자인</li><li>GA4</li><li>GTM</li><li>Amplitude</li><li>네이버 검색광고</li><li>설문 설계</li><li>n8n</li><li>HTML/CSS</li><li>AI 에이전트 활용</li></ul>
+      </div>
     </div>
-    <div class="chips rv"><span>Photoshop · ACP 자격</span><span>PPT 디자인</span><span>GA4</span><span>GTM</span><span>Amplitude</span><span>네이버 검색광고</span><span>설문 설계</span><span>n8n</span><span>HTML/CSS</span><span>AI 에이전트 활용</span></div>
   </div>
 </section>
 
-<section class="talk" id="contact" style="border-top:1px solid var(--ln)">
+<section class="sec talk" id="contact" style="border-top:1px solid var(--line)">
   <div class="w">
-    <span class="kick">CONTACT</span>
-    <span class="big cond">Let's <span class="o">Talk</span></span>
+    <span class="kick">Contact</span>
+    <h2>함께 일할 이야기를 기다립니다</h2>
     <a class="mail" href="mailto:orotcoffee@gmail.com">orotcoffee@gmail.com</a>
-    <p>010-4424-9964 · 함께 일할 이야기를 기다립니다.</p>
+    <p>010-4424-9964</p>
   </div>
 </section>
 
-<footer><div class="w"><b>전호윤</b><p class="small" style="margin-top:10px;color:#857b72">하나돈까스 브랜드명과 자료는 교육과정 프로젝트 결과물을 소개하기 위해 사용했습니다.</p></div></footer>
+<footer><div class="w"><b>전호윤</b><p class="small" style="margin-top:10px">하나돈까스 브랜드명과 자료는 교육과정 프로젝트 결과물을 소개하기 위해 사용했습니다.</p></div></footer>
 <script src="site.js" defer></script>
 </body>
 </html>
